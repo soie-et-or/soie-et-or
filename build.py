@@ -162,6 +162,8 @@ img{max-width:100%;display:block}
 .hero-tile{aspect-ratio:16/7;max-width:100%;margin-bottom:44px}
 .tile.photo{padding:0}
 .tile.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tile.photo video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+@media (prefers-reduced-motion:reduce){.tile.photo video{display:none}}
 .hero .tile.photo{min-height:640px}
 @media (max-width:820px){.hero .tile.photo{min-height:0;height:72vw;max-height:320px}.hero-tile.photo{aspect-ratio:4/3}}
 .disclose{font-size:12.5px;line-height:1.5;color:var(--muted);text-align:center;margin:-18px auto 28px;max-width:60ch}
@@ -239,6 +241,8 @@ html{scroll-behavior:smooth}
 .pick-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 30px}
 @media (max-width:640px){.pick-chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:-16px;padding-inline:16px;padding-bottom:2px}.pick-chips::-webkit-scrollbar{display:none}.pick-chips label{flex:0 0 auto;white-space:nowrap}}
 .sec-links{display:flex;gap:22px}
+.hero-products{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:12px;margin-bottom:44px}.hp-cell{display:flex;flex-direction:column;gap:8px;text-decoration:none;color:var(--ink)}.hp-cell img{width:100%;aspect-ratio:885/1000;object-fit:contain;background:#fff}@media (max-width:760px){.hero-products{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-16px;padding-inline:16px}.hp-cell{flex:0 0 44%;scroll-snap-align:start}}
+.pin-band{background:var(--silk);margin:56px 0 0;padding:44px 0;text-align:center}.pin-band .wrap{display:flex;flex-direction:column;align-items:center;gap:10px}.pin-name{font:italic 400 clamp(28px,3.4vw,40px)/1.1 var(--display);color:var(--ink);margin:0}.pin-sub{margin:0 0 10px;color:var(--muted)}.pin-band .btn{align-self:center;margin-inline:auto;width:auto}
 .strip-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px}.strip-head a{margin-left:auto;font:500 11px/1 var(--body);letter-spacing:.2em;text-transform:uppercase;color:var(--ink);text-underline-offset:4px;white-space:nowrap}
 .view-tabs{display:flex;justify-content:center;gap:28px;margin:-6px auto 30px}
 .view-tabs a{font:500 11px/1 var(--body);letter-spacing:.22em;text-transform:uppercase;color:var(--muted);text-decoration:none;padding:8px 2px;border-bottom:1px solid transparent}
@@ -259,6 +263,7 @@ html{scroll-behavior:smooth}
 .board-rail.n6{grid-template-columns:repeat(3,minmax(0,1fr))}
 .board-rail.n7,.board-rail.n8{grid-template-columns:repeat(4,minmax(0,1fr))}
 .board-rail.n5 .piece{grid-column:span 2}
+.board-rail.c3{grid-template-columns:repeat(3,minmax(0,1fr))}   /* per board: three across, whatever the count */
 .board-rail.n5 .piece:nth-child(4){grid-column:2/4}
 .board-rail.n5 .piece:nth-child(5){grid-column:4/6}
 .board-rail.scroll{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;scrollbar-width:thin;scrollbar-color:var(--line) transparent}
@@ -406,7 +411,7 @@ def shell(title, desc, body, depth, current="", canonical="", image=None, articl
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="robots" content="max-image-preview:large">
+<meta name="robots" content="max-image-preview:large">{("<meta name=\"" + SITE["daisycon_verify"][0] + "\" content=\"" + SITE["daisycon_verify"][1] + "\" />") if canonical == "" and SITE.get("daisycon_verify") else ""}
 <title>{html_lib.escape(title, quote=False)}</title>
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
@@ -460,6 +465,40 @@ def srcset(file, depth, sizes):
     items.append(f"{p}{base}.webp {full}w")
     return f' srcset="{", ".join(items)}" sizes="{sizes}"'
 
+def hero_products(a):
+    """A header made of the pieces the article recommends: product photos side by side, unaltered,
+    each linking to the piece (for articles without a photo of their own)."""
+    keys = a.get("hero_products")
+    if not keys:
+        return ""
+    byp = {}
+    for x in ARTICLES:
+        for e in x.get("edits") or []:
+            for pr in e["products"]:
+                byp.setdefault(pr["url_eu"].rsplit("-", 1)[-1].lower(), pr)
+    cells = []
+    for k in keys:
+        k, lab = (k.split("|", 1) + [""])[:2]
+        pr = byp.get(k.lower())
+        if not pr:
+            continue
+        alt = html_lib.escape(f'{pr["brand"]} {pr["name"]}', quote=True)
+        url = tag(pr.get(f"url_{DEFAULT_REGION}") or pr.get("url_eu"), f"hero-{a['slug']}")
+        cells.append(f'<a class="hp-cell" href="{url}" {AFF_ATTRS}><img src="{pr["image"]}" alt="{alt}"><span class="label">{lab or TYPE_WORD.get(pr["type"], "")} &middot; {pr["brand"]}</span></a>')
+    return f'<div class="wrap hero-products" style="--n:{len(cells)}">{"".join(cells)}</div>'
+
+def pin_board(a):
+    """A band at the end of an article: the Pinterest board where its looks live."""
+    b = a.get("pinterest_board")
+    if not b:
+        return ""
+    return (f'<section class="pin-band" aria-label="On Pinterest"><div class="wrap narrow">'
+            f'<span class="label">More inspiration on Pinterest</span>'
+            f'<p class="pin-name">{b["name"]}</p>'
+            f'<p class="pin-sub">Our Pinterest board, with more looks like these to save and come back to.</p>'
+            f'<a class="btn btn-solid" href="{b["url"]}" rel="noopener" target="_blank">Explore on Pinterest</a>'
+            f'</div></section>')
+
 def tile(word, cls="", img=None, depth=0):
     """A photo when one is set ({file, alt, pos}), otherwise the silk tile with an italic word."""
     if img:
@@ -467,8 +506,14 @@ def tile(word, cls="", img=None, depth=0):
         hero = "hero-tile" in cls
         sizes = "(max-width:1300px) 100vw, 1280px" if hero else "(max-width:760px) 100vw, (max-width:1100px) 50vw, 33vw"
         load = 'fetchpriority="high"' if hero else 'loading="lazy"'
+        video = ""
+        if img.get("video") and hero:   # a short muted loop over the still; the still stays for reduced motion
+            v = f'{rel(depth)}assets/img/{img["video"]}'
+            video = (f'<video class="tile-video" autoplay muted loop playsinline preload="metadata" aria-hidden="true" '
+                     f'poster="{rel(depth)}assets/img/{img["file"]}" style="object-position:{pos}">'
+                     f'<source src="{v}.webm" type="video/webm"><source src="{v}.mp4" type="video/mp4"></video>')
         return (f'<div class="tile photo {cls}"><img src="{rel(depth)}assets/img/{img["file"]}"{srcset(img["file"], depth, sizes)} alt="{img["alt"]}" '
-                f'{load} style="object-position:{pos}"></div>')
+                f'{load} style="object-position:{pos}">{video}</div>')
     return f'<div class="tile {cls}" aria-hidden="true"><span class="rule"></span><span class="word">{word}</span></div>'
 
 def card_img(a):
@@ -510,7 +555,7 @@ def shop_block(products):
 
 TYPE_WORD = {"necklace": "Collier", "ring": "Bague", "bracelet": "Bracelet", "earrings": "Boucles", "watch": "Montre", "boot": "Bottes",
              "camisole": "Caraco", "bra": "Soutien-gorge", "bralette": "Bralette", "bodysuit": "Body", "corset": "Corset", "top": "Haut",
-             "slip dress": "Nuisette", "gown": "Robe", "dress": "Robe", "coat": "Manteau", "jacket": "Veste", "blazer": "Blazer", "cardigan": "Gilet", "knit jacket": "Gilet", "sweater": "Pull", "jeans": "Jean", "trousers": "Pantalon", "shirt": "Chemise", "bag": "Sac", "suitcase": "Valise", "sneakers": "Baskets", "loafers": "Mocassins", "sunglasses": "Lunettes", "cap": "Casquette", "hat": "Chapeau", "beret": "Béret", "gloves": "Gants", "mittens": "Moufles", "scarf": "Écharpe", "headphones": "Casque", "t-shirt": "T-shirt", "blouse": "Blouse",  "belt": "Ceinture", "tights": "Collant", "skirt": "Jupe", "shorts": "Short", "pyjama trousers": "Pyjama", "pyjama top": "Pyjama", "headband": "Bandeau"}
+             "slip dress": "Nuisette", "gown": "Robe", "dress": "Robe", "coat": "Manteau", "jacket": "Veste", "blazer": "Blazer", "cardigan": "Gilet", "knit jacket": "Gilet", "sweater": "Pull", "jeans": "Jean", "trousers": "Pantalon", "shirt": "Chemise", "bag": "Sac", "suitcase": "Valise", "sneakers": "Baskets", "loafers": "Mocassins", "sunglasses": "Lunettes", "cap": "Casquette", "hat": "Chapeau", "hood": "Capuche", "beret": "Béret", "gloves": "Gants", "mittens": "Moufles", "scarf": "Écharpe", "headphones": "Casque", "t-shirt": "T-shirt", "blouse": "Blouse",  "belt": "Ceinture", "tights": "Collant", "skirt": "Jupe", "shorts": "Short", "pyjama trousers": "Pyjama", "pyjama top": "Pyjama", "headband": "Bandeau"}
 
 AFF_ATTRS = 'rel="sponsored nofollow noopener" target="_blank"'
 DEFAULT_REGION = "eu"   # where a click on the photo or name goes: "eu" (EU/UK programme) or "us"
@@ -596,7 +641,7 @@ def edit_board(e, story_href="", place="art"):
     return f'''<section class="board" id="{edit_id(e)}" aria-label="{html_lib.escape(e["title"], quote=True)}">
 <div class="wrap board-in">
 <div class="board-text"><span class="label">The Edit{f" &middot; {one_shop}" if one_shop else ""} &middot; affiliate links</span><h2>{e["title"]}</h2><p class="board-intro">{e.get("intro", "")}</p>{f'<a class="board-more" href="{story_href}">Read the story &rarr;</a>' if story_href else ""}</div>
-<div class="board-rail n{n}{" scroll" if e.get("scroll") else ""}" role="list" aria-label="{n} pieces">{"".join(cards)}</div>
+<div class="board-rail n{n}{" scroll" if e.get("scroll") else ""}{" c3" if e.get("cols") == 3 else ""}" role="list" aria-label="{n} pieces">{"".join(cards)}</div>
 {story}
 </div></section>'''
 
@@ -633,7 +678,10 @@ def marquee(strip_html):
 def edit_rail(current_slug, limit=10):
     """'From The Edit' at the foot of an article: a swipeable row of pieces from the edits of *other*
     articles, so every story ends with a few of the editor's picks."""
-    picks = [(pr, e) for a in ARTICLES if a["slug"] != current_slug for e in (a.get("edits") or [])
+    me = next((x for x in ARTICLES if x["slug"] == current_slug), None)
+    g = group_of(me) if me else None
+    others = sorted((x for x in ARTICLES if x["slug"] != current_slug), key=lambda x: group_of(x) != g)   # same section first
+    picks = [(pr, e) for a in others for e in (a.get("edits") or [])
              for pr in e["products"] if pr.get("image")][:limit]
     if not picks:
         return ""
@@ -723,6 +771,8 @@ def build():
         subs = {e["title"]: f'{GL.get(group_of(a), "")} &middot; {len(e["products"])} pieces' for a, e in all_edits}
         present = [k for k in GROUPS if any(group_of(a) == k for a, _ in all_edits)]
         chips = "".join(f'<a href="{k}.html">{GL[k]}</a>' for k in present)
+        for ex in SITE.get("theme_extra", []):   # seasonal chips that point straight at an article, e.g. New Year's Eve
+            chips = (f'<a href="{ex["href"]}">{ex["label"]}</a>' + chips) if ex.get("first") else (chips + f'<a href="{ex["href"]}">{ex["label"]}</a>')
         home_edit = (f'''<section class="wrap home-edit"><div class="sec-head"><h2>The Edit</h2><span class="sec-links"><a href="the-edit.html">By look</a><a href="our-picks.html">By piece</a></span></div>
 <nav class="theme-chips" aria-label="Shop by theme">{chips}</nav><p class="disclose" style="text-align:left;margin:0">{DISCLOSURE_SHORT}</p></section>'''
                      + marquee(edit_strip([e for _, e in all_edits], heading="Browse by theme", base="the-edit.html", narrow=False, place="home", subs=subs)).replace('class="wrap edit-strip"', 'class="wrap edit-strip home-strip"'))
@@ -793,15 +843,21 @@ def build():
         more = "\n".join(card(o, 1) for o in others)
         shop = shop_block(a.get("products"))
         rail = edit_rail(a["slug"])
+        if not a.get("edits"):   # an article without its own edit ends with every edit from its section
+            sec = [e for x in ARTICLES if group_of(x) == g and x["slug"] != a["slug"] for e in (x.get("edits") or [])]
+            if sec:
+                heading = f"The {GROUPS[g]['title'].lower()} edits"
+                rail = (edit_strip(sec, heading=heading, base="/the-edit.html", narrow=False, place="foot")
+                        .replace('class="wrap edit-strip"', 'class="wrap edit-strip home-strip foot-strip"')) + rail
         has_aff = bool(shop) or bool(rail) or bool(a.get("edits")) or any(is_affiliate(u) for u in re.findall(r'href="([^"]+)"', a["body"]))
         notice = f'<div class="wrap narrow"><p class="disclose">{DISCLOSURE_SHORT}</p></div>' if has_aff else ""
         body = f"""<article>
 {head_block(a['category'], a['title'], a['dek'], f"{a['date']} &middot; {a['read']} read", f"/{g}.html")}
 {notice}
 {edit_strip(a.get("edits"))}
-<div class="wrap">{tile(a.get('tile_word', a['category']), 'hero-tile', img=a.get('image'), depth=1)}</div>
+{hero_products(a) or ("" if (a.get('image') or {}).get('hero', True) is False else f'<div class="wrap">{tile(a.get("tile_word", a["category"]), "hero-tile", img=a.get("image"), depth=1)}</div>')}
 {body_with_edits(a['body'], a.get("edits"))}
-{shop}{rail}</article>
+{shop}{pin_board(a)}{rail}</article>
 <section class="wrap sec" style="border-top:1px solid var(--line)"><div class="sec-head"><h2>Keep reading</h2><a href="/journal/index.html">All articles</a></div><div class="grid">{more}</div></section>"""
         body = mark_affiliate_links(body)
         write(f"journal/{a['slug']}.html", shell(f"{a.get('seo_title', a['title'])} · {SITE['name']}", a.get("seo_desc", a["dek"]), body, 1, g, f"journal/{a['slug']}.html", image=a.get("image"), article=a))
@@ -830,7 +886,7 @@ def build():
                  ("cases", "Suitcases", {"suitcase"}),
                  ("jewelry", "Jewelry", {"necklace", "ring", "bracelet", "earrings"}),
                  ("watches", "Watches", {"watch"}),
-                 ("extras", "Accessories", {"scarf", "sunglasses", "cap", "beret", "hat", "gloves", "mittens", "belt", "tights", "headband", "headphones"})]
+                 ("extras", "Accessories", {"scarf", "sunglasses", "cap", "beret", "hat", "hood", "gloves", "mittens", "belt", "tights", "headband", "headphones"})]
     seen, picks = {}, []
     newest = sorted(all_edits, key=lambda ae: (ae[0]["category"] != "Gift guide", iso_date(ae[0]["date"])), reverse=True)   # newest looks first; "From" points to the newest look
     for a, e in newest:
@@ -863,7 +919,7 @@ def build():
             sub = (" s-western" if any(w in nm for w in ("cowboy", "western", "biker")) else
                    " s-knee" if "knee" in nm else " s-ankle" if ("ankle" in nm or "chelsea" in nm) else "")
         elif p["cat"] == "extras":
-            sub = {"sunglasses": " s-sunglasses", "cap": " s-hats", "beret": " s-hats", "hat": " s-hats", "headband": " s-hats",
+            sub = {"sunglasses": " s-sunglasses", "cap": " s-hats", "beret": " s-hats", "hat": " s-hats", "hood": " s-hats", "headband": " s-hats",
                    "gloves": " s-gloves", "mittens": " s-gloves", "scarf": " s-scarves", "tights": " s-tights", "belt": " s-belts"}.get(pr.get("type"), "")
         elif p["cat"] == "jewelry":
             sub = {"necklace": " s-necklaces", "ring": " s-rings", "bracelet": " s-bracelets", "earrings": " s-earrings"}.get(pr.get("type"), "")
