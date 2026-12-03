@@ -3,6 +3,7 @@ usage: fireworks.py src out_prefix crop(x0,y0,x1,y1) width secs"""
 import sys, numpy as np, subprocess, tempfile, os, math
 from PIL import Image, ImageFilter
 src, out, crop, W, secs = sys.argv[1], sys.argv[2], [int(v) for v in sys.argv[3].split(',')], int(sys.argv[4]), float(sys.argv[5])
+SKY = float(sys.argv[6]) if len(sys.argv) > 6 else 0.78   # fraction of the height where the skyline starts
 FPS = 24
 im = Image.open(src).convert('RGB').crop(crop)
 H = round(im.height * W / im.width); im = im.resize((W, H), Image.LANCZOS)
@@ -18,8 +19,13 @@ a = a * dark * (1 - 0.35*sky) + night * sky * (1 - y) * 0.45
 a = a * (1 + 0.25*warm)                                          # tower keeps its glow
 a = L*0.12 + a*0.88
 base = np.clip(a, 0, 1)
+_b = Image.fromarray((base*255).astype(np.uint8))      # sharpen: a little everywhere, more on the tower's ironwork
+_s1 = np.asarray(_b.filter(ImageFilter.UnsharpMask(radius=1.2, percent=70, threshold=2))).astype(np.float32)/255
+_s2 = np.asarray(_b.filter(ImageFilter.UnsharpMask(radius=2.2, percent=170, threshold=1))).astype(np.float32)/255
+_tm = np.clip(warm * 1.5, 0, 1) * (y < SKY + 0.15)
+base = _s1 * (1 - _tm) + _s2 * _tm
 behind = np.asarray(Image.fromarray((np.clip(1 - warm[..., 0]*1.6, 0, 1)*255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(1.5))).astype(np.float32)[..., None]/255
-behind = behind * np.clip((0.78 - y) * 6, 0, 1)            # nothing below the skyline
+behind = behind * np.clip((SKY - y) * 6, 0, 1)            # nothing below the skyline
 rng = np.random.default_rng(7)
 N = int(secs * FPS)
 # bursts: (t0, x, y, colour, size, n)
@@ -28,7 +34,7 @@ bursts = []
 for k in range(11):
     t0 = (k * secs / 11 + rng.uniform(-.15, .15)) % secs
     side = rng.choice([-1, 1])
-    x = W * ((k * 0.37 + rng.uniform(-.06, .06)) % 0.9 + 0.05); yy = H * rng.uniform(0.08, 0.42)
+    x = W * ((k * 0.37 + rng.uniform(-.06, .06)) % 0.9 + 0.05); yy = H * rng.uniform(0.06, SKY * 0.55)
     bursts.append((t0, x, yy, cols[k % len(cols)], rng.uniform(0.11, 0.17) * W, 230))
 LIFE = 2.4
 from PIL import ImageDraw
