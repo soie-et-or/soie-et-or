@@ -6,7 +6,7 @@ src, out, crop, W, secs = sys.argv[1], sys.argv[2], [int(v) for v in sys.argv[3]
 SKY = float(sys.argv[6]) if len(sys.argv) > 6 else 0.78   # fraction of the height where the skyline starts
 FPS = 24
 im = Image.open(src).convert('RGB').crop(crop)
-H = round(im.height * W / im.width); im = im.resize((W, H), Image.LANCZOS)
+H = round(im.height * W / im.width) // 2 * 2; im = im.resize((W, H), Image.LANCZOS)
 a = np.asarray(im).astype(np.float32) / 255
 # dusk: darken more at the top (sky), cool the sky toward deep navy, keep the warm tower
 y = np.linspace(0, 1, H)[:, None, None]
