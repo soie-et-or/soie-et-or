@@ -259,6 +259,7 @@ html{scroll-behavior:smooth}
 .board-rail.n6{grid-template-columns:repeat(3,minmax(0,1fr))}
 .board-rail.n7,.board-rail.n8{grid-template-columns:repeat(4,minmax(0,1fr))}
 .board-rail.n5 .piece{grid-column:span 2}
+.board-rail.c3{grid-template-columns:repeat(3,minmax(0,1fr))}   /* per board: three across, whatever the count */
 .board-rail.n5 .piece:nth-child(4){grid-column:2/4}
 .board-rail.n5 .piece:nth-child(5){grid-column:4/6}
 .board-rail.scroll{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;scrollbar-width:thin;scrollbar-color:var(--line) transparent}
@@ -596,7 +597,7 @@ def edit_board(e, story_href="", place="art"):
     return f'''<section class="board" id="{edit_id(e)}" aria-label="{html_lib.escape(e["title"], quote=True)}">
 <div class="wrap board-in">
 <div class="board-text"><span class="label">The Edit{f" &middot; {one_shop}" if one_shop else ""} &middot; affiliate links</span><h2>{e["title"]}</h2><p class="board-intro">{e.get("intro", "")}</p>{f'<a class="board-more" href="{story_href}">Read the story &rarr;</a>' if story_href else ""}</div>
-<div class="board-rail n{n}{" scroll" if e.get("scroll") else ""}" role="list" aria-label="{n} pieces">{"".join(cards)}</div>
+<div class="board-rail n{n}{" scroll" if e.get("scroll") else ""}{" c3" if e.get("cols") == 3 else ""}" role="list" aria-label="{n} pieces">{"".join(cards)}</div>
 {story}
 </div></section>'''
 
