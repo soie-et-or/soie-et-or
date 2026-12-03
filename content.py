@@ -457,7 +457,61 @@ ARTICLES = [
 <h2>The quiet arithmetic</h2>
 <p>An expensive piece worn every day for twenty years is, in the end, a modest purchase. A cheap one that sits in a drawer is not. That is the logic of <a href="/journal/cost-per-wear.html">cost per wear</a>, and it applies to gold more than to anything else in a wardrobe. Once you have it, wear it the way we describe in <a href="/journal/everyday-gold-jewelry.html">our guide to everyday gold</a>: with knitwear, with denim, and without a second thought.</p>
 """
- }
+ },
+ {
+  "slug": "winter-boot-care",
+  "seo_title": "How to Care for Leather and Suede Boots in Winter",
+  "seo_desc": "How to protect leather and suede boots from rain and road salt, remove salt stains, dry wet boots without cracking them and store them so they last for years.",
+  "title": "Rain, Salt and Radiators: How to Care for Your Boots in Winter",
+  "dek": "Good boots are bought for years, not for one season. A few calm habits, from the first rain to the spring clear-out, keep leather and suede looking their best.",
+  "category": "Boots",
+  "tile_word": "Soin",
+  "date": "1 December 2026",
+  "read": "5 min",
+  "tone": "ink",
+  "body": """
+<p>A good pair of boots is one of the few things in a wardrobe that gets better with age. The leather softens, takes the shape of your foot and picks up a quiet patina. Winter is also the season most likely to ruin them: rain, slush, road salt and the radiator you put them next to when you come home. None of this needs special skill. It needs a few habits, done at the right moment.</p>
+<h2>Before the first wear</h2>
+<p>The best care happens before anything goes wrong. Treat new boots with a protector spray made for their material, smooth leather or suede, and let it dry fully before you go out. Repeat a few times through the season, more often if you walk a lot in the wet. It will not make a boot waterproof, but it slows water and salt down long enough for you to get home.</p>
+<p>Two more things are worth doing early:</p>
+<ul>
+<li>Ask a cobbler about a thin protective rubber sole on leather-soled boots. It adds grip on wet stones and saves the original sole.</li>
+<li>Look at the heels. A worn heel tip is cheap to replace; a worn heel block is not.</li>
+</ul>
+<h2>When you come in from the rain</h2>
+<p>Wet boots need patience more than anything else. Wipe off mud and grit with a soft, slightly damp cloth, then stuff them loosely with newspaper or kitchen paper to draw out the moisture and hold the shape. Change the paper if it gets soaked. Let them dry slowly at room temperature, overnight or longer.</p>
+<p>The one thing never to do is put them on or next to the radiator, by the fire or under a hairdryer. Fast heat dries the leather unevenly and can leave it stiff and cracked, and suede can shrink. If you wear the same boots every day in a wet week, alternate with a second pair so each one has a full day to dry.</p>
+<h2>Salt stains on smooth leather</h2>
+<p>Road salt leaves those white tide lines along the side of the boot. Deal with them soon: left for weeks, salt dries out the leather and can mark it for good.</p>
+<ol>
+<li>Let the boots dry first, then brush off any loose salt.</li>
+<li>Mix a little white vinegar with water. Care guides vary between one part vinegar to two of water and equal parts; start with the milder mix.</li>
+<li>Dampen a soft cloth, wring it out well and wipe the white lines gently. Do not soak the leather.</li>
+<li>Wipe again with a cloth dampened in plain water, and let the boots dry naturally.</li>
+<li>Once dry, feed the leather with a conditioner or cream in the right colour, then buff.</li>
+</ol>
+<p>Test anything new on a hidden spot first, such as the inside of the shaft near the heel. Some creams and oils darken leather, especially lighter shades.</p>
+<h2>Salt and water on suede</h2>
+<p>Suede asks for a lighter hand, because too much water leaves rings of its own. Wait until the boot is completely dry, then work in this order:</p>
+<ul>
+<li>A suede brush first, brushing in the direction of the nap to lift dirt and salt.</li>
+<li>A suede eraser for marks that stay, rubbed gently, then brush again.</li>
+<li>Only for stubborn salt lines, a cloth barely touched with white vinegar, dabbed rather than rubbed. Let it dry and brush once more.</li>
+<li>If the nap looks flat, hold the boot briefly over steam from a kettle, at a safe distance, then brush it up.</li>
+</ul>
+<p>Spray suede again once it is clean and dry. Dark brown and black suede are far more forgiving in winter than pale shades, which is worth remembering when you buy.</p>
+<h2>Tall boots and storage</h2>
+<p>Knee-high and riding boots lose their line if the shaft folds over. Use boot shapers, or roll up a magazine and slip it inside. At the end of winter, clean and condition every pair before you put it away, so salt does not sit in the leather all summer. Store them in cotton dust bags or a box, somewhere cool and dry, never in plastic.</p>
+<h2>A small winter routine</h2>
+<ul>
+<li>Every evening after rain: wipe, stuff, dry slowly.</li>
+<li>Every week in salt season: check for white lines and remove them.</li>
+<li>Every month: condition smooth leather, brush suede, renew the spray.</li>
+<li>Every spring: clean, condition, visit the cobbler, store.</li>
+</ul>
+<p>Ten minutes a week is a small price for boots that last. If you are still choosing which pairs to keep, start with <a href="/journal/three-boots-parisian-wardrobe.html">the three boots every Parisian wardrobe needs</a>; and if the price of a good pair gives you pause, <a href="/journal/cost-per-wear.html">cost per wear</a> explains why looking after them is the real saving.</p>
+""",
+ },
 ]
 
 ABOUT = """
