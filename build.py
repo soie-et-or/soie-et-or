@@ -406,7 +406,7 @@ def shell(title, desc, body, depth, current="", canonical="", image=None, articl
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="robots" content="max-image-preview:large">
+<meta name="robots" content="max-image-preview:large">{("<meta name=\"" + SITE["daisycon_verify"][0] + "\" content=\"" + SITE["daisycon_verify"][1] + "\" />") if canonical == "" and SITE.get("daisycon_verify") else ""}
 <title>{html_lib.escape(title, quote=False)}</title>
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
