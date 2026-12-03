@@ -241,6 +241,7 @@ html{scroll-behavior:smooth}
 .pick-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 30px}
 @media (max-width:640px){.pick-chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:-16px;padding-inline:16px;padding-bottom:2px}.pick-chips::-webkit-scrollbar{display:none}.pick-chips label{flex:0 0 auto;white-space:nowrap}}
 .sec-links{display:flex;gap:22px}
+.hero-products{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:12px;margin-bottom:44px}.hp-cell{display:flex;flex-direction:column;gap:8px;text-decoration:none;color:var(--ink)}.hp-cell img{width:100%;aspect-ratio:885/1000;object-fit:contain;background:#fff}@media (max-width:760px){.hero-products{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-16px;padding-inline:16px}.hp-cell{flex:0 0 44%;scroll-snap-align:start}}
 .pin-band{background:var(--silk);margin:56px 0 0;padding:44px 0;text-align:center}.pin-band .wrap{display:flex;flex-direction:column;align-items:center;gap:10px}.pin-name{font:italic 400 clamp(28px,3.4vw,40px)/1.1 var(--display);color:var(--ink);margin:0}.pin-sub{margin:0 0 10px;color:var(--muted)}.pin-band .btn{align-self:center;margin-inline:auto;width:auto}
 .strip-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px}.strip-head a{margin-left:auto;font:500 11px/1 var(--body);letter-spacing:.2em;text-transform:uppercase;color:var(--ink);text-underline-offset:4px;white-space:nowrap}
 .view-tabs{display:flex;justify-content:center;gap:28px;margin:-6px auto 30px}
@@ -463,6 +464,28 @@ def srcset(file, depth, sizes):
     items = [f"{p}{base}-{w}.webp {w}w" for w in WEBP_SIZES if os.path.exists(os.path.join(folder, f"{base}-{w}.webp"))]
     items.append(f"{p}{base}.webp {full}w")
     return f' srcset="{", ".join(items)}" sizes="{sizes}"'
+
+def hero_products(a):
+    """A header made of the pieces the article recommends: product photos side by side, unaltered,
+    each linking to the piece (for articles without a photo of their own)."""
+    keys = a.get("hero_products")
+    if not keys:
+        return ""
+    byp = {}
+    for x in ARTICLES:
+        for e in x.get("edits") or []:
+            for pr in e["products"]:
+                byp.setdefault(pr["url_eu"].rsplit("-", 1)[-1].lower(), pr)
+    cells = []
+    for k in keys:
+        k, lab = (k.split("|", 1) + [""])[:2]
+        pr = byp.get(k.lower())
+        if not pr:
+            continue
+        alt = html_lib.escape(f'{pr["brand"]} {pr["name"]}', quote=True)
+        url = tag(pr.get(f"url_{DEFAULT_REGION}") or pr.get("url_eu"), f"hero-{a['slug']}")
+        cells.append(f'<a class="hp-cell" href="{url}" {AFF_ATTRS}><img src="{pr["image"]}" alt="{alt}"><span class="label">{lab or TYPE_WORD.get(pr["type"], "")} &middot; {pr["brand"]}</span></a>')
+    return f'<div class="wrap hero-products" style="--n:{len(cells)}">{"".join(cells)}</div>'
 
 def pin_board(a):
     """A band at the end of an article: the Pinterest board where its looks live."""
@@ -832,7 +855,7 @@ def build():
 {head_block(a['category'], a['title'], a['dek'], f"{a['date']} &middot; {a['read']} read", f"/{g}.html")}
 {notice}
 {edit_strip(a.get("edits"))}
-{"" if (a.get('image') or {}).get('hero', True) is False else f'<div class="wrap">{tile(a.get("tile_word", a["category"]), "hero-tile", img=a.get("image"), depth=1)}</div>'}
+{hero_products(a) or ("" if (a.get('image') or {}).get('hero', True) is False else f'<div class="wrap">{tile(a.get("tile_word", a["category"]), "hero-tile", img=a.get("image"), depth=1)}</div>')}
 {body_with_edits(a['body'], a.get("edits"))}
 {shop}{pin_board(a)}{rail}</article>
 <section class="wrap sec" style="border-top:1px solid var(--line)"><div class="sec-head"><h2>Keep reading</h2><a href="/journal/index.html">All articles</a></div><div class="grid">{more}</div></section>"""

@@ -460,7 +460,7 @@ ARTICLES = [
 """
  },
  {
-  "slug": "winter-boot-care", 'pinterest_board': {'name': 'Chic & Cool Boots Outfits', 'url': 'https://www.pinterest.com/SoieetOr/chic-cool-boots-outfits/'},
+  "slug": "winter-boot-care", 'hero_products': ['p01100967|Smooth leather', 'p01245155|Riding boot', 'p01063991|Suede knee-high', 'p01232148|Suede & shearling', 'p01210569|Western'], 'pinterest_board': {'name': 'Chic & Cool Boots Outfits', 'url': 'https://www.pinterest.com/SoieetOr/chic-cool-boots-outfits/'},
   "seo_title": "How to Care for Leather and Suede Boots in Winter",
   "seo_desc": "How to protect leather and suede boots from rain and road salt, remove salt stains, dry wet boots without cracking them and store them so they last for years.",
   "title": "Rain, Salt and Radiators: How to Care for Your Boots in Winter",
