@@ -828,7 +828,7 @@ def build():
 {head_block(a['category'], a['title'], a['dek'], f"{a['date']} &middot; {a['read']} read", f"/{g}.html")}
 {notice}
 {edit_strip(a.get("edits"))}
-<div class="wrap">{tile(a.get('tile_word', a['category']), 'hero-tile', img=(a.get('image') if (a.get('image') or {}).get('hero', True) else None), depth=1)}</div>
+{"" if (a.get('image') or {}).get('hero', True) is False else f'<div class="wrap">{tile(a.get("tile_word", a["category"]), "hero-tile", img=a.get("image"), depth=1)}</div>'}
 {body_with_edits(a['body'], a.get("edits"))}
 {shop}{rail}{pin_board(a)}</article>
 <section class="wrap sec" style="border-top:1px solid var(--line)"><div class="sec-head"><h2>Keep reading</h2><a href="/journal/index.html">All articles</a></div><div class="grid">{more}</div></section>"""
