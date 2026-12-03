@@ -127,7 +127,7 @@ ARTICLES = [
 """
  },
  {
-  "slug": "pre-owned-cartier-watch-guide",
+  "slug": "pre-owned-cartier-watch-guide", 'pinterest_board': {'name': 'Luxury Watches for Women', 'url': 'https://www.pinterest.com/SoieetOr/luxury-watches-for-women/'},
   "seo_title": 'Buying a Pre-Owned Cartier Watch: What to Check',
   "title": "Buying a Pre-Owned Cartier Watch: What to Check Before You Pay",
   "dek": "A pre-owned watch can be a smart way into fine watchmaking. Here is how to buy one with confidence.",
@@ -373,7 +373,7 @@ ARTICLES = [
 """
  },
  {
-  "slug": "the-case-for-a-small-watch",
+  "slug": "the-case-for-a-small-watch", 'pinterest_board': {'name': 'Luxury Watches for Women', 'url': 'https://www.pinterest.com/SoieetOr/luxury-watches-for-women/'},
   "seo_title": 'Small Gold Watches for Women: Why Petite Wins',
   "title": "The Case for a Small Watch",
   "dek": "Big dials had their decade. A small, slim watch is quieter, easier to wear and closer to how Parisian women have always worn time.",
