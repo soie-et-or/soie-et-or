@@ -470,10 +470,10 @@ def pin_board(a):
     if not b:
         return ""
     return (f'<section class="pin-band" aria-label="On Pinterest"><div class="wrap narrow">'
-            f'<span class="label">On Pinterest</span>'
+            f'<span class="label">More inspiration on Pinterest</span>'
             f'<p class="pin-name">{b["name"]}</p>'
-            f'<p class="pin-sub">More looks like these, saved one by one.</p>'
-            f'<a class="btn btn-solid" href="{b["url"]}" rel="noopener" target="_blank">Follow the board</a>'
+            f'<p class="pin-sub">Our Pinterest board, with more looks like these to save and come back to.</p>'
+            f'<a class="btn btn-solid" href="{b["url"]}" rel="noopener" target="_blank">Explore on Pinterest</a>'
             f'</div></section>')
 
 def tile(word, cls="", img=None, depth=0):
