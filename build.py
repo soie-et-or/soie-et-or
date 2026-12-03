@@ -241,6 +241,7 @@ html{scroll-behavior:smooth}
 .pick-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 30px}
 @media (max-width:640px){.pick-chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:-16px;padding-inline:16px;padding-bottom:2px}.pick-chips::-webkit-scrollbar{display:none}.pick-chips label{flex:0 0 auto;white-space:nowrap}}
 .sec-links{display:flex;gap:22px}
+.pin-board{display:flex;flex-direction:column;gap:8px;padding-block:8px 48px}.pin-board a{font:400 22px/1.3 var(--display);color:var(--ink);text-underline-offset:5px}
 .strip-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px}.strip-head a{margin-left:auto;font:500 11px/1 var(--body);letter-spacing:.2em;text-transform:uppercase;color:var(--ink);text-underline-offset:4px;white-space:nowrap}
 .view-tabs{display:flex;justify-content:center;gap:28px;margin:-6px auto 30px}
 .view-tabs a{font:500 11px/1 var(--body);letter-spacing:.22em;text-transform:uppercase;color:var(--muted);text-decoration:none;padding:8px 2px;border-bottom:1px solid transparent}
@@ -462,6 +463,14 @@ def srcset(file, depth, sizes):
     items = [f"{p}{base}-{w}.webp {w}w" for w in WEBP_SIZES if os.path.exists(os.path.join(folder, f"{base}-{w}.webp"))]
     items.append(f"{p}{base}.webp {full}w")
     return f' srcset="{", ".join(items)}" sizes="{sizes}"'
+
+def pin_board(a):
+    """A quiet line at the end of an article: the Pinterest board where its looks live."""
+    b = a.get("pinterest_board")
+    if not b:
+        return ""
+    return (f'<div class="wrap narrow pin-board"><span class="label">More on Pinterest</span>'
+            f'<a href="{b["url"]}" rel="noopener" target="_blank">Follow our {b["name"]} board &rarr;</a></div>')
 
 def tile(word, cls="", img=None, depth=0):
     """A photo when one is set ({file, alt, pos}), otherwise the silk tile with an italic word."""
@@ -812,7 +821,7 @@ def build():
 {edit_strip(a.get("edits"))}
 <div class="wrap">{tile(a.get('tile_word', a['category']), 'hero-tile', img=(a.get('image') if (a.get('image') or {}).get('hero', True) else None), depth=1)}</div>
 {body_with_edits(a['body'], a.get("edits"))}
-{shop}{rail}</article>
+{shop}{rail}{pin_board(a)}</article>
 <section class="wrap sec" style="border-top:1px solid var(--line)"><div class="sec-head"><h2>Keep reading</h2><a href="/journal/index.html">All articles</a></div><div class="grid">{more}</div></section>"""
         body = mark_affiliate_links(body)
         write(f"journal/{a['slug']}.html", shell(f"{a.get('seo_title', a['title'])} · {SITE['name']}", a.get("seo_desc", a["dek"]), body, 1, g, f"journal/{a['slug']}.html", image=a.get("image"), article=a))
