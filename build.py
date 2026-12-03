@@ -510,7 +510,7 @@ def shop_block(products):
 
 TYPE_WORD = {"necklace": "Collier", "ring": "Bague", "bracelet": "Bracelet", "earrings": "Boucles", "watch": "Montre", "boot": "Bottes",
              "camisole": "Caraco", "bra": "Soutien-gorge", "bralette": "Bralette", "bodysuit": "Body", "corset": "Corset", "top": "Haut",
-             "slip dress": "Nuisette", "gown": "Robe", "dress": "Robe", "coat": "Manteau", "jacket": "Veste", "blazer": "Blazer", "cardigan": "Gilet", "knit jacket": "Gilet", "sweater": "Pull", "jeans": "Jean", "trousers": "Pantalon", "shirt": "Chemise", "bag": "Sac", "suitcase": "Valise", "sneakers": "Baskets", "loafers": "Mocassins", "sunglasses": "Lunettes", "cap": "Casquette", "hat": "Chapeau", "beret": "Béret", "gloves": "Gants", "mittens": "Moufles", "scarf": "Écharpe", "headphones": "Casque", "t-shirt": "T-shirt", "blouse": "Blouse",  "belt": "Ceinture", "tights": "Collant", "skirt": "Jupe", "shorts": "Short", "pyjama trousers": "Pyjama", "pyjama top": "Pyjama", "headband": "Bandeau"}
+             "slip dress": "Nuisette", "gown": "Robe", "dress": "Robe", "coat": "Manteau", "jacket": "Veste", "blazer": "Blazer", "cardigan": "Gilet", "knit jacket": "Gilet", "sweater": "Pull", "jeans": "Jean", "trousers": "Pantalon", "shirt": "Chemise", "bag": "Sac", "suitcase": "Valise", "sneakers": "Baskets", "loafers": "Mocassins", "sunglasses": "Lunettes", "cap": "Casquette", "hat": "Chapeau", "hood": "Capuche", "beret": "Béret", "gloves": "Gants", "mittens": "Moufles", "scarf": "Écharpe", "headphones": "Casque", "t-shirt": "T-shirt", "blouse": "Blouse",  "belt": "Ceinture", "tights": "Collant", "skirt": "Jupe", "shorts": "Short", "pyjama trousers": "Pyjama", "pyjama top": "Pyjama", "headband": "Bandeau"}
 
 AFF_ATTRS = 'rel="sponsored nofollow noopener" target="_blank"'
 DEFAULT_REGION = "eu"   # where a click on the photo or name goes: "eu" (EU/UK programme) or "us"
@@ -830,7 +830,7 @@ def build():
                  ("cases", "Suitcases", {"suitcase"}),
                  ("jewelry", "Jewelry", {"necklace", "ring", "bracelet", "earrings"}),
                  ("watches", "Watches", {"watch"}),
-                 ("extras", "Accessories", {"scarf", "sunglasses", "cap", "beret", "hat", "gloves", "mittens", "belt", "tights", "headband", "headphones"})]
+                 ("extras", "Accessories", {"scarf", "sunglasses", "cap", "beret", "hat", "hood", "gloves", "mittens", "belt", "tights", "headband", "headphones"})]
     seen, picks = {}, []
     newest = sorted(all_edits, key=lambda ae: (ae[0]["category"] != "Gift guide", iso_date(ae[0]["date"])), reverse=True)   # newest looks first; "From" points to the newest look
     for a, e in newest:
@@ -863,7 +863,7 @@ def build():
             sub = (" s-western" if any(w in nm for w in ("cowboy", "western", "biker")) else
                    " s-knee" if "knee" in nm else " s-ankle" if ("ankle" in nm or "chelsea" in nm) else "")
         elif p["cat"] == "extras":
-            sub = {"sunglasses": " s-sunglasses", "cap": " s-hats", "beret": " s-hats", "hat": " s-hats", "headband": " s-hats",
+            sub = {"sunglasses": " s-sunglasses", "cap": " s-hats", "beret": " s-hats", "hat": " s-hats", "hood": " s-hats", "headband": " s-hats",
                    "gloves": " s-gloves", "mittens": " s-gloves", "scarf": " s-scarves", "tights": " s-tights", "belt": " s-belts"}.get(pr.get("type"), "")
         elif p["cat"] == "jewelry":
             sub = {"necklace": " s-necklaces", "ring": " s-rings", "bracelet": " s-bracelets", "earrings": " s-earrings"}.get(pr.get("type"), "")
