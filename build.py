@@ -241,7 +241,7 @@ html{scroll-behavior:smooth}
 .pick-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 30px}
 @media (max-width:640px){.pick-chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:-16px;padding-inline:16px;padding-bottom:2px}.pick-chips::-webkit-scrollbar{display:none}.pick-chips label{flex:0 0 auto;white-space:nowrap}}
 .sec-links{display:flex;gap:22px}
-.pin-board{display:flex;flex-direction:column;gap:8px;padding-block:8px 48px}.pin-board a{font:400 22px/1.3 var(--display);color:var(--ink);text-underline-offset:5px}
+.pin-band{background:var(--silk);margin:56px 0 0;padding:44px 0;text-align:center}.pin-band .wrap{display:flex;flex-direction:column;align-items:center;gap:10px}.pin-name{font:italic 400 clamp(28px,3.4vw,40px)/1.1 var(--display);color:var(--ink);margin:0}.pin-sub{margin:0 0 10px;color:var(--muted)}.pin-band .btn{align-self:center;margin-inline:auto;width:auto}
 .strip-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px}.strip-head a{margin-left:auto;font:500 11px/1 var(--body);letter-spacing:.2em;text-transform:uppercase;color:var(--ink);text-underline-offset:4px;white-space:nowrap}
 .view-tabs{display:flex;justify-content:center;gap:28px;margin:-6px auto 30px}
 .view-tabs a{font:500 11px/1 var(--body);letter-spacing:.22em;text-transform:uppercase;color:var(--muted);text-decoration:none;padding:8px 2px;border-bottom:1px solid transparent}
@@ -465,12 +465,16 @@ def srcset(file, depth, sizes):
     return f' srcset="{", ".join(items)}" sizes="{sizes}"'
 
 def pin_board(a):
-    """A quiet line at the end of an article: the Pinterest board where its looks live."""
+    """A band at the end of an article: the Pinterest board where its looks live."""
     b = a.get("pinterest_board")
     if not b:
         return ""
-    return (f'<div class="wrap narrow pin-board"><span class="label">More on Pinterest</span>'
-            f'<a href="{b["url"]}" rel="noopener" target="_blank">Follow our {b["name"]} board &rarr;</a></div>')
+    return (f'<section class="pin-band" aria-label="On Pinterest"><div class="wrap narrow">'
+            f'<span class="label">On Pinterest</span>'
+            f'<p class="pin-name">{b["name"]}</p>'
+            f'<p class="pin-sub">More looks like these, saved one by one.</p>'
+            f'<a class="btn btn-solid" href="{b["url"]}" rel="noopener" target="_blank">Follow the board</a>'
+            f'</div></section>')
 
 def tile(word, cls="", img=None, depth=0):
     """A photo when one is set ({file, alt, pos}), otherwise the silk tile with an italic word."""
@@ -830,7 +834,7 @@ def build():
 {edit_strip(a.get("edits"))}
 {"" if (a.get('image') or {}).get('hero', True) is False else f'<div class="wrap">{tile(a.get("tile_word", a["category"]), "hero-tile", img=a.get("image"), depth=1)}</div>'}
 {body_with_edits(a['body'], a.get("edits"))}
-{shop}{rail}{pin_board(a)}</article>
+{shop}{pin_board(a)}{rail}</article>
 <section class="wrap sec" style="border-top:1px solid var(--line)"><div class="sec-head"><h2>Keep reading</h2><a href="/journal/index.html">All articles</a></div><div class="grid">{more}</div></section>"""
         body = mark_affiliate_links(body)
         write(f"journal/{a['slug']}.html", shell(f"{a.get('seo_title', a['title'])} · {SITE['name']}", a.get("seo_desc", a["dek"]), body, 1, g, f"journal/{a['slug']}.html", image=a.get("image"), article=a))
