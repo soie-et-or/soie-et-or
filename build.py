@@ -162,6 +162,8 @@ img{max-width:100%;display:block}
 .hero-tile{aspect-ratio:16/7;max-width:100%;margin-bottom:44px}
 .tile.photo{padding:0}
 .tile.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tile.photo video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+@media (prefers-reduced-motion:reduce){.tile.photo video{display:none}}
 .hero .tile.photo{min-height:640px}
 @media (max-width:820px){.hero .tile.photo{min-height:0;height:72vw;max-height:320px}.hero-tile.photo{aspect-ratio:4/3}}
 .disclose{font-size:12.5px;line-height:1.5;color:var(--muted);text-align:center;margin:-18px auto 28px;max-width:60ch}
@@ -468,8 +470,14 @@ def tile(word, cls="", img=None, depth=0):
         hero = "hero-tile" in cls
         sizes = "(max-width:1300px) 100vw, 1280px" if hero else "(max-width:760px) 100vw, (max-width:1100px) 50vw, 33vw"
         load = 'fetchpriority="high"' if hero else 'loading="lazy"'
+        video = ""
+        if img.get("video") and hero:   # a short muted loop over the still; the still stays for reduced motion
+            v = f'{rel(depth)}assets/img/{img["video"]}'
+            video = (f'<video class="tile-video" autoplay muted loop playsinline preload="metadata" aria-hidden="true" '
+                     f'poster="{rel(depth)}assets/img/{img["file"]}" style="object-position:{pos}">'
+                     f'<source src="{v}.webm" type="video/webm"><source src="{v}.mp4" type="video/mp4"></video>')
         return (f'<div class="tile photo {cls}"><img src="{rel(depth)}assets/img/{img["file"]}"{srcset(img["file"], depth, sizes)} alt="{img["alt"]}" '
-                f'{load} style="object-position:{pos}"></div>')
+                f'{load} style="object-position:{pos}">{video}</div>')
     return f'<div class="tile {cls}" aria-hidden="true"><span class="rule"></span><span class="word">{word}</span></div>'
 
 def card_img(a):
