@@ -651,7 +651,10 @@ def marquee(strip_html):
 def edit_rail(current_slug, limit=10):
     """'From The Edit' at the foot of an article: a swipeable row of pieces from the edits of *other*
     articles, so every story ends with a few of the editor's picks."""
-    picks = [(pr, e) for a in ARTICLES if a["slug"] != current_slug for e in (a.get("edits") or [])
+    me = next((x for x in ARTICLES if x["slug"] == current_slug), None)
+    g = group_of(me) if me else None
+    others = sorted((x for x in ARTICLES if x["slug"] != current_slug), key=lambda x: group_of(x) != g)   # same section first
+    picks = [(pr, e) for a in others for e in (a.get("edits") or [])
              for pr in e["products"] if pr.get("image")][:limit]
     if not picks:
         return ""
@@ -813,6 +816,12 @@ def build():
         more = "\n".join(card(o, 1) for o in others)
         shop = shop_block(a.get("products"))
         rail = edit_rail(a["slug"])
+        if not a.get("edits"):   # an article without its own edit ends with every edit from its section
+            sec = [e for x in ARTICLES if group_of(x) == g and x["slug"] != a["slug"] for e in (x.get("edits") or [])]
+            if sec:
+                heading = f"The {GROUPS[g]['title'].lower()} edits"
+                rail = (edit_strip(sec, heading=heading, base="/the-edit.html", narrow=False, place="foot")
+                        .replace('class="wrap edit-strip"', 'class="wrap edit-strip home-strip foot-strip"')) + rail
         has_aff = bool(shop) or bool(rail) or bool(a.get("edits")) or any(is_affiliate(u) for u in re.findall(r'href="([^"]+)"', a["body"]))
         notice = f'<div class="wrap narrow"><p class="disclose">{DISCLOSURE_SHORT}</p></div>' if has_aff else ""
         body = f"""<article>
