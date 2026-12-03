@@ -732,6 +732,8 @@ def build():
         subs = {e["title"]: f'{GL.get(group_of(a), "")} &middot; {len(e["products"])} pieces' for a, e in all_edits}
         present = [k for k in GROUPS if any(group_of(a) == k for a, _ in all_edits)]
         chips = "".join(f'<a href="{k}.html">{GL[k]}</a>' for k in present)
+        for ex in SITE.get("theme_extra", []):   # seasonal chips that point straight at an article, e.g. New Year's Eve
+            chips = (f'<a href="{ex["href"]}">{ex["label"]}</a>' + chips) if ex.get("first") else (chips + f'<a href="{ex["href"]}">{ex["label"]}</a>')
         home_edit = (f'''<section class="wrap home-edit"><div class="sec-head"><h2>The Edit</h2><span class="sec-links"><a href="the-edit.html">By look</a><a href="our-picks.html">By piece</a></span></div>
 <nav class="theme-chips" aria-label="Shop by theme">{chips}</nav><p class="disclose" style="text-align:left;margin:0">{DISCLOSURE_SHORT}</p></section>'''
                      + marquee(edit_strip([e for _, e in all_edits], heading="Browse by theme", base="the-edit.html", narrow=False, place="home", subs=subs)).replace('class="wrap edit-strip"', 'class="wrap edit-strip home-strip"'))

@@ -34,6 +34,7 @@ SITE = {
          "cta": "See the gift edit", "href": "journal/buying-gold-jewelry-high-prices.html#edit-the-jewelry-gift-edit"},
     ],
     "daisycon_verify": ("b2436a490a2244b", "dde7643fe13d0fbeb1b931579b48b063"),   # Daisycon media verification (front page only)
+    "theme_extra": [{"label": "New Year's Eve", "href": "journal/new-years-eve-outfits.html", "first": True}],
     "lead": "what-is-quiet-luxury",
     "lead_cta": "See the three looks",
     "lead_kicker": "Our styling advice for the winter",
