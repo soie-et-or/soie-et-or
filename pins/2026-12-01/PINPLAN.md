@@ -8,7 +8,7 @@ No affiliate links in pins: every pin links to soie-et-or.com.
 |---|---|---|---|
 | Fri 4 Dec, 20:00 | 1-vr-4-dec-nye-outfits.mp4 | New Year's Eve Outfit Ideas: Chic NYE Looks, the Parisian Way | New Year's Eve Outfits |
 | Sun 6 Dec, 20:00 | 2-zo-6-dec-under-the-tree.mp4 | Christmas Gift Ideas for Her: Shearling, Leather and Wool | Quiet Luxury |
-| Tue 8 Dec, 20:00 | 3-di-8-dec-nights-in.mp4 | Silk Loungewear for Cosy Nights In, the French Way | Elegant French Lingerie |
+| Tue 8 Dec, 20:00 | 3-di-8-dec-nights-in.mp4 | French Silk and Lace for Nights In and Nights Out | Elegant French Lingerie |
 | Thu 10 Dec, 20:00 | 4-do-10-dec-winter-capsule.mp4 | Parisian Capsule Wardrobe for Winter: 10 Pieces, Endless Outfits | Parisian Capsule Wardrobe |
 | Sat 12 Dec, 20:00 | 5-za-12-dec-pre-owned-cartier.mp4 | Buying a Pre-Owned Cartier Watch: What to Check First | Luxury Watches for Women |
 | Mon 14 Dec, 20:00 | 6-ma-14-dec-winter-boot-care.mp4 | How to Care for Leather and Suede Boots in Winter | Chic & Cool Boots Outfits |
@@ -54,20 +54,20 @@ Luxury Christmas gift ideas she will actually wear on a cold walk home: a shearl
 
 ## 03-nights-in
 
-![Silk Loungewear for Cosy Nights In, the French Way](03-nights-in.png)
+![French Silk and Lace for Nights In and Nights Out](03-nights-in.png)
 
 - **When:** Tue 8 Dec, 20:00
 - **Upload:** `3-di-8-dec-nights-in.mp4` (video); `3-di-8-dec-nights-in.png` as cover
 - **Type:** video pin (full-bleed photo, slow zoom)
 - **Board:** Elegant French Lingerie
-- **Title:** Silk Loungewear for Cosy Nights In, the French Way
-- **Link:** https://www.soie-et-or.com/journal/french-lingerie-guide.html#edit-the-nights-in-edit
-- **Tagged topics:** Silk pajamas · French lingerie · Loungewear · Silk sleepwear · Gifts for her
+- **Title:** French Silk and Lace for Nights In and Nights Out
+- **Link:** https://www.soie-et-or.com/journal/french-lingerie-guide.html
+- **Tagged topics:** French lingerie · Silk camisole · Lace top outfit · Night out outfit · Silk sleepwear · Gifts for her
 
 Description:
 
 ```
-Lace-trimmed silk to sleep in, or simply to spend a slow Sunday in. The French way to dress for a winter night at home, and a lovely gift idea for the holidays.
+Lace-trimmed silk for a slow night at home, and a silk camisole or lace top under a blazer for a night out. The French way to wear lingerie in winter, in and out, and a lovely gift idea for the holidays.
 ```
 
 ## 05-winter-capsule

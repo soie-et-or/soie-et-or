@@ -1,9 +1,65 @@
 [
- {"file":"02-under-the-tree","photo":"images/paris-snow-montmartre-card.jpg","focus_x":0.5,"snow":true,"kicker":"Christmas gift ideas","title":"Gifts she will","italic":"wear on the walk home","cta":"SEE THE GIFT GUIDE · SOIE-ET-OR.COM"},
- {"file":"03-nights-in","photo":"images/silk-ivory-card.jpg","focus_x":0.45,"kicker":"French lingerie","title":"Silk for","italic":"the nights in"},
- {"file":"04-pre-owned-cartier","photo":"images/watch-pocket-bw-card.jpg","focus_x":0.5,"kicker":"Pre-owned watches","title":"Before you buy","italic":"a vintage Cartier"},
- {"file":"05-winter-capsule","photo":"images/portrait-black-blazer.jpg","focus_y":0.3,"kicker":"Parisian capsule wardrobe","title":"Ten pieces,","italic":"endless outfits","cta":"SEE THE TEN PIECES · SOIE-ET-OR.COM"},
- {"file":"06-sandro-or-iro","photo":"images/cafe-vrai-paris.jpg","focus_y":0.55,"kicker":"Parisian brands","title":"Sandro or IRO?","italic":"Two takes on chic"},
- {"file":"01-winter-boot-care","photo":"images/boots-street-bw-card.jpg","focus_x":0.5,"bw":true,"kicker":"Winter boot care","title":"Rain, salt","italic":"and radiators","cta":"HOW TO CARE FOR YOUR BOOTS · SOIE-ET-OR.COM"},
- {"file":"07-salt-stains","photo":"images/boots-street-bw-wide.jpg","focus_x":0.5,"bw":true,"kicker":"Boot care","title":"Salt stains","italic":"on leather and suede","cta":"SEE HOW · SOIE-ET-OR.COM"}
+ {
+  "file": "02-under-the-tree",
+  "photo": "images/paris-snow-montmartre-card.jpg",
+  "focus_x": 0.5,
+  "snow": true,
+  "kicker": "Christmas gift ideas",
+  "title": "Gifts she will",
+  "italic": "wear on the walk home",
+  "cta": "SEE THE GIFT GUIDE · SOIE-ET-OR.COM"
+ },
+ {
+  "file": "03-nights-in",
+  "photo": "images/silk-ivory-card.jpg",
+  "focus_x": 0.45,
+  "kicker": "French lingerie",
+  "title": "Silk for nights in",
+  "italic": "and nights out"
+ },
+ {
+  "file": "04-pre-owned-cartier",
+  "photo": "images/watch-pocket-bw-card.jpg",
+  "focus_x": 0.5,
+  "kicker": "Pre-owned watches",
+  "title": "Before you buy",
+  "italic": "a vintage Cartier"
+ },
+ {
+  "file": "05-winter-capsule",
+  "photo": "images/portrait-black-blazer.jpg",
+  "focus_y": 0.3,
+  "kicker": "Parisian capsule wardrobe",
+  "title": "Ten pieces,",
+  "italic": "endless outfits",
+  "cta": "SEE THE TEN PIECES · SOIE-ET-OR.COM"
+ },
+ {
+  "file": "06-sandro-or-iro",
+  "photo": "images/cafe-vrai-paris.jpg",
+  "focus_y": 0.55,
+  "kicker": "Parisian brands",
+  "title": "Sandro or IRO?",
+  "italic": "Two takes on chic"
+ },
+ {
+  "file": "01-winter-boot-care",
+  "photo": "images/boots-street-bw-card.jpg",
+  "focus_x": 0.5,
+  "bw": true,
+  "kicker": "Winter boot care",
+  "title": "Rain, salt",
+  "italic": "and radiators",
+  "cta": "HOW TO CARE FOR YOUR BOOTS · SOIE-ET-OR.COM"
+ },
+ {
+  "file": "07-salt-stains",
+  "photo": "images/boots-street-bw-wide.jpg",
+  "focus_x": 0.5,
+  "bw": true,
+  "kicker": "Boot care",
+  "title": "Salt stains",
+  "italic": "on leather and suede",
+  "cta": "SEE HOW · SOIE-ET-OR.COM"
+ }
 ]
