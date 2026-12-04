@@ -1,5 +1,5 @@
 [
- {"file":"02-under-the-tree","photo":"images/paris-snow-montmartre-card.jpg","focus_x":0.5,"kicker":"Christmas gift ideas","title":"Gifts she will","italic":"wear on the walk home","cta":"SEE THE GIFT GUIDE · SOIE-ET-OR.COM"},
+ {"file":"02-under-the-tree","photo":"images/paris-snow-montmartre-card.jpg","focus_x":0.5,"snow":true,"kicker":"Christmas gift ideas","title":"Gifts she will","italic":"wear on the walk home","cta":"SEE THE GIFT GUIDE · SOIE-ET-OR.COM"},
  {"file":"03-nights-in","photo":"images/silk-ivory-card.jpg","focus_x":0.45,"kicker":"French lingerie","title":"Silk for","italic":"the nights in"},
  {"file":"04-pre-owned-cartier","photo":"images/watch-pocket-bw-card.jpg","focus_x":0.5,"kicker":"Pre-owned watches","title":"Before you buy","italic":"a vintage Cartier"},
  {"file":"05-winter-capsule","photo":"images/portrait-black-blazer.jpg","focus_y":0.3,"kicker":"Parisian capsule wardrobe","title":"Ten pieces,","italic":"endless outfits","cta":"SEE THE TEN PIECES · SOIE-ET-OR.COM"},
