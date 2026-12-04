@@ -1,61 +1,64 @@
-# Pinplanning 1–14 December 2026
+# Pinplanning 4–18 December 2026
 
-Seven pins, one every other day at 20:00 (Amsterdam). Upload the file, paste the fields and pick the board.
-For print pins: upload the **.mp4** as a video pin and choose the **.png** as cover image.
+Eight video pins, one every other day at 20:00 (Amsterdam). All full-bleed photos with a short title and slow motion; no typographic pins.
+Files: pins-december-full.zip (numbered in posting order). Upload the .mp4 as a video pin and choose the .png as cover.
+No affiliate links in pins: every pin links to soie-et-or.com.
 
-| Date | File | Pin title | Board | Type |
-|---|---|---|---|---|
-| Wed 2 Dec, 20:00 | 01-winter-boot-care.png | How to Care for Leather and Suede Boots in Winter | Chic & Cool Boots Outfit | typographic |
-| Fri 4 Dec, 20:00 | 02-under-the-tree.mp4 + 02-under-the-tree.png | Christmas Gift Ideas for Her: Cashmere, Shearling and Leather | Quiet Luxury | print (video) |
-| Sun 6 Dec, 20:00 | 03-nights-in.mp4 + 03-nights-in.png | Silk Loungewear for Cosy Nights In, the French Way | Elegant French Lingerie | print (video) |
-| Tue 8 Dec, 20:00 | 04-pre-owned-cartier.mp4 + 04-pre-owned-cartier.png | Buying a Pre-Owned Cartier Watch: What to Check First | Luxury Watches for Women | print (video) |
-| Thu 10 Dec, 20:00 | 05-winter-capsule.mp4 + 05-winter-capsule.png | Parisian Capsule Wardrobe for Winter: 10 Pieces, Endless Outfits | Parisian Capsule Wardrobe | print (video) |
-| Sat 12 Dec, 20:00 | 06-sandro-or-iro.mp4 + 06-sandro-or-iro.png | Sandro or IRO? How to Choose Your Parisian Brand | Paris Chic Style | print (video) |
-| Mon 14 Dec, 20:00 | 07-salt-stains.png | How to Remove Salt Stains From Leather and Suede Boots | Chic & Cool Boots Outfit | typographic |
+| Date | File | Pin title | Board |
+|---|---|---|---|
+| Fri 4 Dec, 20:00 | 1-vr-4-dec-nye-outfits.mp4 | New Year's Eve Outfit Ideas: Chic NYE Looks, the Parisian Way | New Year's Eve Outfits |
+| Sun 6 Dec, 20:00 | 2-zo-6-dec-under-the-tree.mp4 | Christmas Gift Ideas for Her: Shearling, Leather and Wool | Quiet Luxury |
+| Tue 8 Dec, 20:00 | 3-di-8-dec-nights-in.mp4 | Silk Loungewear for Cosy Nights In, the French Way | Elegant French Lingerie |
+| Thu 10 Dec, 20:00 | 4-do-10-dec-winter-capsule.mp4 | Parisian Capsule Wardrobe for Winter: 10 Pieces, Endless Outfits | Parisian Capsule Wardrobe |
+| Sat 12 Dec, 20:00 | 5-za-12-dec-pre-owned-cartier.mp4 | Buying a Pre-Owned Cartier Watch: What to Check First | Luxury Watches for Women |
+| Mon 14 Dec, 20:00 | 6-ma-14-dec-winter-boot-care.mp4 | How to Care for Leather and Suede Boots in Winter | Chic & Cool Boots Outfits |
+| Wed 16 Dec, 20:00 | 7-wo-16-dec-sandro-or-iro.mp4 | Sandro or IRO? How to Choose Your Parisian Brand | Paris Chic Style |
+| Fri 18 Dec, 20:00 | 8-vr-18-dec-salt-stains.mp4 | How to Remove Salt Stains From Leather and Suede Boots | Chic & Cool Boots Outfits |
 
-## 01-winter-boot-care
+## nye-outfits
 
-![How to Care for Leather and Suede Boots in Winter](01-winter-boot-care.png)
+![New Year's Eve Outfit Ideas: Chic NYE Looks, the Parisian Way](../2026-12-03/nye-outfits.png)
 
-- **When:** Wed 2 Dec, 20:00
-- **Type:** typographic
-- **Upload:** `01-winter-boot-care.png`
-- **Board:** Chic & Cool Boots Outfit
-- **Title:** How to Care for Leather and Suede Boots in Winter
-- **Link:** https://www.soie-et-or.com/journal/winter-boot-care.html
-- **Tagged topics:** Boot care · Leather boots · Suede boots · Winter boots · Shoe care · Parisian style
+- **When:** Fri 4 Dec, 20:00
+- **Upload:** `1-vr-4-dec-nye-outfits.mp4` (video); `1-vr-4-dec-nye-outfits.png` as cover
+- **Type:** video pin (full-bleed photo, fireworks)
+- **Board:** New Year's Eve Outfits
+- **Title:** New Year's Eve Outfit Ideas: Chic NYE Looks, the Parisian Way
+- **Link:** https://www.soie-et-or.com/journal/new-years-eve-outfits.html
+- **Tagged topics:** New Year's Eve outfit · NYE outfit ideas · Party outfits · Sequin dress · Parisian style
+- **Alt:** A woman watching fireworks over the Eiffel Tower at night, New Year's Eve outfit ideas
 
 Description:
 
 ```
-Keep leather and suede boots looking good all winter: how to protect them before the first rain, dry wet boots without cracking them and store them for spring.
+Chic New Year's Eve outfit ideas, the Parisian way: one thing that shines and everything else quiet. Sequins for a chic dinner, chainmail and velvet for midnight outside, an embellished dress for the party, silk satin for a classic dinner and velvet for a quiet night at home.
 ```
 
 ## 02-under-the-tree
 
-![Christmas Gift Ideas for Her: Cashmere, Shearling and Leather](02-under-the-tree.png)
+![Christmas Gift Ideas for Her: Shearling, Leather and Wool](02-under-the-tree.png)
 
-- **When:** Fri 4 Dec, 20:00
-- **Type:** print (video)
-- **Upload:** `02-under-the-tree.mp4` (video) + `02-under-the-tree.png` (cover)
+- **When:** Sun 6 Dec, 20:00
+- **Upload:** `2-zo-6-dec-under-the-tree.mp4` (video); `2-zo-6-dec-under-the-tree.png` as cover
+- **Type:** video pin (full-bleed photo, slow zoom)
 - **Board:** Quiet Luxury
-- **Title:** Christmas Gift Ideas for Her: Cashmere, Shearling and Leather
+- **Title:** Christmas Gift Ideas for Her: Shearling, Leather and Wool
 - **Link:** https://www.soie-et-or.com/journal/christmas-gift-guide.html#edit-under-the-tree
-- **Tagged topics:** Christmas gift ideas · Gifts for her · Luxury gifts · Cashmere · Quiet luxury · Winter accessories
+- **Tagged topics:** Christmas gift ideas · Gifts for her · Luxury gifts · Shearling · Quiet luxury · Winter accessories
 
 Description:
 
 ```
-Luxury Christmas gift ideas she will actually wear: soft cashmere, a shearling scarf, leather gloves and a wool beret, chosen to be kept for years.
+Luxury Christmas gift ideas she will actually wear on a cold walk home: a shearling scarf, leather gloves, shearling mittens and a wool beret, chosen to be kept for years.
 ```
 
 ## 03-nights-in
 
 ![Silk Loungewear for Cosy Nights In, the French Way](03-nights-in.png)
 
-- **When:** Sun 6 Dec, 20:00
-- **Type:** print (video)
-- **Upload:** `03-nights-in.mp4` (video) + `03-nights-in.png` (cover)
+- **When:** Tue 8 Dec, 20:00
+- **Upload:** `3-di-8-dec-nights-in.mp4` (video); `3-di-8-dec-nights-in.png` as cover
+- **Type:** video pin (full-bleed photo, slow zoom)
 - **Board:** Elegant French Lingerie
 - **Title:** Silk Loungewear for Cosy Nights In, the French Way
 - **Link:** https://www.soie-et-or.com/journal/french-lingerie-guide.html#edit-the-nights-in-edit
@@ -67,13 +70,31 @@ Description:
 Lace-trimmed silk to sleep in, or simply to spend a slow Sunday in. The French way to dress for a winter night at home, and a lovely gift idea for the holidays.
 ```
 
+## 05-winter-capsule
+
+![Parisian Capsule Wardrobe for Winter: 10 Pieces, Endless Outfits](05-winter-capsule.png)
+
+- **When:** Thu 10 Dec, 20:00
+- **Upload:** `4-do-10-dec-winter-capsule.mp4` (video); `4-do-10-dec-winter-capsule.png` as cover
+- **Type:** video pin (full-bleed photo, slow zoom)
+- **Board:** Parisian Capsule Wardrobe
+- **Title:** Parisian Capsule Wardrobe for Winter: 10 Pieces, Endless Outfits
+- **Link:** https://www.soie-et-or.com/journal/parisian-autumn-capsule.html#edit-the-ten-pieces
+- **Tagged topics:** Capsule wardrobe · Parisian style · Winter outfits · French style · Minimalist wardrobe · Quiet luxury
+
+Description:
+
+```
+A ten-piece Parisian capsule wardrobe for winter, from the camel coat and a sharp blazer to straight jeans and one gold chain. Fewer clothes, easier mornings.
+```
+
 ## 04-pre-owned-cartier
 
 ![Buying a Pre-Owned Cartier Watch: What to Check First](04-pre-owned-cartier.png)
 
-- **When:** Tue 8 Dec, 20:00
-- **Type:** print (video)
-- **Upload:** `04-pre-owned-cartier.mp4` (video) + `04-pre-owned-cartier.png` (cover)
+- **When:** Sat 12 Dec, 20:00
+- **Upload:** `5-za-12-dec-pre-owned-cartier.mp4` (video); `5-za-12-dec-pre-owned-cartier.png` as cover
+- **Type:** video pin (full-bleed photo, slow zoom)
 - **Board:** Luxury Watches for Women
 - **Title:** Buying a Pre-Owned Cartier Watch: What to Check First
 - **Link:** https://www.soie-et-or.com/journal/pre-owned-cartier-watch-guide.html
@@ -85,31 +106,31 @@ Description:
 Thinking of a vintage or pre-owned Cartier? What to check before you pay, from papers and service history to the details that tell a good watch from a risky one.
 ```
 
-## 05-winter-capsule
+## 01-winter-boot-care
 
-![Parisian Capsule Wardrobe for Winter: 10 Pieces, Endless Outfits](05-winter-capsule.png)
+![How to Care for Leather and Suede Boots in Winter](01-winter-boot-care.png)
 
-- **When:** Thu 10 Dec, 20:00
-- **Type:** print (video)
-- **Upload:** `05-winter-capsule.mp4` (video) + `05-winter-capsule.png` (cover)
-- **Board:** Parisian Capsule Wardrobe
-- **Title:** Parisian Capsule Wardrobe for Winter: 10 Pieces, Endless Outfits
-- **Link:** https://www.soie-et-or.com/journal/parisian-autumn-capsule.html#edit-the-ten-pieces
-- **Tagged topics:** Capsule wardrobe · Parisian style · Winter outfits · French style · Minimalist wardrobe · Quiet luxury
+- **When:** Mon 14 Dec, 20:00
+- **Upload:** `6-ma-14-dec-winter-boot-care.mp4` (video); `6-ma-14-dec-winter-boot-care.png` as cover
+- **Type:** video pin (full-bleed photo, slow zoom)
+- **Board:** Chic & Cool Boots Outfits
+- **Title:** How to Care for Leather and Suede Boots in Winter
+- **Link:** https://www.soie-et-or.com/journal/winter-boot-care.html
+- **Tagged topics:** Boot care · Leather boots · Suede boots · Winter boots · Shoe care · Parisian style
 
 Description:
 
 ```
-A ten-piece Parisian capsule wardrobe for winter, from the camel coat and black blazer to straight jeans and one piece of gold. Fewer clothes, easier mornings.
+Keep leather and suede boots looking good all winter: how to protect them before the first rain, dry wet boots without cracking them and store them for spring.
 ```
 
 ## 06-sandro-or-iro
 
 ![Sandro or IRO? How to Choose Your Parisian Brand](06-sandro-or-iro.png)
 
-- **When:** Sat 12 Dec, 20:00
-- **Type:** print (video)
-- **Upload:** `06-sandro-or-iro.mp4` (video) + `06-sandro-or-iro.png` (cover)
+- **When:** Wed 16 Dec, 20:00
+- **Upload:** `7-wo-16-dec-sandro-or-iro.mp4` (video); `7-wo-16-dec-sandro-or-iro.png` as cover
+- **Type:** video pin (full-bleed photo, slow zoom)
 - **Board:** Paris Chic Style
 - **Title:** Sandro or IRO? How to Choose Your Parisian Brand
 - **Link:** https://www.soie-et-or.com/journal/two-takes-on-parisian-chic.html
@@ -125,10 +146,10 @@ Two Paris labels, two moods: polished tailoring or rock-edged leather. How to te
 
 ![How to Remove Salt Stains From Leather and Suede Boots](07-salt-stains.png)
 
-- **When:** Mon 14 Dec, 20:00
-- **Type:** typographic
-- **Upload:** `07-salt-stains.png`
-- **Board:** Chic & Cool Boots Outfit
+- **When:** Fri 18 Dec, 20:00
+- **Upload:** `8-vr-18-dec-salt-stains.mp4` (video); `8-vr-18-dec-salt-stains.png` as cover
+- **Type:** video pin (full-bleed photo, slow zoom)
+- **Board:** Chic & Cool Boots Outfits
 - **Title:** How to Remove Salt Stains From Leather and Suede Boots
 - **Link:** https://www.soie-et-or.com/journal/winter-boot-care.html
 - **Tagged topics:** Salt stains · Boot care · Suede boots · Leather boots · Winter boots
