@@ -166,3 +166,71 @@ Description:
 ```
 White salt lines on your winter boots? A gentle vinegar-and-water method for smooth leather and a dry brush-and-eraser method for suede, step by step.
 ```
+
+## 09-paris-in-winter
+
+![What to Wear in Paris in Winter: Four Chic Outfits for a Weekend](../2026-12-05/09-paris-in-winter.png)
+
+- **Type:** video pin (full-bleed photo, slow zoom)
+- **Board:** Chic Travel Style
+- **Title:** What to Wear in Paris in Winter: Four Chic Outfits for a Weekend
+- **Link:** https://www.soie-et-or.com/journal/what-to-pack-for-paris.html
+- **Alt:** Black and white view down a narrow Paris street with café awnings, parked scooters and a small car, the Eiffel Tower at the end of the street. Text on the pin: Paris in winter, what to wear in Paris in winter. What to pack for a winter weekend in Paris.
+- **Tagged topics:** Paris outfits · What to wear in Paris · Winter outfits · Travel outfits · Parisian style
+
+Description:
+
+```
+What to wear in Paris in winter: four outfits for a weekend, piece by piece. A day of walking, a long lunch, dinner out and the afternoon it rains, all in one small suitcase.
+```
+
+## 10-travel-outfits
+
+![Chic Travel Outfits: Three Ways to Arrive in Paris in Style](../2026-12-05/10-travel-outfits.png)
+
+- **Type:** video pin (full-bleed photo, slow zoom)
+- **Board:** Chic Travel Style
+- **Title:** Chic Travel Outfits: Three Ways to Arrive in Paris in Style
+- **Link:** https://www.soie-et-or.com/journal/chic-travel-packing.html
+- **Alt:** A breakfast tray on white hotel sheets in front of a tall Paris window: croissants, orange juice, jam and a black coffee. Text on the pin: chic travel outfits, a weekend in Paris, three outfits. Chic travel outfits and carry-on ideas for a weekend in Paris.
+- **Tagged topics:** Travel outfits · Airport outfit · Carry-on · Weekend in Paris · Chic travel style
+
+Description:
+
+```
+Three chic travel outfits for a weekend in Paris, each built around a carry-on: what to wear on the way, the bag to take and the pieces that pack flat. Arrive looking as if you live there.
+```
+
+## 11-everyday-gold
+
+![Everyday Gold Jewelry: How to Wear Fine Jewelry With Knitwear and Denim](../2026-12-05/11-everyday-gold.png)
+
+- **Type:** video pin (full-bleed photo, slow zoom)
+- **Board:** Everyday Gold Jewelry
+- **Title:** Everyday Gold Jewelry: How to Wear Fine Jewelry With Knitwear and Denim
+- **Link:** https://www.soie-et-or.com/journal/everyday-gold-jewelry.html
+- **Alt:** Two hands against a pale wall, one fastening a gold chain bracelet on the other wrist, which already wears gold link bracelets and a gold ring, with their shadow on the wall. Text on the pin: everyday gold, gold to wear every single day. Everyday fine gold jewelry, the Parisian way.
+- **Tagged topics:** Gold jewelry · Fine jewelry · Gold bracelets · Everyday jewelry · Jewelry gifts
+
+Description:
+
+```
+Fine gold jewelry is not only for evenings. How to wear a few good gold pieces every day, with knitwear and denim: the icons, the sculptural pieces and a little colour. A lovely Christmas gift too.
+```
+
+## 12-cost-per-wear
+
+![Cost Per Wear: How to Choose Investment Pieces That Last](../2026-12-05/12-cost-per-wear.png)
+
+- **Type:** video pin (full-bleed photo, slow zoom)
+- **Board:** Investment Pieces
+- **Title:** Cost Per Wear: How to Choose Investment Pieces That Last
+- **Link:** https://www.soie-et-or.com/journal/cost-per-wear.html
+- **Alt:** Black and white street photo of a young woman on a Paris street, pulling a leather jacket over her shoulders and reaching one hand towards the camera. Text on the pin: investment pieces, buy less, wear it more. How to think about investment pieces and cost per wear.
+- **Tagged topics:** Investment pieces · Cost per wear · Capsule wardrobe · Timeless wardrobe · Quiet luxury
+
+Description:
+
+```
+Buy less, wear it more. A simple cost-per-wear calculation that changes how you shop, and why the expensive coat can be the economical choice. The pieces with the lowest cost per wear, chosen by us.
+```
