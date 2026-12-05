@@ -226,7 +226,7 @@ Fine gold jewelry is not only for evenings. How to wear a few good gold pieces e
 - **Board:** Investment Pieces
 - **Title:** Cost Per Wear: How to Choose Investment Pieces That Last
 - **Link:** https://www.soie-et-or.com/journal/cost-per-wear.html
-- **Alt:** Black and white view down a narrow Paris street with café awnings, parked scooters and a small car, the Eiffel Tower at the end of the street. Text on the pin: investment pieces, buy less, wear it more. How to think about investment pieces and cost per wear.
+- **Alt:** Black and white view down a narrow Paris street with café awnings, parked scooters and a small car, the Eiffel Tower at the end of the street, then a portrait of a woman in a sharp black blazer, cat-eye sunglasses and leather gloves, and the street again. Text on the pin: investment pieces, buy less, wear it more. How to think about investment pieces and cost per wear.
 - **Tagged topics:** Investment pieces · Cost per wear · Capsule wardrobe · Timeless wardrobe · Quiet luxury
 
 Description:
