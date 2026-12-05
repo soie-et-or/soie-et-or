@@ -192,7 +192,7 @@ What to wear in Paris in winter: four outfits for a weekend, piece by piece. A d
 - **Board:** Chic Travel Style
 - **Title:** Chic Travel Outfits: Three Ways to Arrive in Paris in Style
 - **Link:** https://www.soie-et-or.com/journal/chic-travel-packing.html
-- **Alt:** A breakfast tray on white hotel sheets in front of a tall Paris window: croissants, orange juice, jam and a black coffee. Text on the pin: chic travel outfits, a weekend in Paris, three outfits. Chic travel outfits and carry-on ideas for a weekend in Paris.
+- **Alt:** A young woman on a snowy Paris street, in black and white, looking back over her shoulder in a leather jacket, alternating with the flower-covered façade of the café Le Vrai Paris in Montmartre with people on the terrace. Text on the pin: chic travel outfits, a weekend in Paris, three outfits. Chic travel outfits and carry-on ideas for a weekend in Paris.
 - **Tagged topics:** Travel outfits · Airport outfit · Carry-on · Weekend in Paris · Chic travel style
 
 Description:

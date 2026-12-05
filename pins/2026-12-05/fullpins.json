@@ -12,12 +12,15 @@
  },
  {
   "file": "10-travel-outfits",
-  "photo": "images/paris-hotel-breakfast-card.jpg",
-  "focus_x": 0.5,
+  "photo": "images/leather-jacket-street-card.jpg",
+  "focus_x": 0.45,
   "kicker": "Chic travel outfits",
   "title": "A weekend in Paris,",
   "italic": "three outfits",
-  "cta": "SEE THE OUTFITS · SOIE-ET-OR.COM"
+  "cta": "SEE THE OUTFITS · SOIE-ET-OR.COM",
+  "bw": true,
+  "snow": true,
+  "note": "Video = this photo crossfaded with images/cafe-vrai-paris.jpg (colour, snow), A-B-A, 11.5 s; made with ffmpeg xfade"
  },
  {
   "file": "11-everyday-gold",
