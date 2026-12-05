@@ -175,7 +175,7 @@ White salt lines on your winter boots? A gentle vinegar-and-water method for smo
 - **Board:** Chic Travel Style
 - **Title:** What to Wear in Paris in Winter: Four Chic Outfits for a Weekend
 - **Link:** https://www.soie-et-or.com/journal/what-to-pack-for-paris.html
-- **Alt:** Black and white view down a narrow Paris street with café awnings, parked scooters and a small car, the Eiffel Tower at the end of the street. Text on the pin: Paris in winter, what to wear in Paris in winter. What to pack for a winter weekend in Paris.
+- **Alt:** Black and white street photo of a young woman on a Paris street in falling snow, looking back over her shoulder as she pulls a leather jacket around her. Text on the pin: Paris in winter, what to wear in Paris in winter. What to pack for a winter weekend in Paris.
 - **Tagged topics:** Paris outfits · What to wear in Paris · Winter outfits · Travel outfits · Parisian style
 
 Description:
@@ -226,7 +226,7 @@ Fine gold jewelry is not only for evenings. How to wear a few good gold pieces e
 - **Board:** Investment Pieces
 - **Title:** Cost Per Wear: How to Choose Investment Pieces That Last
 - **Link:** https://www.soie-et-or.com/journal/cost-per-wear.html
-- **Alt:** Black and white street photo of a young woman on a Paris street, pulling a leather jacket over her shoulders and reaching one hand towards the camera. Text on the pin: investment pieces, buy less, wear it more. How to think about investment pieces and cost per wear.
+- **Alt:** Black and white view down a narrow Paris street with café awnings, parked scooters and a small car, the Eiffel Tower at the end of the street. Text on the pin: investment pieces, buy less, wear it more. How to think about investment pieces and cost per wear.
 - **Tagged topics:** Investment pieces · Cost per wear · Capsule wardrobe · Timeless wardrobe · Quiet luxury
 
 Description:
