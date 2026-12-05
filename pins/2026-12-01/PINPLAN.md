@@ -26,7 +26,7 @@ No affiliate links in pins: every pin links to soie-et-or.com.
 - **Title:** New Year's Eve Outfit Ideas: Chic NYE Looks, the Parisian Way
 - **Link:** https://www.soie-et-or.com/journal/new-years-eve-outfits.html
 - **Tagged topics:** New Year's Eve outfit · NYE outfit ideas · Party outfits · Sequin dress · Parisian style
-- **Alt:** A woman watching fireworks over the Eiffel Tower at night, New Year's Eve outfit ideas
+- **Alt:** A woman with long hair seen from behind, watching colourful fireworks over the lit Eiffel Tower on a Paris night. Text on the pin: New Year's Eve outfits, one thing that shines, everything else quiet. Chic New Year's Eve outfit ideas from Soie et Or.
 
 Description:
 
@@ -44,6 +44,7 @@ Chic New Year's Eve outfit ideas, the Parisian way: one thing that shines and ev
 - **Board:** Quiet Luxury
 - **Title:** Christmas Gift Ideas for Her: Shearling, Leather and Wool
 - **Link:** https://www.soie-et-or.com/journal/christmas-gift-guide.html#edit-under-the-tree
+- **Alt:** A snowy street in Montmartre, Paris, climbing towards the white domes of the Sacré-Cœur, with people walking under umbrellas as snow falls. Text on the pin: Christmas gift ideas, gifts she will wear on the walk home. Luxury Christmas gifts for her: shearling, leather and wool.
 - **Tagged topics:** Christmas gift ideas · Gifts for her · Luxury gifts · Shearling · Quiet luxury · Winter accessories
 
 Description:
@@ -62,6 +63,7 @@ Luxury Christmas gift ideas she will actually wear on a cold walk home: a shearl
 - **Board:** Elegant French Lingerie
 - **Title:** French Silk and Lace for Nights In and Nights Out
 - **Link:** https://www.soie-et-or.com/journal/french-lingerie-guide.html
+- **Alt:** Close-up of soft ivory silk satin in deep folds catching the light. Text on the pin: French lingerie, silk for nights in and nights out. French silk and lace lingerie, to wear at home or under a blazer for a night out.
 - **Tagged topics:** French lingerie · Silk camisole · Lace top outfit · Night out outfit · Silk sleepwear · Gifts for her
 
 Description:
@@ -80,6 +82,7 @@ Lace-trimmed silk for a slow night at home, and a silk camisole or lace top unde
 - **Board:** Parisian Capsule Wardrobe
 - **Title:** Parisian Capsule Wardrobe for Winter: 10 Pieces, Endless Outfits
 - **Link:** https://www.soie-et-or.com/journal/parisian-autumn-capsule.html#edit-the-ten-pieces
+- **Alt:** Black and white portrait of a woman in a sharp black blazer, cat-eye sunglasses and leather gloves, against a pale background. Text on the pin: Parisian capsule wardrobe, ten pieces, endless outfits. A Parisian winter capsule wardrobe of ten pieces.
 - **Tagged topics:** Capsule wardrobe · Parisian style · Winter outfits · French style · Minimalist wardrobe · Quiet luxury
 
 Description:
@@ -98,6 +101,7 @@ A ten-piece Parisian capsule wardrobe for winter, from the camel coat and a shar
 - **Board:** Luxury Watches for Women
 - **Title:** Buying a Pre-Owned Cartier Watch: What to Check First
 - **Link:** https://www.soie-et-or.com/journal/pre-owned-cartier-watch-guide.html
+- **Alt:** Black and white close-up of a skeleton watch dial with Roman numerals and visible gears. Text on the pin: pre-owned watches, before you buy a vintage Cartier. A guide to what to check before buying a pre-owned Cartier watch.
 - **Tagged topics:** Cartier watch · Pre-owned watches · Vintage watches · Luxury watches · Women's watches
 
 Description:
@@ -116,6 +120,7 @@ Thinking of a vintage or pre-owned Cartier? What to check before you pay, from p
 - **Board:** Chic & Cool Boots Outfits
 - **Title:** How to Care for Leather and Suede Boots in Winter
 - **Link:** https://www.soie-et-or.com/journal/winter-boot-care.html
+- **Alt:** Black and white street photo of a woman's legs in black leather knee-high boots and a short denim skirt on a wet Paris pavement. Text on the pin: winter boot care, rain, salt and radiators. How to care for leather and suede boots in winter.
 - **Tagged topics:** Boot care · Leather boots · Suede boots · Winter boots · Shoe care · Parisian style
 
 Description:
@@ -134,6 +139,7 @@ Keep leather and suede boots looking good all winter: how to protect them before
 - **Board:** Paris Chic Style
 - **Title:** Sandro or IRO? How to Choose Your Parisian Brand
 - **Link:** https://www.soie-et-or.com/journal/two-takes-on-parisian-chic.html
+- **Alt:** The flower-covered façade of the café Le Vrai Paris in Montmartre, with people sitting on the terrace below a neon sign. Text on the pin: Parisian brands, Sandro or IRO? Two takes on chic. Comparing two Parisian fashion brands.
 - **Tagged topics:** Parisian style · French brands · Paris chic · French fashion · Sandro · IRO Paris
 
 Description:
@@ -152,6 +158,7 @@ Two Paris labels, two moods: polished tailoring or rock-edged leather. How to te
 - **Board:** Chic & Cool Boots Outfits
 - **Title:** How to Remove Salt Stains From Leather and Suede Boots
 - **Link:** https://www.soie-et-or.com/journal/winter-boot-care.html
+- **Alt:** Black and white close-up of black leather knee-high boots worn with dark socks on a city street. Text on the pin: boot care, salt stains on leather and suede. How to remove winter salt stains from leather and suede boots.
 - **Tagged topics:** Salt stains · Boot care · Suede boots · Leather boots · Winter boots
 
 Description:
