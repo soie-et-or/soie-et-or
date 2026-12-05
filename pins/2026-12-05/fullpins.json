@@ -8,7 +8,8 @@
   "title": "What to wear",
   "italic": "in Paris in winter",
   "cta": "SEE THE FOUR LOOKS · SOIE-ET-OR.COM",
-  "snow": true
+  "snow": true,
+  "note": "Video = street portrait (bw, snow) -> images/paris-eiffel-street-card.jpg (bw, snow) -> portrait again, 1 s crossfades, 11.5 s; ffmpeg xfade"
  },
  {
   "file": "10-travel-outfits",

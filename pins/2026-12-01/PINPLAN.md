@@ -175,7 +175,7 @@ White salt lines on your winter boots? A gentle vinegar-and-water method for smo
 - **Board:** Chic Travel Style
 - **Title:** What to Wear in Paris in Winter: Four Chic Outfits for a Weekend
 - **Link:** https://www.soie-et-or.com/journal/what-to-pack-for-paris.html
-- **Alt:** Black and white street photo of a young woman on a Paris street in falling snow, looking back over her shoulder as she pulls a leather jacket around her. Text on the pin: Paris in winter, what to wear in Paris in winter. What to pack for a winter weekend in Paris.
+- **Alt:** Black and white street photo of a young woman on a Paris street in falling snow, looking back over her shoulder as she pulls a leather jacket around her, then a snowy Paris street with café awnings and the Eiffel Tower at the end, and the young woman again. Text on the pin: Paris in winter, what to wear in Paris in winter. What to pack for a winter weekend in Paris.
 - **Tagged topics:** Paris outfits · What to wear in Paris · Winter outfits · Travel outfits · Parisian style
 
 Description:
