@@ -4,6 +4,7 @@ import sys, numpy as np, subprocess, tempfile, os, math
 from PIL import Image, ImageFilter
 src, out, crop, W, secs = sys.argv[1], sys.argv[2], [int(v) for v in sys.argv[3].split(',')], int(sys.argv[4]), float(sys.argv[5])
 SKY = float(sys.argv[6]) if len(sys.argv) > 6 else 0.78   # fraction of the height where the skyline starts
+CRF = sys.argv[7] if len(sys.argv) > 7 else '28'          # 18 for pins, 28 for the site
 FPS = 24
 im = Image.open(src).convert('RGB').crop(crop)
 H = round(im.height * W / im.width) // 2 * 2; im = im.resize((W, H), Image.LANCZOS)
@@ -68,6 +69,6 @@ for f in range(N):
     frame = 1 - (1 - base) * (1 - np.clip(px, 0, 1))
     img = Image.fromarray((np.clip(frame, 0, 1)*255).astype(np.uint8)); img.save(f'{tmp}/{f:04d}.png')
     if f == int(N*0.3): img.save(out + '.jpg', quality=88)
-subprocess.run(['ffmpeg','-y','-loglevel','error','-framerate',str(FPS),'-i',f'{tmp}/%04d.png','-c:v','libx264','-pix_fmt','yuv420p','-crf','28','-preset','slow','-movflags','+faststart','-an',out+'.mp4'],check=True)
+subprocess.run(['ffmpeg','-y','-loglevel','error','-framerate',str(FPS),'-i',f'{tmp}/%04d.png','-c:v','libx264','-pix_fmt','yuv420p','-crf',CRF,'-preset','slow','-movflags','+faststart','-an',out+'.mp4'],check=True)
 subprocess.run(['ffmpeg','-y','-loglevel','error','-framerate',str(FPS),'-i',f'{tmp}/%04d.png','-c:v','libvpx-vp9','-b:v','0','-crf','38','-an',out+'.webm'],check=True)
 print('wrote', out, os.path.getsize(out+'.mp4')//1024, 'kB mp4', os.path.getsize(out+'.webm')//1024, 'kB webm')

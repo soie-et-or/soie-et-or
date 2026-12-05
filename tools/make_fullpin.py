@@ -9,7 +9,7 @@ W, H, FPS, SECS = 1000, 1500, 24, 8
 def overlay(s):
     o = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(o)
     for y in range(H - 640, H):
-        d.line((0, y, W, y), fill=(10, 10, 14, int(220 * ((y - (H - 640)) / 640) ** 1.6)))
+        d.line((0, y, W, y), fill=(10, 10, 14, int(s.get('fade', 220) * ((y - (H - 640)) / 640) ** 1.6)))
     for y in range(0, 180):
         d.line((0, y, W, y), fill=(10, 10, 14, int(90 * (1 - y / 180))))
     def tracked(t, f, y, tr, fill):
@@ -20,7 +20,7 @@ def overlay(s):
         while d.textlength(t, font=f) > W - 120: size -= 2; f = ImageFont.truetype(F + name, size)
         return f
     tracked('SOIE ET OR', ImageFont.truetype(F + 'tenor-sans-latin-400-normal.woff', 26), 70, 9, (255, 255, 255, 235))
-    tracked(s['kicker'].upper(), ImageFont.truetype(F + 'jost-latin-500-normal.woff', 24), H - 330, 6, (226, 200, 140, 255))
+    ks = s.get('kicker_size', 24); tracked(s['kicker'].upper(), ImageFont.truetype(F + 'jost-latin-500-normal.woff', ks), H - 330 - (ks - 24), 6, tuple(s.get('kicker_fill', (226, 200, 140, 255))))
     for t, name, y in ((s['title'], 'bodoni-moda-latin-400-normal.woff', H - 282), (s['italic'], 'bodoni-moda-latin-400-italic.woff', H - 200)):
         f = fit(t, name, 66); d.text(((W - d.textlength(t, font=f)) / 2, y), t, font=f, fill=(255, 255, 255, 255))
     tracked(s.get('cta', 'SEE THE STORY · SOIE-ET-OR.COM'), ImageFont.truetype(F + 'jost-latin-500-normal.woff', 20), H - 92, 5, (255, 255, 255, 220))
