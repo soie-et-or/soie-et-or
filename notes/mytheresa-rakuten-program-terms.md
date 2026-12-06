@@ -21,3 +21,38 @@ Pasted by Philippine on 6 December 2026 (screenshot), transcribed verbatim.
 - Nothing about product images, collages or designer names. Image use falls under the general Rakuten advertiser agreement (licence for use on the approved property, no modifications or derivative works, no statements about the advertiser).
 - Contact: affiliate@mytheresa.com.
 - Follow-up with an example look pin sent on 6 December 2026, awaiting reply.
+
+## Program details in Rakuten (screenshots, 6 December 2026)
+
+Features
+- Product Catalog: yes
+- Cross-Device Tracking: yes
+- Deep Links: yes
+- ITP Version: 2.3
+- Expedited Offer Updates: no
+- Enhanced Order Locking: not enabled
+
+Policies – Paid search (all NOT allowed)
+- Bidding on competitors based on branded/trademarked terms
+- Bidding on branded/trademarked terms
+- Bidding on broad-match based on branded/trademarked terms
+- Bidding on derivatives of branded/trademarked terms
+- Direct linking (in paid search: ads that link straight to mytheresa.com)
+- Use of brand name in Display URL
+- Use of brand name in Title & Ad Copy
+
+Gift cards (all NOT allowed): no commission on redeeming or buying gift cards or e-gift cards.
+DSA: downloadable software applications not allowed.
+Multi-touch: no multi-touch or double commissioning. Look back days: 0.
+
+Program description (Mytheresa)
+- "We are looking for high class, fashion-forward websites to join our Affiliate programme."
+- Different CPA rates for full-price items or new customers and for markdowns or existing customers, on valid orders excluding shipping, taxes and returns.
+- 6 weeks validation time of generated orders.
+- Daily updated product data for several markets and languages; cross-border tracking; 1200 weekly new arrivals.
+- Shop in 8 languages: English, German, Italian, French, Arabic, Chinese, Korean, Spanish.
+- Dedicated affiliate team; editorial affiliate newsletter.
+- How it works: apply via Rakuten or contact affiliate@mytheresa.com; review within 10 days.
+- Ready-made text links: "Shop at Mytheresa - The Finest Edit in Luxury!", "Check out the Mytheresa exclusive styles!", "Shop this week's New Arrivals at Mytheresa!"
+
+Note: "Allows direct linking: no" sits under Paid search. It is about search ads linking straight to the shop, not about our site or Pinterest. Nothing here mentions social media or Pinterest.
