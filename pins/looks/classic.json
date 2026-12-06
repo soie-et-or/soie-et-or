@@ -6,29 +6,29 @@
   "A burgundy satin suit over black sequins,",
   "with a bag in the same deep red."
  ],
- "tagline_y": 1180,
+ "tagline_y": 1195,
  "items": [
   {
    "code": "P01249463",
-   "x": 40,
-   "y": 350,
-   "w": 285,
+   "x": 25,
+   "y": 520,
+   "w": 300,
    "label": "Satin blazer",
    "brand": "The Sei"
   },
   {
    "code": "P00998400",
-   "x": 55,
-   "y": 740,
+   "x": 370,
+   "y": 345,
    "w": 260,
    "label": "Sequin top",
    "brand": "Diane von Furstenberg"
   },
   {
    "code": "P01249476",
-   "x": 320,
-   "y": 360,
-   "w": 370,
+   "x": 325,
+   "y": 712,
+   "w": 350,
    "label": "Satin maxi skirt",
    "brand": "The Sei"
   },
