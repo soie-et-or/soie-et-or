@@ -1,0 +1,10 @@
+{"out":"nye-look-midnight-outside.png","title":"Midnight outside","italic":"in silver and black",
+ "tagline":["Silver sequins and chainmail,","black wool and warm tights for the cold."],
+ "tagline_y":1180,
+ "items":[
+  {"code":"P01044723","x":40,"y":360,"w":265,"label":"Blazer","brand":"Toteme"},
+  {"code":"P01273779","x":55,"y":745,"w":235,"label":"Velvet 66 tights","brand":"Wolford"},
+  {"code":"P01115216","x":330,"y":345,"w":330,"label":"Sequin top","brand":"Rabanne"},
+  {"code":"P01184507","x":345,"y":765,"w":300,"label":"Chainmail skirt","brand":"Rabanne"},
+  {"code":"P01264316","x":700,"y":330,"w":260,"label":"Sequin bag","brand":"Prada"},
+  {"code":"P01268302","x":695,"y":715,"w":270,"label":"Calf hair boots","brand":"Givenchy"}]}

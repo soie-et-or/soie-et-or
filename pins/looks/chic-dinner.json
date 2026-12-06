@@ -1,0 +1,44 @@
+{
+ "out": "nye-look-chic-dinner.png",
+ "title": "A chic dinner",
+ "italic": "in gold and black",
+ "tagline": [
+  "Gold sequins under a black blazer,",
+  "and a small bag that catches the light."
+ ],
+ "items": [
+  {
+   "code": "P01044723",
+   "x": 40,
+   "y": 470,
+   "w": 290,
+   "label": "Blazer",
+   "brand": "Toteme"
+  },
+  {
+   "code": "P01213346",
+   "x": 290,
+   "y": 345,
+   "w": 450,
+   "label": "Sequin dress",
+   "brand": "Rachel Gilbert"
+  },
+  {
+   "code": "P01252217",
+   "x": 710,
+   "y": 400,
+   "w": 250,
+   "label": "Sequin bag",
+   "brand": "Dolce&Gabbana"
+  },
+  {
+   "code": "P01234612",
+   "x": 705,
+   "y": 760,
+   "w": 260,
+   "label": "Velvet pumps",
+   "brand": "Jimmy Choo"
+  }
+ ],
+ "tagline_y": 1175
+}

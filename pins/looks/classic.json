@@ -1,0 +1,52 @@
+{
+ "out": "nye-look-classic-dinner.png",
+ "title": "A classic dinner",
+ "italic": "in burgundy satin",
+ "tagline": [
+  "A burgundy satin suit over black sequins,",
+  "with a bag in the same deep red."
+ ],
+ "tagline_y": 1180,
+ "items": [
+  {
+   "code": "P01249463",
+   "x": 40,
+   "y": 350,
+   "w": 285,
+   "label": "Satin blazer",
+   "brand": "The Sei"
+  },
+  {
+   "code": "P00998400",
+   "x": 55,
+   "y": 740,
+   "w": 260,
+   "label": "Sequin top",
+   "brand": "Diane von Furstenberg"
+  },
+  {
+   "code": "P01249476",
+   "x": 320,
+   "y": 360,
+   "w": 370,
+   "label": "Satin maxi skirt",
+   "brand": "The Sei"
+  },
+  {
+   "code": "P01257866",
+   "x": 705,
+   "y": 350,
+   "w": 255,
+   "label": "Satin bag",
+   "brand": "Alaïa"
+  },
+  {
+   "code": "P01250500",
+   "x": 700,
+   "y": 730,
+   "w": 260,
+   "label": "Satin pumps",
+   "brand": "Roger Vivier"
+  }
+ ]
+}

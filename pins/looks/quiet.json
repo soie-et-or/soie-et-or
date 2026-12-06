@@ -1,0 +1,36 @@
+{
+ "out": "nye-look-quiet-night.png",
+ "title": "A quiet night",
+ "italic": "at home, in velvet",
+ "tagline": [
+  "Velvet and soft shearling: festive, and",
+  "comfortable until the last guest leaves."
+ ],
+ "tagline_y": 1175,
+ "items": [
+  {
+   "code": "P01217575",
+   "x": 45,
+   "y": 350,
+   "w": 400,
+   "label": "Velvet blazer",
+   "brand": "Agnona"
+  },
+  {
+   "code": "P01217655",
+   "x": 480,
+   "y": 350,
+   "w": 470,
+   "label": "Velvet trousers",
+   "brand": "Agnona"
+  },
+  {
+   "code": "P01266089",
+   "x": 120,
+   "y": 770,
+   "w": 270,
+   "label": "Shearling ballet flats",
+   "brand": "Bottega Veneta"
+  }
+ ]
+}
