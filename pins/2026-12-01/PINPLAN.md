@@ -472,3 +472,103 @@ What to wear in Paris when it rains: a cosy teddy jacket over a white top and a 
 
 Ad · We may earn a commission when you shop through the links in our article.
 ```
+
+
+# Jewelry pins (25–29): only after written permission from Mytheresa
+
+Files: jewelry-pins-ingepland.zip.
+
+## 25-jewel-icons
+
+- **When:** Wed 13 Jan
+- **Upload:** `25-wo-13-jan-jewel-icons.png` (image)
+- **Type:** image pin (jewelry board)
+- **Board:** Everyday Gold Jewelry
+- **Title:** Iconic Gold Jewelry to Wear Every Day: A Choker, a Bangle and a Ring
+- **Link:** https://www.soie-et-or.com/journal/everyday-gold-jewelry.html#edit-the-icons
+- **Tagged topics:** Gold jewelry · Everyday jewelry · Gold choker · Gold bangle · Timeless jewelry
+- **Alt:** Jewelry board on a light grey background: a flexible ribbed gold choker, a slim gold bangle and a wide spiralled gold band ring. Text: Everyday gold, the icons, wear one every day. See our edit at soie-et-or.com.
+
+Description:
+
+```
+Iconic gold jewelry to wear every day: a flexible gold choker, a slim bangle and a spiralled band ring, shapes that have outlasted every trend. Choose one, wear it daily and keep it for good. From our guide to everyday gold.
+
+Ad · We may earn a commission when you shop through the links in our article.
+```
+
+## 26-jewel-sculptural
+
+- **When:** Fri 15 Jan
+- **Upload:** `26-vr-15-jan-jewel-sculptural.png` (image)
+- **Type:** image pin (jewelry board)
+- **Board:** Everyday Gold Jewelry
+- **Title:** How to Layer Gold Necklaces: Sculptural Gold and Diamonds
+- **Link:** https://www.soie-et-or.com/journal/everyday-gold-jewelry.html#edit-the-sculptural-edit
+- **Tagged topics:** Layered necklaces · Gold necklace · Tennis necklace · Gold bracelet stack · Fine jewelry
+- **Alt:** Jewelry board on a light grey background: a sculptural all-gold necklace, a gold tennis necklace with diamonds, a hexagonal pavé diamond ring, a half chain, half diamond bracelet and an octagonal gold bangle. Text: Everyday gold, the sculptural edit, gold with weight and line. See our edit at soie-et-or.com.
+
+Description:
+
+```
+How to layer gold necklaces: two tennis necklaces, all-gold over diamonds, with a chain bracelet, a clean octagonal bangle and a pavé ring. Gold with weight and line, worn every day. From our guide to everyday gold.
+
+Ad · We may earn a commission when you shop through the links in our article.
+```
+
+## 27-jewel-colour
+
+- **When:** Sun 17 Jan
+- **Upload:** `27-zo-17-jan-jewel-colour.png` (image)
+- **Type:** image pin (jewelry board)
+- **Board:** Everyday Gold Jewelry
+- **Title:** Gold Jewelry With Colour: Green Prasiolite in Three Shapes
+- **Link:** https://www.soie-et-or.com/journal/everyday-gold-jewelry.html#edit-the-colour-edit
+- **Tagged topics:** Gemstone jewelry · Green gemstone · Rose gold jewelry · Cocktail ring · Fine jewelry
+- **Alt:** Jewelry board on a light grey background: a rose gold pendant necklace with a green prasiolite stone, an open rose gold cuff with two prasiolites and diamonds, a ring with a green prasiolite and a pavé diamond stone, and a domed rose gold ring set with small diamonds. Text: Everyday gold, the colour edit, one green, three shapes. See our edit at soie-et-or.com.
+
+Description:
+
+```
+Gold jewelry with a little colour: one soft green prasiolite at the throat, on the wrist and on the hand, with a domed rose gold ring as the quiet point. From our guide to everyday gold.
+
+Ad · We may earn a commission when you shop through the links in our article.
+```
+
+## 28-jewel-pieces-worth-it
+
+- **When:** Tue 19 Jan
+- **Upload:** `28-di-19-jan-jewel-pieces-worth-it.png` (image)
+- **Type:** image pin (jewelry board)
+- **Board:** Everyday Gold Jewelry
+- **Title:** Gold Jewelry Worth Buying When Gold Is Expensive
+- **Link:** https://www.soie-et-or.com/journal/buying-gold-jewelry-high-prices.html#edit-the-pieces-worth-it
+- **Tagged topics:** Gold jewelry · Fine jewelry investment · Gold chain necklace · Gold hoop earrings · Gold ring
+- **Alt:** Jewelry board on a light grey background: a gold chain with a round clasp, a half chain, half diamond necklace, a white gold diamond pendant, a wrapped gold ring, a pavé diamond ring, small gold hoop earrings and a rose gold ring with a blue topaz. Text: One good piece, the pieces worth it when gold is expensive. See our edit at soie-et-or.com.
+
+Description:
+
+```
+Gold jewelry worth buying when gold is expensive: a chain you never take off, a diamond pendant, a gold ring, small hoops and one ring with colour. One good purchase each. From our guide to buying gold jewelry.
+
+Ad · We may earn a commission when you shop through the links in our article.
+```
+
+## 29-jewel-gift-edit
+
+- **When:** Thu 21 Jan
+- **Upload:** `29-do-21-jan-jewel-gift-edit.png` (image)
+- **Type:** image pin (jewelry board)
+- **Board:** Everyday Gold Jewelry
+- **Title:** Valentine's Day Jewelry Gifts for Her: Six Pieces Worth Keeping
+- **Link:** https://www.soie-et-or.com/journal/buying-gold-jewelry-high-prices.html#edit-the-jewelry-gift-edit
+- **Tagged topics:** Valentine's Day gifts for her · Jewelry gifts · Gift ideas for her · Fine jewelry · Gold jewelry
+- **Alt:** Jewelry board on a light grey background: a white gold diamond pendant, a rose gold pendant with a green stone, small gold hoop earrings, a wrapped gold ring, a spiralled gold band ring and a rose gold ring with a blue topaz. Text: A gift worth keeping, jewelry to give and to keep. See our edit at soie-et-or.com.
+
+Description:
+
+```
+Valentine's Day jewelry gifts for her: six pieces that make a gift worth keeping, from a diamond pendant and small gold hoops to a ring with a blue stone. Why to give each one, and what it stands for, in our guide to buying gold jewelry.
+
+Ad · We may earn a commission when you shop through the links in our article.
+```

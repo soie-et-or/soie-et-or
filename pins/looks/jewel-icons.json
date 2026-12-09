@@ -1,0 +1,42 @@
+{
+ "out": "jewel-icons.png",
+ "kicker": "EVERYDAY GOLD",
+ "footer": "EVERYDAY GOLD JEWELRY",
+ "title": "The icons",
+ "italic": "wear one every day",
+ "tagline": [
+  "Shapes that have outlasted every trend:",
+  "choose one and keep it for good."
+ ],
+ "tagline_y": 1150,
+ "show_brand": false,
+ "pad": 40,
+ "blur": 28,
+ "items": [
+  {
+   "code": "P01030235",
+   "label": "Gold choker",
+   "brand": "",
+   "x": 70,
+   "y": 330,
+   "w": 380
+  },
+  {
+   "code": "P01030257",
+   "label": "Gold bangle",
+   "brand": "",
+   "x": 550,
+   "y": 330,
+   "w": 380
+  },
+  {
+   "code": "P01030239",
+   "label": "Gold band ring",
+   "brand": "",
+   "x": 330,
+   "y": 720,
+   "w": 340
+  }
+ ],
+ "cta": "SEE OUR EDIT \u00b7 SOIE-ET-OR.COM"
+}

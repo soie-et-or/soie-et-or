@@ -1,0 +1,74 @@
+{
+ "out": "jewel-pieces-worth-it.png",
+ "kicker": "ONE GOOD PIECE",
+ "footer": "GOLD JEWELRY GUIDE",
+ "title": "The pieces worth it",
+ "italic": "when gold is expensive",
+ "tagline": [
+  "A chain you never take off, a pendant,",
+  "a gold ring, small hoops and a little colour."
+ ],
+ "tagline_y": 1150,
+ "show_brand": false,
+ "pad": 40,
+ "blur": 28,
+ "items": [
+  {
+   "code": "P01232824",
+   "label": "Gold chain",
+   "brand": "",
+   "x": 40,
+   "y": 330,
+   "w": 280
+  },
+  {
+   "code": "P00970267",
+   "label": "Chain necklace",
+   "brand": "",
+   "x": 360,
+   "y": 330,
+   "w": 280
+  },
+  {
+   "code": "P01195085",
+   "label": "Diamond pendant",
+   "brand": "",
+   "x": 680,
+   "y": 330,
+   "w": 280
+  },
+  {
+   "code": "P01235573",
+   "label": "Gold ring",
+   "brand": "",
+   "x": 30,
+   "y": 720,
+   "w": 215
+  },
+  {
+   "code": "P01144097",
+   "label": "Pav\u00e9 ring",
+   "brand": "",
+   "x": 270,
+   "y": 720,
+   "w": 215
+  },
+  {
+   "code": "P01111548",
+   "label": "Gold hoops",
+   "brand": "",
+   "x": 515,
+   "y": 720,
+   "w": 215
+  },
+  {
+   "code": "P00836643",
+   "label": "Topaz ring",
+   "brand": "",
+   "x": 755,
+   "y": 720,
+   "w": 215
+  }
+ ],
+ "cta": "SEE OUR EDIT \u00b7 SOIE-ET-OR.COM"
+}

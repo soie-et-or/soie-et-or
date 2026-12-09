@@ -1,0 +1,50 @@
+{
+ "out": "jewel-colour.png",
+ "kicker": "EVERYDAY GOLD",
+ "footer": "EVERYDAY GOLD JEWELRY",
+ "title": "The colour edit",
+ "italic": "one green, three shapes",
+ "tagline": [
+  "Prasiolite at the throat, wrist and hand,",
+  "with rose gold as the quiet point."
+ ],
+ "tagline_y": 1185,
+ "show_brand": false,
+ "pad": 40,
+ "blur": 28,
+ "items": [
+  {
+   "code": "P00836650",
+   "label": "Pendant necklace",
+   "brand": "",
+   "x": 120,
+   "y": 335,
+   "w": 330
+  },
+  {
+   "code": "P00836651",
+   "label": "Cuff bracelet",
+   "brand": "",
+   "x": 550,
+   "y": 335,
+   "w": 330
+  },
+  {
+   "code": "P00960732",
+   "label": "Cocktail ring",
+   "brand": "",
+   "x": 120,
+   "y": 745,
+   "w": 330
+  },
+  {
+   "code": "P01200773",
+   "label": "Rose gold ring",
+   "brand": "",
+   "x": 550,
+   "y": 745,
+   "w": 330
+  }
+ ],
+ "cta": "SEE OUR EDIT \u00b7 SOIE-ET-OR.COM"
+}

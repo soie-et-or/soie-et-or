@@ -1,0 +1,66 @@
+{
+ "out": "jewel-gift-edit.png",
+ "kicker": "A GIFT WORTH KEEPING",
+ "footer": "JEWELRY GIFT IDEAS",
+ "title": "Jewelry to give",
+ "italic": "and to keep",
+ "tagline": [
+  "Six pieces that make a gift worth keeping,",
+  "for Valentine's Day and every day after."
+ ],
+ "tagline_y": 1150,
+ "show_brand": false,
+ "pad": 40,
+ "blur": 28,
+ "items": [
+  {
+   "code": "P01195085",
+   "label": "Diamond pendant",
+   "brand": "",
+   "x": 55,
+   "y": 345,
+   "w": 240
+  },
+  {
+   "code": "P00836650",
+   "label": "Pendant necklace",
+   "brand": "",
+   "x": 380,
+   "y": 345,
+   "w": 240
+  },
+  {
+   "code": "P01111548",
+   "label": "Gold hoops",
+   "brand": "",
+   "x": 705,
+   "y": 345,
+   "w": 240
+  },
+  {
+   "code": "P01235573",
+   "label": "Gold ring",
+   "brand": "",
+   "x": 55,
+   "y": 730,
+   "w": 240
+  },
+  {
+   "code": "P01030239",
+   "label": "Gold band ring",
+   "brand": "",
+   "x": 380,
+   "y": 730,
+   "w": 240
+  },
+  {
+   "code": "P00836643",
+   "label": "Topaz ring",
+   "brand": "",
+   "x": 705,
+   "y": 730,
+   "w": 240
+  }
+ ],
+ "cta": "SEE OUR EDIT \u00b7 SOIE-ET-OR.COM"
+}
