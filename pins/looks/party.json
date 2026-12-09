@@ -1,9 +1,53 @@
-{"out":"nye-look-party.png","title":"A party look","italic":"in pale blue and silver",
- "tagline":["Pale blue, a little silver,","and one thing that shines."],
- "tagline_y":1180,
- "items":[
-  {"code":"P01226525","x":55,"y":360,"w":280,"label":"Velvet jacket","brand":"Ulla Johnson"},
-  {"code":"P00973274","x":70,"y":770,"w":270,"label":"Crystal tights","brand":"Rabanne"},
-  {"code":"P01248067","x":270,"y":385,"w":460,"label":"Feather mini dress","brand":"Rachel Gilbert"},
-  {"code":"P01103961","x":700,"y":370,"w":240,"label":"Sequin bag","brand":"Rabanne"},
-  {"code":"P00774285","x":690,"y":725,"w":250,"label":"Satin pumps","brand":"Versace"}]}
+{
+ "out": "nye-look-party.png",
+ "title": "A party look",
+ "italic": "in pale blue and silver",
+ "tagline": [
+  "Pale blue, a little silver,",
+  "and one thing that shines."
+ ],
+ "tagline_y": 1180,
+ "items": [
+  {
+   "code": "P01226525",
+   "x": 55,
+   "y": 360,
+   "w": 280,
+   "label": "Velvet jacket",
+   "brand": "Ulla Johnson"
+  },
+  {
+   "code": "P00973274",
+   "x": 70,
+   "y": 770,
+   "w": 270,
+   "label": "Crystal tights",
+   "brand": "Rabanne"
+  },
+  {
+   "code": "P01248067",
+   "x": 270,
+   "y": 385,
+   "w": 460,
+   "label": "Feather mini dress",
+   "brand": "Rachel Gilbert"
+  },
+  {
+   "code": "P01103961",
+   "x": 700,
+   "y": 370,
+   "w": 240,
+   "label": "Sequin bag",
+   "brand": "Rabanne"
+  },
+  {
+   "code": "P00774285",
+   "x": 690,
+   "y": 725,
+   "w": 250,
+   "label": "Satin pumps",
+   "brand": "Versace"
+  }
+ ],
+ "show_brand": false
+}

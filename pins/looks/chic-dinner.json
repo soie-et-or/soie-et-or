@@ -40,5 +40,6 @@
    "brand": "Jimmy Choo"
   }
  ],
- "tagline_y": 1175
+ "tagline_y": 1175,
+ "show_brand": false
 }
