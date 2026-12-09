@@ -234,3 +234,103 @@ Description:
 ```
 Buy less, wear it more. A simple cost-per-wear calculation that changes how you shop, and why the expensive coat can be the economical choice. The pieces with the lowest cost per wear, chosen by us.
 ```
+
+# NYE look pins (13–17): only after written permission from Mytheresa
+
+Static image pins (png, 1000x1500), product photos on grey, no designer names. Collages of Mytheresa product photos: do NOT publish before Mytheresa says yes in writing.
+Files: nye-look-pins-ingepland.zip. Each description ends with the ad disclosure.
+
+## 13-nye-look-party
+
+- **When:** Wed 23 Dec
+- **Upload:** `13-wo-23-dec-nye-look-party.png` (image)
+- **Type:** image pin (look board)
+- **Board:** New Year's Eve Outfits
+- **Title:** New Year's Eve Party Outfit: Pale Blue Feathers and a Little Silver
+- **Link:** https://www.soie-et-or.com/journal/new-years-eve-outfits.html#edit-the-party
+- **Tagged topics:** New Year's Eve party outfit · NYE outfit ideas · Feather dress · Party outfits · Parisian style
+- **Alt:** Look board on a light grey background: a dark teal velvet jacket with a belt, a pale blue feather mini dress, crystal tights, a silver sequin bag and pale blue satin platform pumps. Text: New Year's Eve, a party look in pale blue and silver. See our look at soie-et-or.com.
+
+Description:
+
+```
+A New Year's Eve party look in pale blue and silver: a feather mini dress, a velvet jacket, crystal tights, satin pumps and one small shining bag. Pale blue, a little silver and one thing that shines. See the full look and four more New Year's Eve outfits on Soie et Or.
+
+Ad · We may earn a commission when you shop through the links in our article.
+```
+
+## 14-nye-look-chic-dinner
+
+- **When:** Thu 24 Dec
+- **Upload:** `14-do-24-dec-nye-look-chic-dinner.png` (image)
+- **Type:** image pin (look board)
+- **Board:** New Year's Eve Outfits
+- **Title:** Chic New Year's Eve Dinner Outfit: Gold Sequins and a Black Blazer
+- **Link:** https://www.soie-et-or.com/journal/new-years-eve-outfits.html#edit-the-chic-dinner
+- **Tagged topics:** New Year's Eve dinner outfit · Sequin dress · Gold sequin dress · Black blazer outfit · Elegant evening outfit
+- **Alt:** Look board on a light grey background: a black single-breasted blazer, a gold sequin midi dress, a small black bag with gold stars and black velvet pumps with a gold heel. Text: New Year's Eve, a chic dinner in gold and black. See our look at soie-et-or.com.
+
+Description:
+
+```
+An elegant New Year's Eve dinner outfit: a gold sequin dress under a sharp black blazer, black velvet pumps and a small sequined bag. Gold sequins under black, and a small bag that catches the light. See the full look and four more New Year's Eve outfits on Soie et Or.
+
+Ad · We may earn a commission when you shop through the links in our article.
+```
+
+## 15-nye-look-midnight
+
+- **When:** Sat 26 Dec
+- **Upload:** `15-za-26-dec-nye-look-midnight.png` (image)
+- **Type:** image pin (look board)
+- **Board:** New Year's Eve Outfits
+- **Title:** What to Wear Outside at Midnight on New Year's Eve: Sequins, Chainmail and Wool
+- **Link:** https://www.soie-et-or.com/journal/new-years-eve-outfits.html#edit-midnight-outside
+- **Tagged topics:** New Year's Eve outfit · Winter party outfit · Sequin top · Chainmail skirt · Opaque tights outfit
+- **Alt:** Look board on a light grey background: a black blazer, a silver sequin top, a silver chainmail mini skirt, black opaque tights, zebra-print calf hair boots and a black sequin clutch. Text: New Year's Eve, midnight outside in silver and black. See our look at soie-et-or.com.
+
+Description:
+
+```
+A New Year's Eve outfit for midnight outside: a silver sequin top and a chainmail skirt between black wool, opaque tights and calf hair boots for the cold. Warm enough for the fireworks, bright enough for the party. See the full look and four more New Year's Eve outfits on Soie et Or.
+
+Ad · We may earn a commission when you shop through the links in our article.
+```
+
+## 16-nye-look-classic-dinner
+
+- **When:** Sun 27 Dec
+- **Upload:** `16-zo-27-dec-nye-look-classic-dinner.png` (image)
+- **Type:** image pin (look board)
+- **Board:** New Year's Eve Outfits
+- **Title:** Classic New Year's Eve Dinner Outfit in Burgundy Satin
+- **Link:** https://www.soie-et-or.com/journal/new-years-eve-outfits.html#edit-the-classic-dinner
+- **Tagged topics:** New Year's Eve dinner outfit · Burgundy outfit · Satin skirt outfit · Sequin top · Elegant evening outfit
+- **Alt:** Look board on a light grey background: a burgundy satin blazer, a black one-shoulder sequin top, a burgundy satin maxi skirt, a burgundy satin bag and grey satin pumps with a crystal buckle. Text: New Year's Eve, a classic dinner in burgundy satin. See our look at soie-et-or.com.
+
+Description:
+
+```
+A classic New Year's Eve dinner outfit: a burgundy satin suit over black sequins, grey satin pumps and a bag in the same deep red. One colour, head to toe, and one thing that shines. See the full look and four more New Year's Eve outfits on Soie et Or.
+
+Ad · We may earn a commission when you shop through the links in our article.
+```
+
+## 17-nye-look-quiet-night
+
+- **When:** Mon 28 Dec
+- **Upload:** `17-ma-28-dec-nye-look-quiet-night.png` (image)
+- **Type:** image pin (look board)
+- **Board:** New Year's Eve Outfits
+- **Title:** Cosy New Year's Eve Outfit for a Quiet Night at Home: Velvet and Shearling
+- **Link:** https://www.soie-et-or.com/journal/new-years-eve-outfits.html#edit-a-quiet-night-at-home
+- **Tagged topics:** New Year's Eve at home outfit · Velvet outfit · Velvet blazer · Cosy outfit · Festive outfit
+- **Alt:** Look board on a light grey background: a burgundy velvet blazer with a belt, black velvet trousers and taupe shearling ballet flats. Text: New Year's Eve, a quiet night at home in velvet. See our look at soie-et-or.com.
+
+Description:
+
+```
+A New Year's Eve outfit for a quiet night at home: a burgundy velvet blazer, velvet trousers and soft shearling ballet flats. Festive, and comfortable until the last guest leaves. See the full look and four more New Year's Eve outfits on Soie et Or.
+
+Ad · We may earn a commission when you shop through the links in our article.
+```
