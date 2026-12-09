@@ -1,0 +1,65 @@
+{
+ "out": "travel-look-silver-carry-on.png",
+ "kicker": "TRAVEL OUTFITS",
+ "footer": "A WEEKEND IN PARIS",
+ "title": "The silver carry-on",
+ "italic": "three ways to arrive",
+ "tagline": [
+  "A beige coat over a striped shirt and jeans,",
+  "with flat boots for the walk from the station."
+ ],
+ "tagline_y": 1150,
+ "show_brand": false,
+ "items": [
+  {
+   "code": "P01208247",
+   "x": 55,
+   "y": 345,
+   "w": 240,
+   "label": "Wool coat",
+   "brand": ""
+  },
+  {
+   "code": "P01126863",
+   "x": 380,
+   "y": 345,
+   "w": 240,
+   "label": "Striped shirt",
+   "brand": ""
+  },
+  {
+   "code": "P01118761",
+   "x": 705,
+   "y": 345,
+   "w": 240,
+   "label": "Cabin suitcase",
+   "brand": ""
+  },
+  {
+   "code": "P01184115",
+   "x": 55,
+   "y": 730,
+   "w": 240,
+   "label": "Straight jeans",
+   "brand": ""
+  },
+  {
+   "code": "P00409181",
+   "x": 380,
+   "y": 730,
+   "w": 240,
+   "label": "Ankle boots",
+   "brand": ""
+  },
+  {
+   "code": "P01219333",
+   "x": 705,
+   "y": 730,
+   "w": 240,
+   "label": "Leather tote",
+   "brand": ""
+  }
+ ],
+ "pad": 40,
+ "blur": 28
+}

@@ -334,3 +334,122 @@ A New Year's Eve outfit for a quiet night at home: a burgundy velvet blazer, vel
 
 Ad · We may earn a commission when you shop through the links in our article.
 ```
+
+
+# Travel look pins (18–23): only after written permission from Mytheresa
+
+Static image pins, product photos on grey, no designer names. Files: travel-look-pins-ingepland.zip.
+
+## 18-travel-look-winter-daytime
+
+- **When:** Wed 30 Dec
+- **Upload:** `18-wo-30-dec-travel-look-winter-daytime.png` (image)
+- **Type:** image pin (look board)
+- **Board:** Chic Travel Style
+- **Title:** What to Wear in Paris in Winter: A Chic Daytime Outfit
+- **Link:** https://www.soie-et-or.com/journal/what-to-pack-for-paris.html#edit-winter-daytime-in-paris
+- **Tagged topics:** What to wear in Paris in winter · Paris outfits · Winter outfit ideas · Parisian style · Long coat outfit
+- **Alt:** Look board on a light grey background: a long grey double-breasted wool coat, an ivory silk blouse, a black croc-effect leather tote, straight blue jeans, shearling-trimmed suede lace-up boots and a black wool beret. Text: What to pack for Paris, winter daytime in Paris. See our look at soie-et-or.com.
+
+Description:
+
+```
+What to wear in Paris in winter, for the daytime: a long wool coat over a silk blouse and straight jeans, suede boots for the cobblestones, a small black tote and a wool beret. One of four winter weekend looks in our guide to what to pack for Paris.
+
+Ad · We may earn a commission when you shop through the links in our article.
+```
+
+## 19-travel-look-long-lunch
+
+- **When:** Fri 1 Jan
+- **Upload:** `19-vr-1-jan-travel-look-long-lunch.png` (image)
+- **Type:** image pin (look board)
+- **Board:** Chic Travel Style
+- **Title:** Paris Winter Outfit for a Long Lunch: Soft Grey, Cream and Satin
+- **Link:** https://www.soie-et-or.com/journal/what-to-pack-for-paris.html#edit-the-long-lunch
+- **Tagged topics:** Paris outfits · Winter outfit ideas · Satin skirt outfit · Shearling boots · Neutral outfit
+- **Alt:** Look board on a light grey background: a grey-beige wrap coat, a cream lace-up cashmere sweater, a black leather tote, a white satin midi skirt, beige shearling knee-high boots and a suede and shearling hat. Text: What to pack for Paris, the long lunch in soft grey and cream. See our look at soie-et-or.com.
+
+Description:
+
+```
+A winter outfit for a long lunch in Paris: a wrap coat, cream cashmere and a white satin skirt, with shearling boots and a matching hat. One black tote to anchor the soft colours. One of four winter weekend looks in our guide to what to pack for Paris.
+
+Ad · We may earn a commission when you shop through the links in our article.
+```
+
+## 20-travel-look-dinner-out
+
+- **When:** Sun 3 Jan
+- **Upload:** `20-zo-3-jan-travel-look-dinner-out.png` (image)
+- **Type:** image pin (look board)
+- **Board:** Chic Travel Style
+- **Title:** All-Black Winter Dinner Outfit for Paris: Leather, Satin and Knee-High Boots
+- **Link:** https://www.soie-et-or.com/journal/what-to-pack-for-paris.html#edit-dinner-out
+- **Tagged topics:** Dinner outfit · All black outfit · Leather jacket outfit · Knee high boots outfit · Paris outfits
+- **Alt:** Look board on a light grey background: an oversized black leather jacket, a black satin shirt, a black woven leather shoulder bag, a black wool miniskirt with a fur hem, black leather knee-high wedge boots and black opaque tights. Text: What to pack for Paris, dinner out, all in black. See our look at soie-et-or.com.
+
+Description:
+
+```
+An all-black dinner outfit for a winter weekend in Paris: black leather, black satin and a wool miniskirt over opaque tights and knee-high boots, with a woven bag. One of four winter weekend looks in our guide to what to pack for Paris.
+
+Ad · We may earn a commission when you shop through the links in our article.
+```
+
+## 21-travel-look-silver-carry-on
+
+- **When:** Tue 5 Jan
+- **Upload:** `21-di-5-jan-travel-look-silver-carry-on.png` (image)
+- **Type:** image pin (look board)
+- **Board:** Chic Travel Style
+- **Title:** Chic Travel Outfit for the Train to Paris: Beige Coat, Stripes and Jeans
+- **Link:** https://www.soie-et-or.com/journal/chic-travel-packing.html#edit-the-silver-carry-on
+- **Tagged topics:** Travel outfit · Airport outfit · Chic travel outfit · Beige coat outfit · Paris outfits
+- **Alt:** Look board on a light grey background: a beige wool coat, a pale blue striped oversized shirt, a brushed aluminium cabin suitcase, straight blue jeans, flat black zipped ankle boots and a taupe leather tote. Text: Travel outfits, the silver carry-on, three ways to arrive. See our look at soie-et-or.com.
+
+Description:
+
+```
+A chic travel outfit for the train or plane to Paris: a beige coat over a striped shirt and straight jeans, flat black boots for the walk from the station, a soft tote and an aluminium carry-on. One of three travel outfits for a weekend in Paris.
+
+Ad · We may earn a commission when you shop through the links in our article.
+```
+
+## 22-travel-look-heritage-carry-on
+
+- **When:** Thu 7 Jan
+- **Upload:** `22-do-7-jan-travel-look-heritage-carry-on.png` (image)
+- **Type:** image pin (look board)
+- **Board:** Chic Travel Style
+- **Title:** Airport Outfit Idea: A Teddy Coat, a White T-Shirt and Chelsea Boots
+- **Link:** https://www.soie-et-or.com/journal/chic-travel-packing.html#edit-the-heritage-carry-on
+- **Tagged topics:** Airport outfit · Travel outfit · Teddy coat outfit · Chelsea boots outfit · Chic travel style
+- **Alt:** Look board on a light grey background: a camel teddy coat, a white long-sleeved cotton T-shirt, a grey heritage carry-on suitcase with black leather straps, black pleated barrel-leg trousers, black suede Chelsea boots and a black leather top-handle bag. Text: Travel outfits, the heritage carry-on, three ways to arrive. See our look at soie-et-or.com.
+
+Description:
+
+```
+An easy airport outfit: a teddy coat over a white T-shirt and high-waisted trousers, Chelsea boots that slip off at security, a black top-handle bag and a heritage carry-on. One of three travel outfits for a weekend in Paris.
+
+Ad · We may earn a commission when you shop through the links in our article.
+```
+
+## 23-travel-look-green-carry-on
+
+- **When:** Sat 9 Jan
+- **Upload:** `23-za-9-jan-travel-look-green-carry-on.png` (image)
+- **Type:** image pin (look board)
+- **Board:** Chic Travel Style
+- **Title:** Comfortable Chic Travel Outfit: Hooded Coat, White Shirt and Sneakers
+- **Link:** https://www.soie-et-or.com/journal/chic-travel-packing.html#edit-the-green-carry-on
+- **Tagged topics:** Travel outfit · Comfortable travel outfit · White shirt outfit · Sneakers outfit · Chic travel style
+- **Alt:** Look board on a light grey background: a long black hooded wool coat with a belt, a crisp white oversized shirt, a dark green woven-effect carry-on suitcase, black wide-leg trousers, cream and black leather sneakers and a black woven leather tote. Text: Travel outfits, the green carry-on, three ways to arrive. See our look at soie-et-or.com.
+
+Description:
+
+```
+A comfortable but chic travel outfit: a hooded black coat over a crisp white shirt and wide trousers, sneakers for the long walk, a woven tote and a green carry-on. One of three travel outfits for a weekend in Paris.
+
+Ad · We may earn a commission when you shop through the links in our article.
+```

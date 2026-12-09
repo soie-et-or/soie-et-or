@@ -1,0 +1,65 @@
+{
+ "out": "travel-look-heritage-carry-on.png",
+ "kicker": "TRAVEL OUTFITS",
+ "footer": "A WEEKEND IN PARIS",
+ "title": "The heritage carry-on",
+ "italic": "three ways to arrive",
+ "tagline": [
+  "The teddy coat over a white T-shirt,",
+  "with Chelsea boots that slip off at security."
+ ],
+ "tagline_y": 1150,
+ "show_brand": false,
+ "items": [
+  {
+   "code": "P01216871",
+   "x": 55,
+   "y": 345,
+   "w": 240,
+   "label": "Teddy coat",
+   "brand": ""
+  },
+  {
+   "code": "P01262090",
+   "x": 380,
+   "y": 345,
+   "w": 240,
+   "label": "Cotton T-shirt",
+   "brand": ""
+  },
+  {
+   "code": "P00830295",
+   "x": 705,
+   "y": 345,
+   "w": 240,
+   "label": "Carry-on suitcase",
+   "brand": ""
+  },
+  {
+   "code": "P01235736",
+   "x": 55,
+   "y": 730,
+   "w": 240,
+   "label": "Pleated trousers",
+   "brand": ""
+  },
+  {
+   "code": "P01109399",
+   "x": 380,
+   "y": 730,
+   "w": 240,
+   "label": "Chelsea boots",
+   "brand": ""
+  },
+  {
+   "code": "P01247467",
+   "x": 705,
+   "y": 730,
+   "w": 240,
+   "label": "Top-handle bag",
+   "brand": ""
+  }
+ ],
+ "pad": 40,
+ "blur": 28
+}

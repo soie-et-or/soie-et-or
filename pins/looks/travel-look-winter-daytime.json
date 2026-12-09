@@ -1,0 +1,65 @@
+{
+ "out": "travel-look-winter-daytime.png",
+ "kicker": "WHAT TO PACK FOR PARIS",
+ "footer": "PARIS WEEKEND OUTFITS",
+ "title": "Winter daytime",
+ "italic": "in Paris",
+ "tagline": [
+  "A long coat over silk and straight jeans,",
+  "suede boots for the cobblestones."
+ ],
+ "tagline_y": 1150,
+ "show_brand": false,
+ "items": [
+  {
+   "code": "P01249675",
+   "x": 55,
+   "y": 345,
+   "w": 240,
+   "label": "Wool coat",
+   "brand": ""
+  },
+  {
+   "code": "P01158970",
+   "x": 380,
+   "y": 345,
+   "w": 240,
+   "label": "Silk blouse",
+   "brand": ""
+  },
+  {
+   "code": "P00709683",
+   "x": 705,
+   "y": 345,
+   "w": 240,
+   "label": "Leather tote",
+   "brand": ""
+  },
+  {
+   "code": "P01184115",
+   "x": 55,
+   "y": 730,
+   "w": 240,
+   "label": "Straight jeans",
+   "brand": ""
+  },
+  {
+   "code": "P01232148",
+   "x": 380,
+   "y": 730,
+   "w": 240,
+   "label": "Suede boots",
+   "brand": ""
+  },
+  {
+   "code": "P01241752",
+   "x": 705,
+   "y": 730,
+   "w": 240,
+   "label": "Wool beret",
+   "brand": ""
+  }
+ ],
+ "pad": 40,
+ "blur": 28
+}

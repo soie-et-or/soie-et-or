@@ -1,0 +1,65 @@
+{
+ "out": "travel-look-long-lunch.png",
+ "kicker": "WHAT TO PACK FOR PARIS",
+ "footer": "PARIS WEEKEND OUTFITS",
+ "title": "The long lunch",
+ "italic": "in soft grey and cream",
+ "tagline": [
+  "Grey, beige and white satin,",
+  "with one black tote to anchor it all."
+ ],
+ "tagline_y": 1150,
+ "show_brand": false,
+ "items": [
+  {
+   "code": "P01218435",
+   "x": 55,
+   "y": 345,
+   "w": 240,
+   "label": "Wrap coat",
+   "brand": ""
+  },
+  {
+   "code": "P00752228",
+   "x": 380,
+   "y": 345,
+   "w": 240,
+   "label": "Cashmere sweater",
+   "brand": ""
+  },
+  {
+   "code": "P01257813",
+   "x": 705,
+   "y": 345,
+   "w": 240,
+   "label": "Leather tote",
+   "brand": ""
+  },
+  {
+   "code": "P00590215",
+   "x": 55,
+   "y": 730,
+   "w": 240,
+   "label": "Satin skirt",
+   "brand": ""
+  },
+  {
+   "code": "P01214424",
+   "x": 380,
+   "y": 730,
+   "w": 240,
+   "label": "Shearling boots",
+   "brand": ""
+  },
+  {
+   "code": "P01241490",
+   "x": 705,
+   "y": 730,
+   "w": 240,
+   "label": "Shearling hat",
+   "brand": ""
+  }
+ ],
+ "pad": 40,
+ "blur": 28
+}

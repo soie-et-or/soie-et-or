@@ -1,0 +1,65 @@
+{
+ "out": "travel-look-dinner-out.png",
+ "kicker": "WHAT TO PACK FOR PARIS",
+ "footer": "PARIS WEEKEND OUTFITS",
+ "title": "Dinner out",
+ "italic": "all in black",
+ "tagline": [
+  "Black leather, black satin and a wool mini,",
+  "with a woven bag and knee-high boots."
+ ],
+ "tagline_y": 1150,
+ "show_brand": false,
+ "items": [
+  {
+   "code": "P01153849",
+   "x": 55,
+   "y": 345,
+   "w": 240,
+   "label": "Leather jacket",
+   "brand": ""
+  },
+  {
+   "code": "P01150309",
+   "x": 380,
+   "y": 345,
+   "w": 240,
+   "label": "Satin shirt",
+   "brand": ""
+  },
+  {
+   "code": "P01265896",
+   "x": 705,
+   "y": 345,
+   "w": 240,
+   "label": "Woven bag",
+   "brand": ""
+  },
+  {
+   "code": "P01233718",
+   "x": 55,
+   "y": 730,
+   "w": 240,
+   "label": "Wool miniskirt",
+   "brand": ""
+  },
+  {
+   "code": "P01185410",
+   "x": 380,
+   "y": 730,
+   "w": 240,
+   "label": "Knee-high boots",
+   "brand": ""
+  },
+  {
+   "code": "P01273779",
+   "x": 705,
+   "y": 730,
+   "w": 240,
+   "label": "Opaque tights",
+   "brand": ""
+  }
+ ],
+ "pad": 40,
+ "blur": 28
+}

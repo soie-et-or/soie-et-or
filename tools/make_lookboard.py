@@ -17,7 +17,7 @@ tiles=[]; labels=[]
 for it in s['items']:
     p=Image.open(SRC+it['code']+'.jpg').convert('RGB'); w=it['w']; h=round(p.height*w/p.width); p=p.resize((w,h),Image.LANCZOS)
     x,y=it['x'],it['y']; bgc=p.getpixel((2,2)); m=Image.new('L',(W,H),0)
-    ImageDraw.Draw(m).rectangle((x-70,y-70,x+w+70,y+h+70),fill=255); m=m.filter(ImageFilter.GaussianBlur(40))
+    ImageDraw.Draw(m).rectangle((x-s.get('pad',70),y-s.get('pad',70),x+w+s.get('pad',70),y+h+s.get('pad',70)),fill=255); m=m.filter(ImageFilter.GaussianBlur(s.get('blur',40)))
     im.paste(Image.new('RGB',(W,H),bgc),(0,0),m); tiles.append((p,x,y)); labels.append((it['label'],it['brand'],x+w/2,y+h))
 for p,x,y in tiles: im.paste(p,(x,y))
 d=ImageDraw.Draw(im)

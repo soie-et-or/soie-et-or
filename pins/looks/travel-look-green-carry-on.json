@@ -1,0 +1,65 @@
+{
+ "out": "travel-look-green-carry-on.png",
+ "kicker": "TRAVEL OUTFITS",
+ "footer": "A WEEKEND IN PARIS",
+ "title": "The green carry-on",
+ "italic": "three ways to arrive",
+ "tagline": [
+  "A hooded black coat over a crisp white shirt,",
+  "with sneakers for the long walk."
+ ],
+ "tagline_y": 1150,
+ "show_brand": false,
+ "items": [
+  {
+   "code": "P01237458",
+   "x": 55,
+   "y": 345,
+   "w": 240,
+   "label": "Hooded coat",
+   "brand": ""
+  },
+  {
+   "code": "P01169172",
+   "x": 380,
+   "y": 345,
+   "w": 240,
+   "label": "White shirt",
+   "brand": ""
+  },
+  {
+   "code": "P01166962",
+   "x": 705,
+   "y": 345,
+   "w": 240,
+   "label": "Carry-on suitcase",
+   "brand": ""
+  },
+  {
+   "code": "P01080829",
+   "x": 55,
+   "y": 730,
+   "w": 240,
+   "label": "Wide-leg trousers",
+   "brand": ""
+  },
+  {
+   "code": "P01248011",
+   "x": 380,
+   "y": 730,
+   "w": 240,
+   "label": "Sneakers",
+   "brand": ""
+  },
+  {
+   "code": "P01187476",
+   "x": 705,
+   "y": 730,
+   "w": 240,
+   "label": "Woven tote",
+   "brand": ""
+  }
+ ],
+ "pad": 40,
+ "blur": 28
+}
