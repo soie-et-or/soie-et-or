@@ -453,3 +453,22 @@ A comfortable but chic travel outfit: a hooded black coat over a crisp white shi
 
 Ad · We may earn a commission when you shop through the links in our article.
 ```
+
+## 24-travel-look-rainy-afternoon
+
+- **When:** Mon 11 Jan
+- **Upload:** `24-ma-11-jan-travel-look-rainy-afternoon.png` (image)
+- **Type:** image pin (look board)
+- **Board:** Chic Travel Style
+- **Title:** What to Wear in Paris When It Rains: A Chic Winter Outfit
+- **Link:** https://www.soie-et-or.com/journal/what-to-pack-for-paris.html#edit-a-rainy-afternoon
+- **Tagged topics:** Rainy day outfit · What to wear in Paris in winter · Riding boots outfit · Tweed skirt outfit · Paris outfits
+- **Alt:** Look board on a light grey background: a cream teddy jacket with a black and brown pattern, a white long-sleeved T-shirt, a black quilted leather shoulder bag with a gold chain, black flat leather riding boots, a brown tweed miniskirt and black opaque tights. Text: What to pack for Paris, a rainy afternoon in cream, tweed and black. See our look at soie-et-or.com.
+
+Description:
+
+```
+What to wear in Paris when it rains: a cosy teddy jacket over a white top and a brown tweed miniskirt, opaque tights and flat riding boots for wet cobblestones, with a black leather shoulder bag. One of four winter weekend looks in our guide to what to pack for Paris.
+
+Ad · We may earn a commission when you shop through the links in our article.
+```

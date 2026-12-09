@@ -1,0 +1,65 @@
+{
+ "out": "travel-look-rainy-afternoon.png",
+ "kicker": "WHAT TO PACK FOR PARIS",
+ "footer": "PARIS WEEKEND OUTFITS",
+ "title": "A rainy afternoon",
+ "italic": "in cream, tweed and black",
+ "tagline": [
+  "A teddy jacket over white and brown tweed,",
+  "with flat riding boots for the rain."
+ ],
+ "tagline_y": 1150,
+ "show_brand": false,
+ "pad": 40,
+ "blur": 28,
+ "items": [
+  {
+   "code": "P01248021",
+   "x": 55,
+   "y": 345,
+   "w": 240,
+   "label": "Teddy jacket",
+   "brand": ""
+  },
+  {
+   "code": "P01262090",
+   "x": 380,
+   "y": 345,
+   "w": 240,
+   "label": "White top",
+   "brand": ""
+  },
+  {
+   "code": "P01276099",
+   "x": 705,
+   "y": 345,
+   "w": 240,
+   "label": "Leather bag",
+   "brand": ""
+  },
+  {
+   "code": "P01245155",
+   "x": 55,
+   "y": 730,
+   "w": 240,
+   "label": "Riding boots",
+   "brand": ""
+  },
+  {
+   "code": "P01235723",
+   "x": 380,
+   "y": 730,
+   "w": 240,
+   "label": "Tweed miniskirt",
+   "brand": ""
+  },
+  {
+   "code": "P01273779",
+   "x": 705,
+   "y": 730,
+   "w": 240,
+   "label": "Opaque tights",
+   "brand": ""
+  }
+ ]
+}
