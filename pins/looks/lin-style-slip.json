@@ -5,7 +5,7 @@
  "title": "How to style a slip dress",
  "italic": "with a blazer and boots",
  "tagline": [
-  "A silk slip dress or skirt under a black blazer,",
+  "A silk slip under a blazer or an oversized knit,",
   "with opaque tights and knee-high boots."
  ],
  "tagline_y": 1165,
@@ -24,24 +24,24 @@
    "w": 290
   },
   {
-   "code": "P01230150",
-   "label": "Satin maxi dress",
+   "code": "P01210406",
+   "label": "Oversized sweater",
    "brand": "",
    "x": 320,
    "y": 345,
    "w": 215
   },
   {
-   "code": "P01203697",
-   "label": "Silk slip dress",
+   "code": "P01230150",
+   "label": "Satin maxi dress",
    "brand": "",
    "x": 555,
    "y": 345,
    "w": 215
   },
   {
-   "code": "P01245059",
-   "label": "Silk minidress",
+   "code": "P01203697",
+   "label": "Silk slip dress",
    "brand": "",
    "x": 790,
    "y": 345,
@@ -51,25 +51,33 @@
    "code": "P01185410",
    "label": "Knee-high boots",
    "brand": "",
-   "x": 55,
-   "y": 730,
-   "w": 240
+   "x": 30,
+   "y": 740,
+   "w": 210
+  },
+  {
+   "code": "P01245059",
+   "label": "Silk minidress",
+   "brand": "",
+   "x": 265,
+   "y": 740,
+   "w": 215
   },
   {
    "code": "P01245498",
    "label": "Silk midi skirt",
    "brand": "",
-   "x": 380,
-   "y": 730,
-   "w": 240
+   "x": 505,
+   "y": 740,
+   "w": 215
   },
   {
    "code": "P01273779",
    "label": "Opaque tights",
    "brand": "",
-   "x": 705,
-   "y": 730,
-   "w": 240
+   "x": 760,
+   "y": 740,
+   "w": 200
   }
  ]
 }

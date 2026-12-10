@@ -717,15 +717,15 @@ Ad · We may earn a commission when you shop through the links in our article.
 - **Upload:** `37-za-6-feb-lin-style-slip.png` (image)
 - **Type:** image pin (look board)
 - **Board:** Elegant French Lingerie
-- **Title:** How to Style a Silk Slip Dress in Winter: A Blazer, Tights and Knee-High Boots
+- **Title:** How to Style a Silk Slip Dress in Winter: A Blazer or a Big Knit, Tights and Boots
 - **Link:** https://www.soie-et-or.com/journal/french-lingerie-guide.html#edit-the-slip-lace-edit
-- **Tagged topics:** How to style a slip dress · Slip dress winter outfit · Silk skirt outfit · Knee high boots outfit · Black blazer outfit
-- **Alt:** Look board on a light grey background: a black single-breasted blazer, an ivory satin maxi slip dress with black lace, a taupe silk slip dress with lace, an asymmetric ivory silk minidress with black lace, black leather knee-high wedge boots, a sage green silk midi skirt with lace and black opaque tights. Text: French lingerie, how to style a slip dress with a blazer and boots. See our look at soie-et-or.com.
+- **Tagged topics:** How to style a slip dress · Slip dress winter outfit · Slip dress with sweater · Knee high boots outfit · Black blazer outfit
+- **Alt:** Look board on a light grey background: a black single-breasted blazer, an oversized beige ribbed cashmere sweater, an ivory satin maxi slip dress with black lace, a taupe silk slip dress with lace, black leather knee-high wedge boots, an asymmetric ivory silk minidress with black lace, a sage green silk midi skirt with lace and black opaque tights. Text: French lingerie, how to style a slip dress with a blazer and boots. See our look at soie-et-or.com.
 
 Description:
 
 ```
-How to style a silk slip dress or skirt in winter: under a black blazer, with opaque tights and knee-high wedge boots. Choose a long satin slip, a lace-trimmed midi or a short silk dress, and wear it from day to evening. From our guide to French lingerie.
+How to style a silk slip dress or skirt in winter: under a black blazer or an oversized knit, with opaque tights and knee-high wedge boots. Choose a long satin slip, a lace-trimmed midi or a short silk dress, and wear it from day to evening. From our guide to French lingerie.
 
 Ad · We may earn a commission when you shop through the links in our article.
 ```
