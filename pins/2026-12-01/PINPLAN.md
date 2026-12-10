@@ -572,3 +572,65 @@ Valentine's Day jewelry gifts for her: six pieces that make a gift worth keeping
 
 Ad · We may earn a commission when you shop through the links in our article.
 ```
+
+
+# Quiet luxury pins (30–32): only after written permission from Mytheresa (incl. adjusted background tones)
+
+Files: quiet-luxury-pins-ingepland.zip.
+
+## 30-ql-camel
+
+- **When:** Sat 23 Jan
+- **Upload:** `30-za-23-jan-ql-camel.png` (image)
+- **Type:** image pin (look board)
+- **Board:** Quiet Luxury
+- **Title:** Quiet Luxury Outfit: A Camel Coat, Cashmere and Pleated Trousers
+- **Link:** https://www.soie-et-or.com/journal/what-is-quiet-luxury.html#edit-the-camel-look
+- **Tagged topics:** Quiet luxury outfit · Camel coat outfit · Old money style · Cashmere outfit · Neutral outfit
+- **Alt:** Look board on a light grey background: a long camel coat with a scarf collar, a brown bouclé cardigan, a beige ribbed cashmere polo, a stacked gold ring, dark brown suede ankle boots, black pleated barrel-leg trousers and a dark brown suede shoulder bag. Text: Quiet luxury, the camel look, fabric does all the talking. See our look at soie-et-or.com.
+
+Description:
+
+```
+A quiet luxury outfit in camel: a long camel coat over a bouclé cardigan and a cashmere polo, pleated wool trousers, soft suede boots and one gold ring. Fabric does all the talking. From our guide to what quiet luxury really means.
+
+Ad · We may earn a commission when you shop through the links in our article.
+```
+
+## 31-ql-chocolate
+
+- **When:** Mon 25 Jan
+- **Upload:** `31-ma-25-jan-ql-chocolate.png` (image)
+- **Type:** image pin (look board)
+- **Board:** Quiet Luxury
+- **Title:** Brown on Brown: A Quiet Luxury Outfit With a Green Silk Slip
+- **Link:** https://www.soie-et-or.com/journal/what-is-quiet-luxury.html#edit-the-chocolate-look
+- **Tagged topics:** Quiet luxury outfit · Brown outfit · Chocolate brown · Slip dress outfit · Knee high boots outfit
+- **Alt:** Look board on a light grey background: a long dark brown double-breasted cashmere coat, a beige cashmere sweater with a shawl collar, an olive green silk slip dress with brown lace, a rose gold ring with small diamonds, brown suede knee-high wedge boots, black opaque tights and a black woven leather bag. Text: Quiet luxury, the chocolate look, colour, when it is chosen. See our look at soie-et-or.com.
+
+Description:
+
+```
+Brown on brown, with a green silk slip under the knit and velvet tights: a quiet luxury outfit that shows colour is welcome when it is chosen. A long cashmere coat, suede knee-high boots and a small rose gold ring. From our guide to what quiet luxury really means.
+
+Ad · We may earn a commission when you shop through the links in our article.
+```
+
+## 32-ql-grey
+
+- **When:** Wed 27 Jan
+- **Upload:** `32-wo-27-jan-ql-grey.png` (image)
+- **Type:** image pin (look board)
+- **Board:** Quiet Luxury
+- **Title:** How to Layer Like Quiet Luxury: Grey Wool, Cashmere and Silk
+- **Link:** https://www.soie-et-or.com/journal/what-is-quiet-luxury.html#edit-the-grey-look
+- **Tagged topics:** Quiet luxury outfit · Layering outfit · Grey coat outfit · Black jeans outfit · Minimalist style
+- **Alt:** Look board on a light grey background: a long grey-brown wool wrap coat with a scarf, a beige cashmere zip jacket, an ivory silk slip with blue lace, an ivory silk shirt, black leather western ankle boots, straight black jeans, a black leather tote, gold hoop earrings and a black leather belt. Text: Quiet luxury, the grey look, layering at its quietest. See our look at soie-et-or.com.
+
+Description:
+
+```
+Layering at its quietest: grey wool over soft beige cashmere, a silk slip worn as a top and a silk shirt over it, both half tucked into black jeans with a belt. Finished with ankle boots, a black tote and small gold hoops. From our guide to what quiet luxury really means.
+
+Ad · We may earn a commission when you shop through the links in our article.
+```

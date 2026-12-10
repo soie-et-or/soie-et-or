@@ -1,0 +1,90 @@
+{
+ "out": "ql-grey.png",
+ "kicker": "QUIET LUXURY",
+ "footer": "QUIET LUXURY OUTFITS",
+ "title": "The grey look",
+ "italic": "layering at its quietest",
+ "tagline": [
+  "Grey wool over soft cashmere, a silk slip",
+  "and a silk shirt, half tucked into black jeans."
+ ],
+ "tagline_y": 1165,
+ "show_brand": false,
+ "pad": 40,
+ "blur": 28,
+ "items": [
+  {
+   "code": "P01218431",
+   "label": "Wool wrap coat",
+   "brand": "",
+   "x": 15,
+   "y": 330,
+   "w": 290
+  },
+  {
+   "code": "P01076990",
+   "label": "Cashmere jacket",
+   "brand": "",
+   "x": 320,
+   "y": 350,
+   "w": 215
+  },
+  {
+   "code": "P01271683",
+   "label": "Silk slip",
+   "brand": "",
+   "x": 550,
+   "y": 350,
+   "w": 215
+  },
+  {
+   "code": "P01195257",
+   "label": "Silk shirt",
+   "brand": "",
+   "x": 780,
+   "y": 350,
+   "w": 205
+  },
+  {
+   "code": "P01193529",
+   "label": "Ankle boots",
+   "brand": "",
+   "x": 40,
+   "y": 740,
+   "w": 220
+  },
+  {
+   "code": "P01252063",
+   "label": "Black jeans",
+   "brand": "",
+   "x": 285,
+   "y": 740,
+   "w": 220
+  },
+  {
+   "code": "P00983991",
+   "label": "Leather tote",
+   "brand": "",
+   "x": 555,
+   "y": 740,
+   "w": 220
+  },
+  {
+   "code": "P01111548",
+   "label": "Gold hoops",
+   "brand": "",
+   "x": 822,
+   "y": 700,
+   "w": 120
+  },
+  {
+   "code": "P01118107",
+   "label": "Leather belt",
+   "brand": "",
+   "x": 822,
+   "y": 854,
+   "w": 120
+  }
+ ],
+ "normalize": true
+}

@@ -1,0 +1,74 @@
+{
+ "out": "ql-camel.png",
+ "kicker": "QUIET LUXURY",
+ "footer": "QUIET LUXURY OUTFITS",
+ "title": "The camel look",
+ "italic": "fabric does all the talking",
+ "tagline": [
+  "A camel coat over a boucl\u00e9 cardigan and a polo,",
+  "pleated wool trousers and one gold ring."
+ ],
+ "tagline_y": 1165,
+ "show_brand": false,
+ "pad": 40,
+ "blur": 28,
+ "items": [
+  {
+   "code": "P01217134",
+   "label": "Camel coat",
+   "brand": "",
+   "x": 15,
+   "y": 330,
+   "w": 290
+  },
+  {
+   "code": "P01076994",
+   "label": "Boucl\u00e9 cardigan",
+   "brand": "",
+   "x": 320,
+   "y": 345,
+   "w": 215
+  },
+  {
+   "code": "P01237431",
+   "label": "Cashmere polo",
+   "brand": "",
+   "x": 555,
+   "y": 345,
+   "w": 215
+  },
+  {
+   "code": "P01030239",
+   "label": "Gold ring",
+   "brand": "",
+   "x": 800,
+   "y": 396,
+   "w": 170
+  },
+  {
+   "code": "P01227060",
+   "label": "Suede boots",
+   "brand": "",
+   "x": 55,
+   "y": 730,
+   "w": 240
+  },
+  {
+   "code": "P01267536",
+   "label": "Pleated trousers",
+   "brand": "",
+   "x": 380,
+   "y": 730,
+   "w": 240
+  },
+  {
+   "code": "P01228309",
+   "label": "Suede bag",
+   "brand": "",
+   "x": 705,
+   "y": 730,
+   "w": 240
+  }
+ ],
+ "normalize": true
+}

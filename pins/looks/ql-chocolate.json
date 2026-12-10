@@ -1,0 +1,74 @@
+{
+ "out": "ql-chocolate.png",
+ "kicker": "QUIET LUXURY",
+ "footer": "QUIET LUXURY OUTFITS",
+ "title": "The chocolate look",
+ "italic": "colour, when it is chosen",
+ "tagline": [
+  "Brown on brown, with a green silk slip",
+  "under the knit and velvet tights."
+ ],
+ "tagline_y": 1165,
+ "show_brand": false,
+ "pad": 40,
+ "blur": 28,
+ "items": [
+  {
+   "code": "P01231587",
+   "label": "Cashmere coat",
+   "brand": "",
+   "x": 15,
+   "y": 330,
+   "w": 290
+  },
+  {
+   "code": "P01210406",
+   "label": "Cashmere sweater",
+   "brand": "",
+   "x": 320,
+   "y": 345,
+   "w": 215
+  },
+  {
+   "code": "P01229339",
+   "label": "Silk slip dress",
+   "brand": "",
+   "x": 555,
+   "y": 345,
+   "w": 215
+  },
+  {
+   "code": "P01200773",
+   "label": "Rose gold ring",
+   "brand": "",
+   "x": 800,
+   "y": 396,
+   "w": 170
+  },
+  {
+   "code": "P01185412",
+   "label": "Knee-high boots",
+   "brand": "",
+   "x": 55,
+   "y": 730,
+   "w": 240
+  },
+  {
+   "code": "P01273779",
+   "label": "Opaque tights",
+   "brand": "",
+   "x": 380,
+   "y": 730,
+   "w": 240
+  },
+  {
+   "code": "P01187470",
+   "label": "Woven bag",
+   "brand": "",
+   "x": 705,
+   "y": 730,
+   "w": 240
+  }
+ ],
+ "normalize": true
+}

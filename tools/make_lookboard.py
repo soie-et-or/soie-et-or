@@ -13,11 +13,15 @@ def tracked(t,f,y,tr,fill,cx=W/2):
     ws=[d.textlength(c,font=f) for c in t]; x=cx-(sum(ws)+tr*(len(t)-1))/2
     for c,w in zip(t,ws): d.text((x,y),c,font=f,fill=fill); x+=w+tr
 def centre(t,f,y,fill,cx=W/2): d.text((cx-d.textlength(t,font=f)/2,y),t,font=f,fill=fill)
+import numpy as np
+def norm(p,tgt=np.array(s.get('bg_target',[240,240,242]),float)):
+    a=np.asarray(p).astype(float); row=a[:,1:5,:].mean(axis=1)[:,None,:]; lum=a.mean(axis=2)[...,None]; rl=row.mean(axis=2)[...,None]
+    m=np.clip((lum-110)/np.maximum(rl-110,1),0,1); return Image.fromarray(np.clip(a+m*(tgt-row),0,255).astype('uint8'))
 tiles=[]; labels=[]
 for it in s['items']:
-    p=Image.open(SRC+it['code']+'.jpg').convert('RGB'); w=it['w']; h=round(p.height*w/p.width); p=p.resize((w,h),Image.LANCZOS)
+    p=Image.open(SRC+it['code']+'.jpg').convert('RGB'); p=norm(p) if s.get('normalize') else p; w=it['w']; h=round(p.height*w/p.width); p=p.resize((w,h),Image.LANCZOS)
     x,y=it['x'],it['y']; bgc=p.getpixel((2,2)); m=Image.new('L',(W,H),0)
-    ImageDraw.Draw(m).rectangle((x-s.get('pad',70),y-s.get('pad',70),x+w+s.get('pad',70),y+h+s.get('pad',70)),fill=255); m=m.filter(ImageFilter.GaussianBlur(s.get('blur',40)))
+    pd=it.get('pad',s.get('pad',70)); ImageDraw.Draw(m).rectangle((x-pd,y-pd,x+w+pd,y+h+pd),fill=255); m=m.filter(ImageFilter.GaussianBlur(it.get('blur',s.get('blur',40))))
     im.paste(Image.new('RGB',(W,H),bgc),(0,0),m); tiles.append((p,x,y)); labels.append((it['label'],it['brand'],x+w/2,y+h))
 for p,x,y in tiles: im.paste(p,(x,y))
 d=ImageDraw.Draw(im)
