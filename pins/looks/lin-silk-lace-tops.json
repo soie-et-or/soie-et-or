@@ -1,0 +1,75 @@
+{
+ "out": "lin-silk-lace-tops.png",
+ "kicker": "FRENCH LINGERIE",
+ "footer": "FRENCH LINGERIE GUIDE",
+ "title": "The silk & lace top",
+ "italic": "seven to wear as a top",
+ "tagline": [
+  "Silk with a little lace, worn on its own,",
+  "under a blazer or with jeans."
+ ],
+ "tagline_y": 1150,
+ "show_brand": false,
+ "normalize": true,
+ "pad": 40,
+ "blur": 28,
+ "cta": "SEE OUR EDIT \u00b7 SOIE-ET-OR.COM",
+ "items": [
+  {
+   "code": "P01265104",
+   "label": "Ivory camisole",
+   "brand": "",
+   "x": 40,
+   "y": 370,
+   "w": 270
+  },
+  {
+   "code": "P01206982",
+   "label": "Blush camisole",
+   "brand": "",
+   "x": 365,
+   "y": 370,
+   "w": 270
+  },
+  {
+   "code": "P01167425",
+   "label": "Blue camisole",
+   "brand": "",
+   "x": 690,
+   "y": 370,
+   "w": 270
+  },
+  {
+   "code": "P01076338",
+   "label": "Black camisole",
+   "brand": "",
+   "x": 30,
+   "y": 740,
+   "w": 215
+  },
+  {
+   "code": "P01240034",
+   "label": "Ivory silk top",
+   "brand": "",
+   "x": 270,
+   "y": 740,
+   "w": 215
+  },
+  {
+   "code": "P01265717",
+   "label": "Black silk top",
+   "brand": "",
+   "x": 515,
+   "y": 740,
+   "w": 215
+  },
+  {
+   "code": "P01155130",
+   "label": "Yellow silk top",
+   "brand": "",
+   "x": 755,
+   "y": 740,
+   "w": 215
+  }
+ ]
+}

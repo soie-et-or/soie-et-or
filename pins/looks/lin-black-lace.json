@@ -3,7 +3,7 @@
  "kicker": "FRENCH LINGERIE",
  "footer": "FRENCH LINGERIE GUIDE",
  "title": "The black lace top",
- "italic": "seven ways to wear it out",
+ "italic": "six ways to wear it out",
  "tagline": [
   "Under a blazer, over jeans or with a silk skirt:",
   "black lace is the most Parisian top there is."
@@ -17,10 +17,10 @@
  "items": [
   {
    "code": "P01223403",
-   "label": "Lace top",
+   "label": "Lace cami top",
    "brand": "",
    "x": 40,
-   "y": 370,
+   "y": 345,
    "w": 270
   },
   {
@@ -28,7 +28,7 @@
    "label": "Lace blouse",
    "brand": "",
    "x": 365,
-   "y": 370,
+   "y": 345,
    "w": 270
   },
   {
@@ -36,40 +36,32 @@
    "label": "Lace corset",
    "brand": "",
    "x": 690,
-   "y": 370,
+   "y": 345,
    "w": 270
   },
   {
-   "code": "P01076338",
+   "code": "P01207048",
    "label": "Lace camisole",
    "brand": "",
-   "x": 30,
-   "y": 740,
-   "w": 215
+   "x": 40,
+   "y": 735,
+   "w": 270
   },
   {
-   "code": "P01207048",
-   "label": "Lace cami top",
+   "code": "P01223363",
+   "label": "Lace bodysuit",
    "brand": "",
-   "x": 270,
-   "y": 740,
-   "w": 215
-  },
-  {
-   "code": "P01265717",
-   "label": "Silk & lace top",
-   "brand": "",
-   "x": 515,
-   "y": 740,
-   "w": 215
+   "x": 365,
+   "y": 735,
+   "w": 270
   },
   {
    "code": "P00956936",
    "label": "Lace bralette",
    "brand": "",
-   "x": 755,
-   "y": 740,
-   "w": 215
+   "x": 690,
+   "y": 735,
+   "w": 270
   }
  ]
 }

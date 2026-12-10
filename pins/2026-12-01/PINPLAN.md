@@ -574,7 +574,7 @@ Ad · We may earn a commission when you shop through the links in our article.
 ```
 
 
-# Lingerie pins (30–34): only after written permission from Mytheresa (incl. adjusted background tones)
+# Lingerie pins (30–36): only after written permission from Mytheresa (incl. adjusted background tones)
 
 Files: lingerie-pins-ingepland.zip.
 
@@ -660,28 +660,66 @@ Ad · We may earn a commission when you shop through the links in our article.
 - **Upload:** `34-zo-31-jan-lin-black-lace.png` (image)
 - **Type:** image pin (edit board)
 - **Board:** Elegant French Lingerie
-- **Title:** The Black Lace Top: Seven Ways to Wear Lingerie Out
+- **Title:** The Black Lace Top: Six Ways to Wear Lingerie Out
 - **Link:** https://www.soie-et-or.com/journal/french-lingerie-guide.html
 - **Tagged topics:** Black lace top · Lace top outfit · Lingerie as outerwear · Date night outfit · Parisian style
-- **Alt:** Edit on a light grey background: a black lace camisole top with satin cups, a black lace blouse with ruffles, a black draped lace corset, a black silk camisole with lace, a black lace camisole, a black silk and lace top and a black lace bralette. Text: French lingerie, the black lace top, seven ways to wear it out. See our edit at soie-et-or.com.
+- **Alt:** Edit on a light grey background: a black lace camisole top with satin cups, a black lace blouse with ruffles, a black draped lace corset, a black lace camisole, a sheer black lace bodysuit and a black lace bralette. Text: French lingerie, the black lace top, six ways to wear it out. See our edit at soie-et-or.com.
 
 Description:
 
 ```
-The black lace top, seven ways: under a blazer, over jeans or with a silk skirt, black lace is the most Parisian top there is. From camisoles and a bralette to a lace blouse and a corset, all from our guide to French lingerie.
+The black lace top, six ways: under a blazer, over jeans or with a silk skirt, black lace is the most Parisian top there is. From a camisole, a bodysuit and a bralette to a lace blouse and a corset, all from our guide to French lingerie.
+
+Ad · We may earn a commission when you shop through the links in our article.
+```
+
+## 35-lin-silk-lace-tops
+
+- **When:** Tue 2 Feb
+- **Upload:** `35-di-2-feb-lin-silk-lace-tops.png` (image)
+- **Type:** image pin
+- **Board:** Elegant French Lingerie
+- **Title:** Silk and Lace Tops to Wear on Their Own
+- **Link:** https://www.soie-et-or.com/journal/french-lingerie-guide.html#edit-the-silk-lace-edit
+- **Tagged topics:** Silk camisole top · Lace trim top · Lingerie as outerwear · Valentine's Day outfit · Parisian style
+- **Alt:** Edit on a light grey background: an ivory silk camisole with lace, a blush silk camisole with red lace, a pale blue silk camisole with ivory lace, a black silk camisole with lace, an ivory silk and lace top with puff sleeves, a black silk and lace top with puff sleeves and a pale yellow silk top with lace. Text: French lingerie, the silk and lace top, seven to wear as a top. See our edit at soie-et-or.com.
+
+Description:
+
+```
+Silk with a little lace, worn as a top: on its own, under a blazer or with jeans. Seven silk camisoles and tops in ivory, blush, blue, yellow and black, from our guide to French lingerie.
+
+Ad · We may earn a commission when you shop through the links in our article.
+```
+
+## 36-lin-style-corset
+
+- **When:** Thu 4 Feb
+- **Upload:** `36-do-4-feb-lin-style-corset.png` (image)
+- **Type:** image pin
+- **Board:** Elegant French Lingerie
+- **Title:** How to Style a Corset: Over a Silk Shirt, Under a Black Blazer
+- **Link:** https://www.soie-et-or.com/journal/french-lingerie-guide.html#edit-under-the-blazer
+- **Tagged topics:** How to style a corset · Corset top outfit · Black blazer outfit · Date night outfit · Parisian style
+- **Alt:** Look board on a light grey background: a black single-breasted blazer, an ivory silk shirt, a peach satin corset, black leather western ankle boots, straight black jeans and a black draped lace corset. Text: French lingerie, how to style a corset, over silk, under a blazer. See our look at soie-et-or.com.
+
+Description:
+
+```
+How to style a corset the Parisian way: over a silk shirt and under a black blazer, with straight black jeans and ankle boots. Choose satin for softness or lace for evening. From our guide to French lingerie.
 
 Ad · We may earn a commission when you shop through the links in our article.
 ```
 
 
-# Quiet luxury pins (35–37): only after written permission from Mytheresa (incl. adjusted background tones)
+# Quiet luxury pins (37–39): only after written permission from Mytheresa (incl. adjusted background tones)
 
 Files: quiet-luxury-pins-ingepland.zip.
 
-## 35-ql-camel
+## 37-ql-camel
 
-- **When:** Tue 2 Feb
-- **Upload:** `35-di-2-feb-ql-camel.png` (image)
+- **When:** Sat 6 Feb
+- **Upload:** `37-za-6-feb-ql-camel.png` (image)
 - **Type:** image pin (look board)
 - **Board:** Quiet Luxury
 - **Title:** Quiet Luxury Outfit: A Camel Coat, Cashmere and Pleated Trousers
@@ -697,10 +735,10 @@ A quiet luxury outfit in camel: a long camel coat over a bouclé cardigan and a 
 Ad · We may earn a commission when you shop through the links in our article.
 ```
 
-## 36-ql-chocolate
+## 38-ql-chocolate
 
-- **When:** Thu 4 Feb
-- **Upload:** `36-do-4-feb-ql-chocolate.png` (image)
+- **When:** Mon 8 Feb
+- **Upload:** `38-ma-8-feb-ql-chocolate.png` (image)
 - **Type:** image pin (look board)
 - **Board:** Quiet Luxury
 - **Title:** Brown on Brown: A Quiet Luxury Outfit With a Green Silk Slip
@@ -716,10 +754,10 @@ Brown on brown, with a green silk slip under the knit and velvet tights: a quiet
 Ad · We may earn a commission when you shop through the links in our article.
 ```
 
-## 37-ql-grey
+## 39-ql-grey
 
-- **When:** Sat 6 Feb
-- **Upload:** `37-za-6-feb-ql-grey.png` (image)
+- **When:** Wed 10 Feb
+- **Upload:** `39-wo-10-feb-ql-grey.png` (image)
 - **Type:** image pin (look board)
 - **Board:** Quiet Luxury
 - **Title:** How to Layer Like Quiet Luxury: Grey Wool, Cashmere and Silk

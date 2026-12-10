@@ -1,0 +1,67 @@
+{
+ "out": "lin-style-corset.png",
+ "kicker": "FRENCH LINGERIE",
+ "footer": "HOW TO STYLE A CORSET",
+ "title": "How to style a corset",
+ "italic": "over silk, under a blazer",
+ "tagline": [
+  "A corset over a silk shirt, under a black blazer,",
+  "with straight jeans and ankle boots."
+ ],
+ "tagline_y": 1165,
+ "show_brand": false,
+ "normalize": true,
+ "pad": 40,
+ "blur": 28,
+ "cta": "SEE OUR LOOK \u00b7 SOIE-ET-OR.COM",
+ "items": [
+  {
+   "code": "P01044723",
+   "label": "Black blazer",
+   "brand": "",
+   "x": 30,
+   "y": 325,
+   "w": 310
+  },
+  {
+   "code": "P01195257",
+   "label": "Silk shirt",
+   "brand": "",
+   "x": 380,
+   "y": 345,
+   "w": 240
+  },
+  {
+   "code": "P01216083",
+   "label": "Satin corset",
+   "brand": "",
+   "x": 705,
+   "y": 345,
+   "w": 240
+  },
+  {
+   "code": "P01193529",
+   "label": "Ankle boots",
+   "brand": "",
+   "x": 55,
+   "y": 730,
+   "w": 240
+  },
+  {
+   "code": "P01252063",
+   "label": "Black jeans",
+   "brand": "",
+   "x": 380,
+   "y": 730,
+   "w": 240
+  },
+  {
+   "code": "P01204560",
+   "label": "Lace corset",
+   "brand": "",
+   "x": 705,
+   "y": 730,
+   "w": 240
+  }
+ ]
+}
