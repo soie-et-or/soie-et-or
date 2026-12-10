@@ -1,0 +1,75 @@
+{
+ "out": "lin-style-slip.png",
+ "kicker": "FRENCH LINGERIE",
+ "footer": "HOW TO STYLE A SLIP DRESS",
+ "title": "How to style a slip dress",
+ "italic": "with a blazer and boots",
+ "tagline": [
+  "A silk slip dress or skirt under a black blazer,",
+  "with opaque tights and knee-high boots."
+ ],
+ "tagline_y": 1165,
+ "show_brand": false,
+ "normalize": true,
+ "pad": 40,
+ "blur": 28,
+ "cta": "SEE OUR LOOK \u00b7 SOIE-ET-OR.COM",
+ "items": [
+  {
+   "code": "P01044723",
+   "label": "Black blazer",
+   "brand": "",
+   "x": 15,
+   "y": 330,
+   "w": 290
+  },
+  {
+   "code": "P01230150",
+   "label": "Satin maxi dress",
+   "brand": "",
+   "x": 320,
+   "y": 345,
+   "w": 215
+  },
+  {
+   "code": "P01203697",
+   "label": "Silk slip dress",
+   "brand": "",
+   "x": 555,
+   "y": 345,
+   "w": 215
+  },
+  {
+   "code": "P01245059",
+   "label": "Silk minidress",
+   "brand": "",
+   "x": 790,
+   "y": 345,
+   "w": 195
+  },
+  {
+   "code": "P01185410",
+   "label": "Knee-high boots",
+   "brand": "",
+   "x": 55,
+   "y": 730,
+   "w": 240
+  },
+  {
+   "code": "P01245498",
+   "label": "Silk midi skirt",
+   "brand": "",
+   "x": 380,
+   "y": 730,
+   "w": 240
+  },
+  {
+   "code": "P01273779",
+   "label": "Opaque tights",
+   "brand": "",
+   "x": 705,
+   "y": 730,
+   "w": 240
+  }
+ ]
+}

@@ -574,7 +574,7 @@ Ad · We may earn a commission when you shop through the links in our article.
 ```
 
 
-# Lingerie pins (30–36): only after written permission from Mytheresa (incl. adjusted background tones)
+# Lingerie pins (30–37): only after written permission from Mytheresa (incl. adjusted background tones)
 
 Files: lingerie-pins-ingepland.zip.
 
@@ -711,15 +711,34 @@ How to style a corset the Parisian way: over a silk shirt and under a black blaz
 Ad · We may earn a commission when you shop through the links in our article.
 ```
 
+## 37-lin-style-slip
 
-# Quiet luxury pins (37–39): only after written permission from Mytheresa (incl. adjusted background tones)
+- **When:** Sat 6 Feb
+- **Upload:** `37-za-6-feb-lin-style-slip.png` (image)
+- **Type:** image pin (look board)
+- **Board:** Elegant French Lingerie
+- **Title:** How to Style a Silk Slip Dress in Winter: A Blazer, Tights and Knee-High Boots
+- **Link:** https://www.soie-et-or.com/journal/french-lingerie-guide.html#edit-the-slip-lace-edit
+- **Tagged topics:** How to style a slip dress · Slip dress winter outfit · Silk skirt outfit · Knee high boots outfit · Black blazer outfit
+- **Alt:** Look board on a light grey background: a black single-breasted blazer, an ivory satin maxi slip dress with black lace, a taupe silk slip dress with lace, an asymmetric ivory silk minidress with black lace, black leather knee-high wedge boots, a sage green silk midi skirt with lace and black opaque tights. Text: French lingerie, how to style a slip dress with a blazer and boots. See our look at soie-et-or.com.
+
+Description:
+
+```
+How to style a silk slip dress or skirt in winter: under a black blazer, with opaque tights and knee-high wedge boots. Choose a long satin slip, a lace-trimmed midi or a short silk dress, and wear it from day to evening. From our guide to French lingerie.
+
+Ad · We may earn a commission when you shop through the links in our article.
+```
+
+
+# Quiet luxury pins (38–40): only after written permission from Mytheresa (incl. adjusted background tones)
 
 Files: quiet-luxury-pins-ingepland.zip.
 
-## 37-ql-camel
+## 38-ql-camel
 
-- **When:** Sat 6 Feb
-- **Upload:** `37-za-6-feb-ql-camel.png` (image)
+- **When:** Mon 8 Feb
+- **Upload:** `38-ma-8-feb-ql-camel.png` (image)
 - **Type:** image pin (look board)
 - **Board:** Quiet Luxury
 - **Title:** Quiet Luxury Outfit: A Camel Coat, Cashmere and Pleated Trousers
@@ -735,10 +754,10 @@ A quiet luxury outfit in camel: a long camel coat over a bouclé cardigan and a 
 Ad · We may earn a commission when you shop through the links in our article.
 ```
 
-## 38-ql-chocolate
+## 39-ql-chocolate
 
-- **When:** Mon 8 Feb
-- **Upload:** `38-ma-8-feb-ql-chocolate.png` (image)
+- **When:** Wed 10 Feb
+- **Upload:** `39-wo-10-feb-ql-chocolate.png` (image)
 - **Type:** image pin (look board)
 - **Board:** Quiet Luxury
 - **Title:** Brown on Brown: A Quiet Luxury Outfit With a Green Silk Slip
@@ -754,10 +773,10 @@ Brown on brown, with a green silk slip under the knit and velvet tights: a quiet
 Ad · We may earn a commission when you shop through the links in our article.
 ```
 
-## 39-ql-grey
+## 40-ql-grey
 
-- **When:** Wed 10 Feb
-- **Upload:** `39-wo-10-feb-ql-grey.png` (image)
+- **When:** Fri 12 Feb
+- **Upload:** `40-vr-12-feb-ql-grey.png` (image)
 - **Type:** image pin (look board)
 - **Board:** Quiet Luxury
 - **Title:** How to Layer Like Quiet Luxury: Grey Wool, Cashmere and Silk
