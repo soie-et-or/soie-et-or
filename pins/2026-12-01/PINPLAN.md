@@ -720,7 +720,7 @@ Ad · We may earn a commission when you shop through the links in our article.
 - **Title:** How to Style a Silk Slip Dress in Winter: A Blazer or a Big Knit, Tights and Boots
 - **Link:** https://www.soie-et-or.com/journal/french-lingerie-guide.html#edit-the-slip-lace-edit
 - **Tagged topics:** How to style a slip dress · Slip dress winter outfit · Slip dress with sweater · Knee high boots outfit · Black blazer outfit
-- **Alt:** Look board on a light grey background: a black single-breasted blazer, an oversized beige ribbed cashmere sweater, an ivory satin maxi slip dress with black lace, a taupe silk slip dress with lace, black leather knee-high wedge boots, an asymmetric ivory silk minidress with black lace, a sage green silk midi skirt with lace and black opaque tights. Text: French lingerie, how to style a slip dress with a blazer and boots. See our look at soie-et-or.com.
+- **Alt:** Look board on a light grey background: a black single-breasted blazer, an oversized beige ribbed cashmere sweater, an ivory satin maxi slip dress with black lace, a taupe silk slip dress with lace, black leather knee-high wedge boots, an asymmetric ivory silk minidress with black lace, a sage green silk midi skirt with lace and black opaque tights. Text: French lingerie, how to style a slip dress with a blazer or a big knit. See our look at soie-et-or.com.
 
 Description:
 

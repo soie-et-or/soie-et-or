@@ -3,7 +3,7 @@
  "kicker": "FRENCH LINGERIE",
  "footer": "HOW TO STYLE A SLIP DRESS",
  "title": "How to style a slip dress",
- "italic": "with a blazer and boots",
+ "italic": "with a blazer or a big knit",
  "tagline": [
   "A silk slip under a blazer or an oversized knit,",
   "with opaque tights and knee-high boots."
@@ -44,7 +44,7 @@
    "label": "Silk slip dress",
    "brand": "",
    "x": 790,
-   "y": 345,
+   "y": 368,
    "w": 195
   },
   {
@@ -52,7 +52,7 @@
    "label": "Knee-high boots",
    "brand": "",
    "x": 30,
-   "y": 740,
+   "y": 746,
    "w": 210
   },
   {
@@ -76,7 +76,7 @@
    "label": "Opaque tights",
    "brand": "",
    "x": 760,
-   "y": 740,
+   "y": 757,
    "w": 200
   }
  ]
