@@ -682,12 +682,12 @@ Ad · We may earn a commission when you shop through the links in our article.
 - **Title:** Silk and Lace Tops to Wear on Their Own
 - **Link:** https://www.soie-et-or.com/journal/french-lingerie-guide.html#edit-the-silk-lace-edit
 - **Tagged topics:** Silk camisole top · Lace trim top · Lingerie as outerwear · Valentine's Day outfit · Parisian style
-- **Alt:** Edit on a light grey background: an ivory silk camisole with lace, a blush silk camisole with red lace, a pale blue silk camisole with ivory lace, a black silk camisole with lace, an ivory silk and lace top with puff sleeves, a black silk and lace top with puff sleeves and a pale yellow silk top with lace. Text: French lingerie, the silk and lace top, seven to wear as a top. See our edit at soie-et-or.com.
+- **Alt:** Edit on a light grey background: an ivory silk camisole with lace, an ivory silk and lace top with puff sleeves, a pale yellow silk top with lace, a blush silk camisole with red lace, a pale blue silk camisole with ivory lace, a black silk camisole with lace and a black silk and lace top with puff sleeves. Text: French lingerie, the silk and lace top, seven to wear as a top. See our edit at soie-et-or.com.
 
 Description:
 
 ```
-Silk with a little lace, worn as a top: on its own, under a blazer or with jeans. Seven silk camisoles and tops in ivory, blush, blue, yellow and black, from our guide to French lingerie.
+Silk with a little lace, worn as a top: on its own, under a blazer or with jeans. Seven silk camisoles and tops from ivory and yellow to blush, blue and black, from our guide to French lingerie.
 
 Ad · We may earn a commission when you shop through the links in our article.
 ```
