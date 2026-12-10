@@ -1,0 +1,75 @@
+{
+ "out": "lin-silk-lace.png",
+ "kicker": "FRENCH LINGERIE",
+ "footer": "FRENCH LINGERIE GUIDE",
+ "title": "The silk & lace edit",
+ "italic": "to wear under everything",
+ "tagline": [
+  "Silk camisoles and fine lace that lie flat",
+  "under everything, from a crisp shirt to a fine knit."
+ ],
+ "tagline_y": 1150,
+ "show_brand": false,
+ "normalize": true,
+ "pad": 40,
+ "blur": 28,
+ "cta": "SEE OUR EDIT \u00b7 SOIE-ET-OR.COM",
+ "items": [
+  {
+   "code": "P01265104",
+   "label": "Ivory camisole",
+   "brand": "",
+   "x": 40,
+   "y": 370,
+   "w": 270
+  },
+  {
+   "code": "P01206982",
+   "label": "Lace-trim camisole",
+   "brand": "",
+   "x": 365,
+   "y": 370,
+   "w": 270
+  },
+  {
+   "code": "P01167425",
+   "label": "Blue camisole",
+   "brand": "",
+   "x": 690,
+   "y": 370,
+   "w": 270
+  },
+  {
+   "code": "P01076338",
+   "label": "Black camisole",
+   "brand": "",
+   "x": 30,
+   "y": 740,
+   "w": 215
+  },
+  {
+   "code": "P01207048",
+   "label": "Lace camisole",
+   "brand": "",
+   "x": 270,
+   "y": 740,
+   "w": 215
+  },
+  {
+   "code": "P00956936",
+   "label": "Lace bralette",
+   "brand": "",
+   "x": 515,
+   "y": 740,
+   "w": 215
+  },
+  {
+   "code": "P01223370",
+   "label": "Balconette bra",
+   "brand": "",
+   "x": 755,
+   "y": 740,
+   "w": 215
+  }
+ ]
+}

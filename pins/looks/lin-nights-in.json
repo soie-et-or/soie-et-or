@@ -1,0 +1,51 @@
+{
+ "out": "lin-nights-in.png",
+ "kicker": "FRENCH LINGERIE",
+ "footer": "FRENCH LINGERIE GUIDE",
+ "title": "The nights in edit",
+ "italic": "silk for a slow Sunday",
+ "tagline": [
+  "Silk to sleep in, or simply",
+  "to spend a slow Sunday in."
+ ],
+ "tagline_y": 1165,
+ "show_brand": false,
+ "normalize": true,
+ "pad": 40,
+ "blur": 28,
+ "cta": "SEE OUR EDIT \u00b7 SOIE-ET-OR.COM",
+ "items": [
+  {
+   "code": "P01155130",
+   "label": "Silk top",
+   "brand": "",
+   "x": 150,
+   "y": 340,
+   "w": 290
+  },
+  {
+   "code": "P01177038",
+   "label": "Lace headband",
+   "brand": "",
+   "x": 585,
+   "y": 397,
+   "w": 240
+  },
+  {
+   "code": "P01155148",
+   "label": "Silk shorts",
+   "brand": "",
+   "x": 150,
+   "y": 730,
+   "w": 290
+  },
+  {
+   "code": "P01240037",
+   "label": "Silk trousers",
+   "brand": "",
+   "x": 560,
+   "y": 730,
+   "w": 290
+  }
+ ]
+}

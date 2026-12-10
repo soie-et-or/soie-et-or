@@ -1,0 +1,75 @@
+{
+ "out": "lin-slip-lace.png",
+ "kicker": "FRENCH LINGERIE",
+ "footer": "FRENCH LINGERIE GUIDE",
+ "title": "The slip & lace edit",
+ "italic": "from evening to a winter day",
+ "tagline": [
+  "Slip dresses and lace-trimmed skirts,",
+  "with a knit and boots by day."
+ ],
+ "tagline_y": 1150,
+ "show_brand": false,
+ "normalize": true,
+ "pad": 40,
+ "blur": 28,
+ "cta": "SEE OUR EDIT \u00b7 SOIE-ET-OR.COM",
+ "items": [
+  {
+   "code": "P01230150",
+   "label": "Satin maxi dress",
+   "brand": "",
+   "x": 40,
+   "y": 370,
+   "w": 270
+  },
+  {
+   "code": "P01203697",
+   "label": "Silk slip dress",
+   "brand": "",
+   "x": 365,
+   "y": 370,
+   "w": 270
+  },
+  {
+   "code": "P01209163",
+   "label": "Lace gown",
+   "brand": "",
+   "x": 690,
+   "y": 370,
+   "w": 270
+  },
+  {
+   "code": "P01229086",
+   "label": "Lace slip dress",
+   "brand": "",
+   "x": 30,
+   "y": 740,
+   "w": 215
+  },
+  {
+   "code": "P01245059",
+   "label": "Silk minidress",
+   "brand": "",
+   "x": 270,
+   "y": 740,
+   "w": 215
+  },
+  {
+   "code": "P01245498",
+   "label": "Silk midi skirt",
+   "brand": "",
+   "x": 515,
+   "y": 740,
+   "w": 215
+  },
+  {
+   "code": "P01248077",
+   "label": "Satin miniskirt",
+   "brand": "",
+   "x": 755,
+   "y": 740,
+   "w": 215
+  }
+ ]
+}

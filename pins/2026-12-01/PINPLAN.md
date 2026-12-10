@@ -574,14 +574,114 @@ Ad · We may earn a commission when you shop through the links in our article.
 ```
 
 
-# Quiet luxury pins (30–32): only after written permission from Mytheresa (incl. adjusted background tones)
+# Lingerie pins (30–34): only after written permission from Mytheresa (incl. adjusted background tones)
+
+Files: lingerie-pins-ingepland.zip.
+
+## 30-lin-silk-lace
+
+- **When:** Sat 23 Jan
+- **Upload:** `30-za-23-jan-lin-silk-lace.png` (image)
+- **Type:** image pin (edit board)
+- **Board:** Elegant French Lingerie
+- **Title:** French Silk Camisoles and Lace to Wear Under Everything
+- **Link:** https://www.soie-et-or.com/journal/french-lingerie-guide.html#edit-the-silk-lace-edit
+- **Tagged topics:** French lingerie · Silk camisole · Lace bralette · Valentine's Day lingerie · Parisian style
+- **Alt:** Edit on a light grey background: an ivory silk camisole with lace, a blush silk camisole with red lace, a pale blue silk camisole with ivory lace, a black silk camisole with lace, a black lace camisole, a black lace bralette and a black satin balconette bra. Text: French lingerie, the silk and lace edit, to wear under everything. See our edit at soie-et-or.com.
+
+Description:
+
+```
+French silk camisoles and fine lace that lie flat under everything, from a crisp shirt to a fine knit. Seven pieces in ivory, blush, blue and black, from our guide to French lingerie and the quiet art of dressing underneath.
+
+Ad · We may earn a commission when you shop through the links in our article.
+```
+
+## 31-lin-under-blazer
+
+- **When:** Mon 25 Jan
+- **Upload:** `31-ma-25-jan-lin-under-blazer.png` (image)
+- **Type:** image pin (edit board)
+- **Board:** Elegant French Lingerie
+- **Title:** Lingerie as Outerwear: Lace and Corsets Under a Blazer
+- **Link:** https://www.soie-et-or.com/journal/french-lingerie-guide.html#edit-under-the-blazer
+- **Tagged topics:** Corset top outfit · Lace bodysuit · Lingerie as outerwear · Parisian style · Valentine's Day outfit
+- **Alt:** Edit on a light grey background: a sheer black lace bodysuit, a peach satin corset, a black draped lace corset, an ivory silk and lace top, a black silk and lace top, a black lace blouse and a black lace camisole top. Text: French lingerie, under the blazer, the most Parisian contrast. See our edit at soie-et-or.com.
+
+Description:
+
+```
+Lingerie as outerwear, the Parisian way: a lace bodysuit or a satin corset under a blazer or a leather jacket. Seven pieces that make the most Parisian contrast there is, from our guide to French lingerie.
+
+Ad · We may earn a commission when you shop through the links in our article.
+```
+
+## 32-lin-slip-lace
+
+- **When:** Wed 27 Jan
+- **Upload:** `32-wo-27-jan-lin-slip-lace.png` (image)
+- **Type:** image pin (edit board)
+- **Board:** Elegant French Lingerie
+- **Title:** Silk Slip Dresses and Lace Skirts From Evening to a Winter Day
+- **Link:** https://www.soie-et-or.com/journal/french-lingerie-guide.html#edit-the-slip-lace-edit
+- **Tagged topics:** Slip dress outfit · Silk slip dress · Lace dress · Satin skirt · Valentine's Day dress
+- **Alt:** Edit on a light grey background: an ivory satin maxi slip dress with black lace, a taupe silk slip dress with lace, an ivory lace gown with a feather hem, a coral and ivory lace slip dress, an asymmetric ivory silk minidress with black lace, a sage green silk midi skirt with lace and a black satin miniskirt with lace. Text: French lingerie, the slip and lace edit, from evening to a winter day. See our edit at soie-et-or.com.
+
+Description:
+
+```
+Silk slip dresses and lace-trimmed skirts that go from evening to a winter day: wear them with a knit and boots by day, and as they are at night. Seven pieces from our guide to French lingerie.
+
+Ad · We may earn a commission when you shop through the links in our article.
+```
+
+## 33-lin-nights-in
+
+- **When:** Fri 29 Jan
+- **Upload:** `33-vr-29-jan-lin-nights-in.png` (image)
+- **Type:** image pin (edit board)
+- **Board:** Elegant French Lingerie
+- **Title:** Silk Pyjamas and Lace for a Slow Sunday at Home
+- **Link:** https://www.soie-et-or.com/journal/french-lingerie-guide.html#edit-the-nights-in-edit
+- **Tagged topics:** Silk pyjamas · Loungewear · Valentine's Day gift for her · French lingerie · Cosy at home
+- **Alt:** Edit on a light grey background: a pale yellow silk top with lace and a ribbon bow, an ivory lace headband, blush silk shorts with lace and black silk trousers with ivory lace. Text: French lingerie, the nights in edit, silk for a slow Sunday. See our edit at soie-et-or.com.
+
+Description:
+
+```
+Silk to sleep in, or simply to spend a slow Sunday in: a silk top with lace, silk shorts, silk trousers and a lace headband. A gift worth giving for Valentine's Day, from our guide to French lingerie.
+
+Ad · We may earn a commission when you shop through the links in our article.
+```
+
+## 34-lin-black-lace
+
+- **When:** Sun 31 Jan
+- **Upload:** `34-zo-31-jan-lin-black-lace.png` (image)
+- **Type:** image pin (edit board)
+- **Board:** Elegant French Lingerie
+- **Title:** The Black Lace Top: Seven Ways to Wear Lingerie Out
+- **Link:** https://www.soie-et-or.com/journal/french-lingerie-guide.html
+- **Tagged topics:** Black lace top · Lace top outfit · Lingerie as outerwear · Date night outfit · Parisian style
+- **Alt:** Edit on a light grey background: a black lace camisole top with satin cups, a black lace blouse with ruffles, a black draped lace corset, a black silk camisole with lace, a black lace camisole, a black silk and lace top and a black lace bralette. Text: French lingerie, the black lace top, seven ways to wear it out. See our edit at soie-et-or.com.
+
+Description:
+
+```
+The black lace top, seven ways: under a blazer, over jeans or with a silk skirt, black lace is the most Parisian top there is. From camisoles and a bralette to a lace blouse and a corset, all from our guide to French lingerie.
+
+Ad · We may earn a commission when you shop through the links in our article.
+```
+
+
+# Quiet luxury pins (35–37): only after written permission from Mytheresa (incl. adjusted background tones)
 
 Files: quiet-luxury-pins-ingepland.zip.
 
-## 30-ql-camel
+## 35-ql-camel
 
-- **When:** Sat 23 Jan
-- **Upload:** `30-za-23-jan-ql-camel.png` (image)
+- **When:** Tue 2 Feb
+- **Upload:** `35-di-2-feb-ql-camel.png` (image)
 - **Type:** image pin (look board)
 - **Board:** Quiet Luxury
 - **Title:** Quiet Luxury Outfit: A Camel Coat, Cashmere and Pleated Trousers
@@ -597,10 +697,10 @@ A quiet luxury outfit in camel: a long camel coat over a bouclé cardigan and a 
 Ad · We may earn a commission when you shop through the links in our article.
 ```
 
-## 31-ql-chocolate
+## 36-ql-chocolate
 
-- **When:** Mon 25 Jan
-- **Upload:** `31-ma-25-jan-ql-chocolate.png` (image)
+- **When:** Thu 4 Feb
+- **Upload:** `36-do-4-feb-ql-chocolate.png` (image)
 - **Type:** image pin (look board)
 - **Board:** Quiet Luxury
 - **Title:** Brown on Brown: A Quiet Luxury Outfit With a Green Silk Slip
@@ -616,10 +716,10 @@ Brown on brown, with a green silk slip under the knit and velvet tights: a quiet
 Ad · We may earn a commission when you shop through the links in our article.
 ```
 
-## 32-ql-grey
+## 37-ql-grey
 
-- **When:** Wed 27 Jan
-- **Upload:** `32-wo-27-jan-ql-grey.png` (image)
+- **When:** Sat 6 Feb
+- **Upload:** `37-za-6-feb-ql-grey.png` (image)
 - **Type:** image pin (look board)
 - **Board:** Quiet Luxury
 - **Title:** How to Layer Like Quiet Luxury: Grey Wool, Cashmere and Silk

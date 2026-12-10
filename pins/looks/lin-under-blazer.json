@@ -1,0 +1,75 @@
+{
+ "out": "lin-under-blazer.png",
+ "kicker": "FRENCH LINGERIE",
+ "footer": "FRENCH LINGERIE GUIDE",
+ "title": "Under the blazer",
+ "italic": "the most Parisian contrast",
+ "tagline": [
+  "A lace bodysuit or a satin corset",
+  "under a blazer or a leather jacket."
+ ],
+ "tagline_y": 1150,
+ "show_brand": false,
+ "normalize": true,
+ "pad": 40,
+ "blur": 28,
+ "cta": "SEE OUR EDIT \u00b7 SOIE-ET-OR.COM",
+ "items": [
+  {
+   "code": "P01223363",
+   "label": "Lace bodysuit",
+   "brand": "",
+   "x": 40,
+   "y": 370,
+   "w": 270
+  },
+  {
+   "code": "P01216083",
+   "label": "Satin corset",
+   "brand": "",
+   "x": 365,
+   "y": 370,
+   "w": 270
+  },
+  {
+   "code": "P01204560",
+   "label": "Lace corset",
+   "brand": "",
+   "x": 690,
+   "y": 370,
+   "w": 270
+  },
+  {
+   "code": "P01240034",
+   "label": "Ivory silk top",
+   "brand": "",
+   "x": 30,
+   "y": 740,
+   "w": 215
+  },
+  {
+   "code": "P01265717",
+   "label": "Black silk top",
+   "brand": "",
+   "x": 270,
+   "y": 740,
+   "w": 215
+  },
+  {
+   "code": "P01265723",
+   "label": "Lace blouse",
+   "brand": "",
+   "x": 515,
+   "y": 740,
+   "w": 215
+  },
+  {
+   "code": "P01223403",
+   "label": "Lace top",
+   "brand": "",
+   "x": 755,
+   "y": 740,
+   "w": 215
+  }
+ ]
+}
