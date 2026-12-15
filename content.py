@@ -513,6 +513,61 @@ ARTICLES = [
 <p>Ten minutes a week is a small price for boots that last. If you are still choosing which pairs to keep, start with <a href="/journal/three-boots-parisian-wardrobe.html">the three boots every Parisian wardrobe needs</a>; and if the price of a good pair gives you pause, <a href="/journal/cost-per-wear.html">cost per wear</a> explains why looking after them is the real saving.</p>
 """,
  },
+ {
+  "slug": "how-to-wash-silk-lingerie", 'pinterest_board': {'name': 'Elegant French Lingerie', 'url': 'https://www.pinterest.com/SoieetOr/elegant-french-lingerie/'},
+  "seo_title": "How to Wash Silk Lingerie and Lace by Hand",
+  "seo_desc": "How to wash silk lingerie and lace without ruining them: water temperature, the right detergent, drying flat, ironing silk and storing bras and slips so they last for years.",
+  "title": "How to Wash Silk Lingerie (and Keep It for Years)",
+  "dek": "Silk and fine lace ask for very little: cool water, a gentle soap and patience. A calm routine for camisoles, slips, bras and silk pyjamas.",
+  "category": "Lingerie",
+  "tile_word": "Soie",
+  "date": "15 December 2026",
+  "read": "5 min",
+  "tone": "blush",
+  "body": """
+<p>Silk lingerie has a reputation for being fragile. It is not, really. A silk camisole or a lace-trimmed slip that is washed well can be worn for many years; most of the damage comes from three habits: water that is too hot, a detergent that is too strong and a tumble dryer. Avoid those, and the rest is simple. This is how to wash silk lingerie and fine lace by hand, dry it without losing its shape and store it so it is ready to wear.</p>
+<h2>Read the label first</h2>
+<p>Every piece is different. Some silk can go in a machine on a delicate cycle, some says hand wash only, and some, often heavily embroidered or structured pieces, says dry clean. The label knows the fabric, the dye and the trims better than any general guide, so follow it. When a label allows a machine wash, it is usually on a delicate or silk programme at no more than 30°C.</p>
+<h2>Washing by hand</h2>
+<p>Hand washing is the gentlest way, and with a small basin it takes about ten minutes.</p>
+<ol>
+<li>Fill a clean basin with cool or lukewarm water, never warmer than 30°C. Cold water is safest for deep colours such as black, navy or burgundy silk.</li>
+<li>Add a small amount of detergent made for silk or wool, or a mild, pH-neutral one. Avoid products with enzymes, bleach or optical brighteners, and skip the fabric softener.</li>
+<li>Turn the piece inside out and let it soak briefly, a few minutes rather than an hour.</li>
+<li>Move it gently through the water. Pay a little more attention to the underarms and the band of a bra, but do not scrub or rub the fabric against itself.</li>
+<li>Rinse in cool, clean water until no soap remains.</li>
+</ol>
+<p>Wash dark and pale pieces separately, especially the first few times, because silk dyes can bleed.</p>
+<h2>If you use the machine</h2>
+<p>Only when the label allows it. Put each piece in its own mesh laundry bag, close bra hooks first so they do not catch on lace, choose the delicate or silk cycle at a low temperature and a low spin, and wash with similar colours. Never put silk or lace in with jeans, towels or anything with zips.</p>
+<h2>Drying without damage</h2>
+<p>This is where most silk is lost. Never wring it and never tumble dry it.</p>
+<ul>
+<li>Lay the wet piece on a clean, dry towel, roll the towel up and press gently to take out the water.</li>
+<li>Unroll it and lay the piece flat on a dry towel or a drying rack, smoothing it into shape.</li>
+<li>Dry it indoors or in the shade, away from radiators and direct sunlight, both of which can fade and weaken silk.</li>
+<li>Reshape bra cups by hand while they are damp. Do not hang a bra by one strap, and do not hang a heavy slip by its straps while it is wet, or they will stretch.</li>
+</ul>
+<h2>Ironing and steaming</h2>
+<p>Silk creases, but it does not need much. Iron it while it is still slightly damp, on the reverse side, at the lowest setting, with a thin cotton cloth between the iron and the silk. A steamer, held at a little distance, works well for slips and camisoles. Lace needs no ironing at all: smooth it with your fingers while it dries.</p>
+<h2>Between washes</h2>
+<p>Silk does not need washing after every wear. Air a camisole or a pyjama top overnight and it is often fresh again. Two small habits help a great deal: let deodorant, perfume and body oil dry before you put silk on, since they can mark it; and put your jewelry on last, so a ring or a clasp does not catch a thread. If you wear fine gold every day, take off chains with a fine clasp before you slip a lace top over your head.</p>
+<h2>Storing it well</h2>
+<ul>
+<li>Keep silk clean, dry and away from light, folded in a drawer or on padded hangers for slips and dresses.</li>
+<li>Store moulded bras cup-in-cup so they keep their shape; never fold one cup inside out.</li>
+<li>A cotton pouch or a sheet of tissue paper between pieces keeps lace from catching on hooks.</li>
+<li>Cedar or lavender in the drawer helps keep moths away from silk.</li>
+</ul>
+<h2>A small silk routine</h2>
+<ul>
+<li>After wearing: air it overnight, or wash it soon if it needs it.</li>
+<li>Every wash: cool water, a gentle detergent, no wringing, dry flat.</li>
+<li>Every season: check straps, hooks and lace edges, and have small repairs done before they grow.</li>
+</ul>
+<p>Treated this way, good lingerie is one of the best investments in a wardrobe, the same logic as <a href="/journal/cost-per-wear.html">cost per wear</a>. For what is worth owning in the first place, start with <a href="/journal/french-lingerie-guide.html">our guide to French lingerie</a>.</p>
+""",
+ },
 ]
 
 ABOUT = """

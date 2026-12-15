@@ -1,0 +1,17 @@
+[
+ {"file": "02-paris-winter-weekend", "photo": "images/cafe-le-progres.jpg", "mode": "colour", "focus": 0.75, "effects": ["snow"],
+  "kicker": "What to pack for Paris", "title": "Four looks for", "italic": "a winter weekend",
+  "brands": "In the edit: Toteme · Saint Laurent · Brunello Cucinelli", "cta": "DISCOVER THE EDIT · SOIE-ET-OR.COM"},
+ {"file": "03-midnight-outside", "photo": "images/paris-snow-montmartre-card.jpg", "mode": "photo", "focus": 0.5, "effects": ["lights", "sparkle"],
+  "kicker": "New Year's Eve outfits", "title": "Shine at midnight,", "italic": "warm until one",
+  "brands": "In the edit: Rabanne · Wolford", "cta": "DISCOVER THE EDIT · SOIE-ET-OR.COM"},
+ {"file": "04-gold-with-colour", "photo": "images/gold-hands-shadow-card.jpg", "mode": "colour", "focus": 0.5, "effects": ["sparkle"],
+  "kicker": "Everyday gold", "title": "Gold with", "italic": "a little colour",
+  "brands": "In the edit: Pomellato", "cta": "DISCOVER THE EDIT · SOIE-ET-OR.COM"},
+ {"file": "06-grey-look", "photo": "images/portrait-black-blazer.jpg", "mode": "sepia", "focus": 0.3, "effects": ["snow"],
+  "kicker": "Quiet luxury", "title": "Quiet luxury", "italic": "in shades of grey",
+  "brands": "In the edit: The Row · Saint Laurent", "cta": "DISCOVER THE EDIT · SOIE-ET-OR.COM"},
+ {"file": "07-january-capsule", "photo": "images/cafe-vrai-paris.jpg", "mode": "colour", "focus": 0.4, "effects": ["snow"],
+  "kicker": "Parisian capsule wardrobe", "title": "Start the year", "italic": "with ten pieces",
+  "brands": "In the edit: Max Mara · The Row · Toteme", "cta": "DISCOVER THE EDIT · SOIE-ET-OR.COM"}
+]
