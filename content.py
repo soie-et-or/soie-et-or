@@ -513,6 +513,60 @@ ARTICLES = [
 <p>Ten minutes a week is a small price for boots that last. If you are still choosing which pairs to keep, start with <a href="/journal/three-boots-parisian-wardrobe.html">the three boots every Parisian wardrobe needs</a>; and if the price of a good pair gives you pause, <a href="/journal/cost-per-wear.html">cost per wear</a> explains why looking after them is the real saving.</p>
 """,
  },
+ {
+  "slug": "how-to-buy-lingerie-as-a-gift", 'pinterest_board': {'name': 'Elegant French Lingerie', 'url': 'https://www.pinterest.com/SoieetOr/elegant-french-lingerie/'},
+  "seo_title": "How to Buy Lingerie as a Gift: Size, Fabric & Colour",
+  "seo_desc": "How to buy lingerie as a gift for Valentine's Day: find her size without asking, the silk pieces that forgive a wrong size, and the fabrics and colours she will wear.",
+  "title": "How to Buy Lingerie as a Gift: Size, Fabric and the Pieces That Always Fit",
+  "dek": "Find her size without asking, choose pieces that forgive a small mistake, and give silk she will actually wear. A calm guide for Valentine's Day.",
+  "category": "Lingerie",
+  "tile_word": "Cadeau",
+  "date": "1 January 2027",
+  "read": "5 min",
+  "tone": "blush",
+  "body": """
+<p>Lingerie is one of the loveliest gifts there is, and one of the easiest to get wrong. The wrong size goes back to the drawer; the wrong style says more about the giver than about her. With Valentine&rsquo;s Day six weeks away, here is how to buy lingerie as a gift calmly and well: find the size without asking, choose pieces that forgive a small mistake, and pick fabrics and colours she will actually wear.</p>
+<h2>Start with what she already wears</h2>
+<p>The best guide is her own drawer. Does she wear soft bralettes or structured bras? Lace or smooth fabrics? Black, ivory, nude or colour? A woman who lives in plain cotton will not suddenly wear red lace because it is February. Buy a more beautiful version of what she already loves, not a costume. If she dresses in camel, grey and cream, her lingerie probably should too.</p>
+<h2>How to find her size</h2>
+<p>Look at the labels of the pieces she wears most, ideally the newest ones, since sizes change over the years. Write down exactly what you see:</p>
+<ul>
+<li><strong>Bras</strong> have two parts: a band size (a number) and a cup size (a letter, or two letters). You need both, and sizing systems differ between countries, so note which one the label uses.</li>
+<li><strong>Bralettes, briefs and camisoles</strong> are usually sized like clothing, from XS to XL or in dress sizes.</li>
+<li><strong>Silk pyjamas and robes</strong> follow her clothing size, and are the most forgiving of all.</li>
+</ul>
+<p>Then check the size guide of the brand you are buying from, because a medium in one label is not a medium in another. If you cannot find a label, ask a sister or a close friend rather than guessing.</p>
+<h2>The pieces that forgive a small mistake</h2>
+<p>If you are unsure of the size, choose pieces that do not depend on it. A bra has to fit to the centimetre; these do not:</p>
+<ul>
+<li><strong>A silk camisole.</strong> Sized like a top, worn under a blazer or on its own. It is lingerie and clothing at once, which is the most Parisian kind of gift.</li>
+<li><strong>Silk pyjamas.</strong> A relaxed cut in a good silk is the quietest luxury: nobody sees it but her.</li>
+<li><strong>A robe.</strong> Nearly one size fits all, and it is worn every single morning.</li>
+<li><strong>A slip dress.</strong> Bias-cut silk moves with the body and can be worn out with a knit or a jacket.</li>
+<li><strong>A soft bralette.</strong> No underwire and no cup size, so a size up or down still sits well.</li>
+</ul>
+<h2>Fabric: what is worth paying for</h2>
+<p>With lingerie, fabric is everything. It sits against the skin all day, so this is the place to spend.</p>
+<ul>
+<li><strong>Silk</strong> is soft, breathable and warm in winter. Look for a weight that feels substantial rather than papery, and for seams that lie flat.</li>
+<li><strong>Fine lace</strong> should feel soft, not scratchy, and lie flat under clothes. Lace as a trim on silk is often more wearable than lace all over.</li>
+<li><strong>Modal and fine cotton</strong> are lovely for everyday sets, especially for someone who never wears anything delicate.</li>
+</ul>
+<p>More on fit and fabrics in <a href="/journal/french-lingerie-guide.html">our guide to French lingerie</a>.</p>
+<h2>Colour: the safe choices and the brave one</h2>
+<p>Black is always elegant and never wrong. Ivory and champagne feel romantic and look beautiful against both pale and dark skin. Nude shades are practical, but less of a gift. If you want colour, choose a deep one with a little depth, such as burgundy, bottle green or navy, rather than a bright red. And if she already owns a favourite colour, follow it.</p>
+<h2>What to avoid</h2>
+<ul>
+<li>Sizes you have guessed from how she looks. You will be wrong, in one direction or the other.</li>
+<li>Anything that needs explaining, or that she would be shy to open in front of family.</li>
+<li>Scratchy lace, cheap elastic and trims that will not survive the first wash.</li>
+<li>Buying a whole set in sizes you are not sure of. One perfect piece is better than three uncertain ones.</li>
+</ul>
+<h2>How to give it</h2>
+<p>Wrap it in tissue, remove the price but keep the receipt and the tags, and check before you buy whether a size can be exchanged. Add a line in the card about why you chose it: the colour she always wears, the silk she admired. That note is what makes lingerie feel like a gift for her, rather than for you.</p>
+<p>If lingerie feels too personal, a single piece of fine gold is the other gift that is worn every day. See <a href="/journal/buying-gold-jewelry-high-prices.html">how to choose one good piece</a>.</p>
+""",
+ },
 ]
 
 ABOUT = """
